@@ -91,7 +91,7 @@
 		else if(ishuman(user))
 			var/mob/living/carbon/human/H = user
 			// only obscure gender if examiner is a different species
-			if(H.species && !istype(species, H.species))
+			if(H.species && !istype(species, H.species) && !(user.job in EXAMINE_MEDICAL_JOBS) && !(user.GetIdCard()?.assignment in EXAMINE_MEDICAL_ALT_JOBS))
 				T = GLOB.gender_datums[PLURAL]
 				gender_obscured_by_species = TRUE
 		else
