@@ -319,7 +319,7 @@
 /turf/simulated/floor/tiled/techfloor/monogrid{
 	outdoors = 1
 	},
-/area/sector/sky_planet/rock)
+/area/sector/sky_planet/sky)
 "fQ" = (
 /obj/structure/toilet{
 	pixel_y = 9
@@ -522,7 +522,7 @@
 /obj/structure/table/bench/wooden,
 /mob/living/simple_mob/humanoid/taj_guerilla/insurgent/sniper,
 /turf/simulated/floor/tiled/monodark,
-/area/sector/sky_planet/rock)
+/area/sector/sky_planet/sky)
 "ki" = (
 /obj/structure/bed/roller,
 /turf/simulated/floor/carpet/patterened/green,
@@ -593,10 +593,6 @@
 	},
 /turf/simulated/floor/tiled/monodark,
 /area/sector/sky_planet/sky)
-"li" = (
-/obj/structure/table/bench/wooden,
-/turf/simulated/floor/tiled/monodark,
-/area/sector/sky_planet/rock)
 "lp" = (
 /obj/structure/bed/pod,
 /obj/structure/curtain/open/bed,
@@ -715,6 +711,7 @@
 /area/sector/sky_planet/sky)
 "oJ" = (
 /obj/structure/filingcabinet/chestdrawer,
+/obj/item/paper/motov_intelligence,
 /turf/simulated/floor/wood,
 /area/sector/sky_planet/station_city/commander)
 "oK" = (
@@ -782,7 +779,7 @@
 /turf/simulated/floor/tiled/techfloor/monogrid{
 	outdoors = 1
 	},
-/area/sector/sky_planet/rock)
+/area/sector/sky_planet/sky)
 "pz" = (
 /obj/effect/floor_decal/borderfloorblack{
 	dir = 1
@@ -1144,7 +1141,7 @@
 	},
 /obj/random/multiple/corp_crate/no_weapons,
 /turf/simulated/floor/tiled/monodark,
-/area/sector/sky_planet/rock)
+/area/sector/sky_planet/sky)
 "vf" = (
 /obj/effect/floor_decal/rust/mono_rusted3{
 	color = "#b88a3b"
@@ -1361,13 +1358,6 @@
 "Af" = (
 /turf/simulated/floor/carpet/patterened/green,
 /area/sector/sky_planet/rock)
-"At" = (
-/obj/effect/floor_decal/rust/mono_rusted3{
-	color = "#b88a3b"
-	},
-/obj/structure/table/bench/wooden,
-/turf/simulated/floor/tiled/monodark,
-/area/sector/sky_planet/rock)
 "Av" = (
 /obj/machinery/door/airlock/multi_tile{
 	dir = 4
@@ -1423,7 +1413,7 @@
 /turf/simulated/floor/tiled/techfloor/monogrid{
 	outdoors = 1
 	},
-/area/sector/sky_planet/rock)
+/area/sector/sky_planet/sky)
 "BO" = (
 /mob/living/simple_mob/humanoid/taj_guerilla/insurgent/sniper,
 /turf/simulated/floor/reinforced,
@@ -1448,7 +1438,7 @@
 /turf/simulated/floor/tiled/techfloor/monogrid{
 	outdoors = 1
 	},
-/area/sector/sky_planet/rock)
+/area/sector/sky_planet/sky)
 "Cf" = (
 /obj/item/coin/gold,
 /turf/simulated/floor/outdoors/ash_sand/indoors,
@@ -2068,7 +2058,7 @@
 /turf/simulated/floor/tiled/techfloor/monogrid{
 	outdoors = 1
 	},
-/area/sector/sky_planet/rock)
+/area/sector/sky_planet/sky)
 "Pe" = (
 /obj/machinery/fitness/heavy/lifter,
 /turf/simulated/floor/carpet,
@@ -2091,12 +2081,6 @@
 	},
 /turf/simulated/floor,
 /area/sector/sky_planet/sky)
-"PB" = (
-/obj/structure/sandbag,
-/turf/simulated/floor/tiled/techfloor/monogrid{
-	outdoors = 1
-	},
-/area/sector/sky_planet/rock)
 "PO" = (
 /obj/item/digestion_remains/skull/tajaran,
 /turf/simulated/floor/outdoors/ash_sand/indoors,
@@ -2199,7 +2183,7 @@
 /area/sector/sky_planet/sky)
 "Rb" = (
 /obj/structure/table/steel_reinforced,
-/obj/random/curseditem,
+/obj/item/nullrod/claymore,
 /turf/simulated/floor/wood/indoors,
 /area/sector/sky_planet/sky)
 "Rq" = (
@@ -2218,7 +2202,7 @@
 "Rz" = (
 /obj/random/multiple/corp_crate/no_weapons,
 /turf/simulated/floor/tiled/monodark,
-/area/sector/sky_planet/rock)
+/area/sector/sky_planet/sky)
 "RI" = (
 /obj/structure/cable/heavyduty{
 	icon_state = "1-2"
@@ -2390,13 +2374,13 @@
 	},
 /mob/living/simple_mob/humanoid/taj_guerilla/insurgent/dual_pistols,
 /turf/simulated/floor/tiled/monodark,
-/area/sector/sky_planet/rock)
+/area/sector/sky_planet/sky)
 "Wv" = (
 /obj/structure/simple_door/iron,
 /turf/simulated/floor/tiled/techfloor/monogrid{
 	outdoors = 1
 	},
-/area/sector/sky_planet/rock)
+/area/sector/sky_planet/sky)
 "WG" = (
 /mob/living/simple_mob/humanoid/taj_guerilla/insurgent/dual_pistols,
 /turf/simulated/floor/carpet,
@@ -2425,13 +2409,6 @@
 	outdoors = 1
 	},
 /area/sector/sky_planet/station_city/commander)
-"Xm" = (
-/obj/effect/floor_decal/rust/mono_rusted3{
-	color = "#b88a3b"
-	},
-/obj/structure/sandbag,
-/turf/simulated/floor/tiled/monodark,
-/area/sector/sky_planet/rock)
 "Xw" = (
 /turf/simulated/wall/r_wall,
 /area/sector/sky_planet/station_city/enlisted)
@@ -2443,10 +2420,6 @@
 /obj/vehicle/ridden/quadbike/random,
 /turf/simulated/floor/tiled/monodark,
 /area/sector/sky_planet/sky)
-"XS" = (
-/obj/structure/bonfire/permanent,
-/turf/simulated/floor/tiled/monodark,
-/area/sector/sky_planet/rock)
 "XT" = (
 /obj/structure/event/prop/welding_tank,
 /obj/machinery/light/poi{
@@ -2496,7 +2469,7 @@
 	},
 /obj/random/multiple/corp_crate,
 /turf/simulated/floor/tiled/monodark,
-/area/sector/sky_planet/rock)
+/area/sector/sky_planet/sky)
 "ZG" = (
 /mob/living/simple_mob/humanoid/taj_guerilla/insurgent/automat,
 /turf/simulated/floor/reinforced,
@@ -13439,7 +13412,7 @@ dq
 dq
 dq
 dq
-pM
+bV
 BE
 BE
 BE
@@ -13633,7 +13606,7 @@ dq
 dq
 dq
 dq
-pM
+bV
 El
 El
 El
@@ -13827,7 +13800,7 @@ dq
 dq
 dq
 dq
-pM
+bV
 BE
 BE
 BE
@@ -14021,7 +13994,7 @@ dq
 dq
 dq
 dq
-pM
+bV
 El
 El
 El
@@ -14215,8 +14188,8 @@ dq
 dq
 dq
 dq
-pM
-jr
+bV
+El
 El
 El
 bV
@@ -14409,7 +14382,7 @@ dq
 dq
 dq
 dq
-pM
+bV
 BE
 BE
 BE
@@ -14603,7 +14576,7 @@ dq
 dq
 dq
 dq
-pM
+bV
 BE
 BE
 BE
@@ -15573,7 +15546,7 @@ Lq
 dq
 dq
 dq
-pM
+bV
 El
 El
 El
@@ -15767,7 +15740,7 @@ Lq
 dq
 dq
 dq
-pM
+bV
 BE
 BE
 BE
@@ -15961,7 +15934,7 @@ Lq
 dq
 dq
 dq
-pM
+bV
 BE
 BE
 BE
@@ -16155,7 +16128,7 @@ Lq
 dq
 dq
 dq
-pM
+bV
 El
 El
 El
@@ -16349,7 +16322,7 @@ Lq
 dq
 dq
 dq
-pM
+bV
 BE
 BE
 BE
@@ -16543,8 +16516,8 @@ dq
 dq
 dq
 dq
-pM
-jr
+bV
+El
 El
 El
 bV
@@ -16737,8 +16710,8 @@ dq
 dq
 dq
 dq
-pM
-jr
+bV
+El
 El
 El
 bV
@@ -16931,8 +16904,8 @@ dq
 dq
 dq
 dq
-pM
-vf
+bV
+BE
 BE
 BE
 bV
@@ -17125,9 +17098,9 @@ dq
 dq
 dq
 dq
-pM
-vf
-vf
+bV
+BE
+BE
 BE
 bV
 Oh
@@ -17319,9 +17292,9 @@ dq
 dq
 dq
 dq
-pM
-jr
-jr
+bV
+El
+El
 El
 bV
 Oh
@@ -17513,10 +17486,10 @@ dq
 dq
 dq
 dq
-pM
-vf
-vf
-vf
+bV
+BE
+BE
+BE
 bV
 Oh
 Oh
@@ -17707,10 +17680,10 @@ dq
 dq
 dq
 dq
-pM
-jr
-jr
-jr
+bV
+El
+El
+El
 bV
 Oh
 Oh
@@ -17901,10 +17874,10 @@ dq
 dq
 dq
 dq
-pM
-jr
-jr
-jr
+bV
+El
+El
+El
 bV
 Oh
 Oh
@@ -18095,10 +18068,10 @@ dq
 dq
 dq
 dq
-pM
-jr
-jr
-jr
+bV
+El
+El
+El
 bV
 Oh
 Oh
@@ -18289,10 +18262,10 @@ dq
 dq
 dq
 dq
-pM
-vf
-vf
-vf
+bV
+BE
+BE
+BE
 bV
 Oh
 Oh
@@ -18483,10 +18456,10 @@ dq
 dq
 dq
 dq
-pM
-vf
-vf
-vf
+bV
+BE
+BE
+BE
 bV
 Oh
 Oh
@@ -18677,10 +18650,10 @@ dq
 dq
 dq
 dq
-pM
-jr
-jr
-jr
+bV
+El
+El
+El
 bV
 Oh
 Oh
@@ -18871,9 +18844,9 @@ dq
 dq
 dq
 dq
-pM
-vf
-vf
+bV
+BE
+BE
 BE
 bV
 Oh
@@ -19065,9 +19038,9 @@ dq
 dq
 dq
 dq
-pM
-jr
-jr
+bV
+El
+El
 El
 bV
 Oh
@@ -19259,9 +19232,9 @@ dq
 dq
 dq
 dq
-pM
-jr
-jr
+bV
+El
+El
 El
 bV
 Oh
@@ -19453,9 +19426,9 @@ dq
 dq
 dq
 dq
-pM
-vf
-vf
+bV
+BE
+BE
 BE
 bV
 Oh
@@ -19647,8 +19620,8 @@ dq
 dq
 dq
 dq
-PB
-Xm
+eC
+FT
 FT
 BE
 bV
@@ -20035,8 +20008,8 @@ dq
 dq
 dq
 dq
-pM
-vf
+bV
+BE
 BE
 BE
 bV
@@ -20229,8 +20202,8 @@ dq
 dq
 dq
 dq
-pM
-jr
+bV
+El
 El
 El
 bV
@@ -20423,7 +20396,7 @@ dq
 dq
 dq
 dq
-pM
+bV
 El
 cA
 cA
@@ -20617,7 +20590,7 @@ dq
 dq
 dq
 dq
-pM
+bV
 El
 El
 El
@@ -20811,7 +20784,7 @@ dq
 dq
 dq
 dq
-pM
+bV
 BE
 BE
 Mn
@@ -21005,7 +20978,7 @@ dq
 dq
 dq
 dq
-pM
+bV
 BE
 BE
 gi
@@ -21199,7 +21172,7 @@ dq
 dq
 Lq
 Ef
-pM
+bV
 El
 El
 FH
@@ -21393,7 +21366,7 @@ dq
 Lq
 Lq
 Lq
-pM
+bV
 BE
 gi
 gi
@@ -21588,7 +21561,7 @@ Lf
 Lf
 Lf
 px
-jr
+El
 El
 sg
 eC
@@ -21782,8 +21755,8 @@ Lo
 UH
 Af
 BW
-jr
-li
+El
+xo
 xo
 eC
 Oh
@@ -21976,7 +21949,7 @@ SG
 Ac
 aN
 Wv
-vf
+BE
 Wu
 BE
 eC
@@ -22170,8 +22143,8 @@ FY
 Ac
 aN
 BW
-vf
-vf
+BE
+BE
 uM
 eC
 Oh
@@ -22364,8 +22337,8 @@ iy
 FY
 aN
 BW
-jr
-jr
+El
+El
 Rz
 eC
 Oh
@@ -22558,8 +22531,8 @@ cY
 cY
 cY
 OS
-vf
-vf
+BE
+BE
 Zy
 eC
 Oh
@@ -22751,10 +22724,10 @@ Lq
 Lq
 oe
 Lq
-pM
-jr
-jr
-jr
+bV
+El
+El
+El
 eC
 Oh
 Oh
@@ -22945,10 +22918,10 @@ Lq
 Lq
 Lq
 oe
-pM
-jr
-jr
-jr
+bV
+El
+El
+El
 eC
 Oh
 Oh
@@ -23140,9 +23113,9 @@ Lf
 Lf
 Lf
 px
-jr
-jr
-jr
+El
+El
+El
 eC
 Oh
 Oh
@@ -23334,9 +23307,9 @@ Ac
 Ac
 Hp
 Wv
-vf
-vf
-vf
+BE
+BE
+BE
 eC
 Oh
 Oh
@@ -23528,9 +23501,9 @@ ta
 Af
 Kk
 BW
-vf
-At
-At
+BE
+gi
+gi
 eC
 Oh
 Oh
@@ -23722,9 +23695,9 @@ Ac
 kk
 EG
 BW
-jr
-jr
-XS
+El
+El
+sg
 eC
 Oh
 Oh
@@ -23916,8 +23889,8 @@ dh
 Hp
 EG
 BW
-vf
-At
+BE
+gi
 gi
 eC
 Oh
@@ -24110,8 +24083,8 @@ dq
 Vv
 xE
 BW
-jr
-jr
+El
+El
 El
 eC
 Oh
@@ -24304,8 +24277,8 @@ dq
 cY
 cY
 OS
-jr
-jr
+El
+El
 El
 eC
 Oh
@@ -24498,8 +24471,8 @@ dq
 bl
 bl
 BJ
-vf
-vf
+BE
+BE
 BE
 eC
 Oh
@@ -24692,7 +24665,7 @@ dq
 dq
 bl
 BJ
-vf
+BE
 BE
 BE
 eC
@@ -24885,7 +24858,7 @@ dq
 dq
 dq
 dq
-pM
+bV
 XO
 El
 El
@@ -25079,7 +25052,7 @@ dq
 dq
 dq
 dq
-YW
+ev
 BE
 BE
 BE
