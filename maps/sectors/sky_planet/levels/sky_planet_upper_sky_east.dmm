@@ -1777,6 +1777,7 @@
 /area/sector/sky_planet/station_city/garrison)
 "Ik" = (
 /obj/machinery/door/airlock/command,
+/obj/map_helper/access_helper/airlock/offmap,
 /turf/simulated/floor/wood,
 /area/sector/sky_planet/station_city/commander)
 "Ip" = (
@@ -1866,6 +1867,7 @@
 /area/sector/sky_planet/sky)
 "Kr" = (
 /obj/machinery/door/airlock/security,
+/obj/map_helper/access_helper/airlock/offmap,
 /turf/simulated/floor/tiled/techfloor,
 /area/sector/sky_planet/station_city/officers)
 "Ky" = (
@@ -2211,6 +2213,7 @@
 /area/sector/sky_planet/rock)
 "RU" = (
 /obj/machinery/door/airlock/security,
+/obj/map_helper/access_helper/airlock/offmap,
 /turf/simulated/floor/tiled/techfloor,
 /area/sector/sky_planet/station_city/range)
 "RV" = (
@@ -2235,6 +2238,7 @@
 /area/sector/sky_planet/rock)
 "Sr" = (
 /obj/machinery/door/airlock/security,
+/obj/map_helper/access_helper/airlock/offmap,
 /turf/simulated/floor/tiled/techfloor,
 /area/sector/sky_planet/station_city/garrison)
 "Sz" = (

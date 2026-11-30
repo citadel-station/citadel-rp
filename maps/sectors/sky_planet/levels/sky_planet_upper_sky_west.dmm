@@ -21,6 +21,7 @@
 /obj/effect/floor_decal/corner/red/diagonal,
 /obj/machinery/door/airlock/security,
 /obj/effect/floor_decal/corner/red/diagonal,
+/obj/map_helper/access_helper/airlock/offmap,
 /turf/simulated/floor/tiled/techfloor,
 /area/sector/sky_planet/station_city/police)
 "ae" = (
@@ -494,6 +495,7 @@
 "bS" = (
 /obj/machinery/door/airlock/security,
 /obj/effect/floor_decal/corner/red/diagonal,
+/obj/map_helper/access_helper/airlock/offmap,
 /turf/simulated/floor/tiled/techfloor,
 /area/sector/sky_planet/station_city/police)
 "bT" = (
@@ -785,6 +787,12 @@
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/sector/sky_planet/racing_station/dock)
+"di" = (
+/obj/machinery/light/small/poi{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/old_tile/white,
+/area/sector/sky_planet/station_city/offices)
 "dj" = (
 /obj/structure/sink/kitchen{
 	dir = 8;
@@ -2866,6 +2874,12 @@
 /obj/structure/bed,
 /turf/simulated/floor/carpet/patterened,
 /area/sector/sky_planet/station_city/appartement)
+"kZ" = (
+/obj/machinery/light{
+	dir = 2
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/sector/sky_planet/station_city/dock)
 "la" = (
 /obj/machinery/telecomms/relay/preset/telecomms,
 /turf/simulated/floor/tiled/techfloor/grid,
@@ -3253,6 +3267,7 @@
 /area/sector/sky_planet/station_city/police)
 "mx" = (
 /obj/machinery/door/airlock/security/armory,
+/obj/map_helper/access_helper/airlock/offmap,
 /turf/simulated/floor/tiled/techfloor,
 /area/sector/sky_planet/station_city/police)
 "my" = (
@@ -8350,6 +8365,7 @@
 /area/sector/sky_planet/occulum)
 "Ff" = (
 /obj/machinery/door/airlock/security,
+/obj/map_helper/access_helper/airlock/offmap,
 /turf/simulated/floor/tiled/techfloor,
 /area/sector/sky_planet/station_city/police)
 "Fg" = (
@@ -9286,6 +9302,12 @@
 	},
 /turf/simulated/floor/tiled/old_cargo/gray,
 /area/sector/sky_planet/station_city/offices)
+"Ip" = (
+/obj/structure/bed/chair/comfy/red{
+	dir = 4
+	},
+/turf/simulated/floor/wood/indoors,
+/area/sector/sky_planet/station_city/offices)
 "Iq" = (
 /obj/structure/table/steel_reinforced,
 /obj/effect/floor_decal/spline/plain{
@@ -10158,6 +10180,7 @@
 "LD" = (
 /obj/machinery/door/airlock/security,
 /obj/effect/floor_decal/corner/red/diagonal,
+/obj/map_helper/access_helper/airlock/offmap,
 /turf/simulated/floor/tiled/techfloor,
 /area/sector/sky_planet/station_city/prison)
 "LE" = (
@@ -33278,7 +33301,7 @@ dX
 dX
 Tx
 TG
-um
+Mq
 um
 um
 um
@@ -33672,7 +33695,7 @@ yp
 Ac
 Ac
 Ac
-um
+kZ
 TG
 uk
 zF
@@ -35224,7 +35247,7 @@ Ac
 rh
 Qt
 GT
-um
+kZ
 TG
 uk
 zF
@@ -35606,7 +35629,7 @@ IC
 yt
 yt
 TG
-um
+Mq
 um
 um
 um
@@ -38123,7 +38146,7 @@ uk
 yW
 EX
 EX
-ju
+Ip
 EX
 EX
 yW
@@ -39290,7 +39313,7 @@ EX
 gL
 EX
 EX
-EX
+Ic
 EX
 yW
 yW
@@ -39477,7 +39500,7 @@ uk
 yW
 yW
 yW
-HX
+di
 vs
 Tb
 EX
@@ -40264,7 +40287,7 @@ EX
 EX
 yW
 EX
-EX
+SD
 yW
 yW
 yW
@@ -41428,7 +41451,7 @@ EX
 EX
 yW
 EX
-EX
+SD
 yW
 yW
 yW
