@@ -214,6 +214,13 @@
 	},
 /turf/simulated/floor/wood/indoors,
 /area/hallway/strelka/deck2)
+"ax" = (
+/obj/machinery/atmospherics/pipe/simple/visible/yellow,
+/obj/spawner/window/low_wall/borosillicate/reinforced/firelocks,
+/turf/simulated/floor/reinforced/nitrogen{
+	initial_gas_mix = "n2=82.1472;TEMP=293.15"
+	},
+/area/engineering/strelka/engine)
 "aA" = (
 /obj/machinery/atmospherics/pipe/simple/visible/green,
 /turf/simulated/wall/r_wall/prepainted,
@@ -1179,10 +1186,6 @@
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/maintenance/strelka/eva)
-"dg" = (
-/obj/spawner/window/low_wall/borosillicate/reinforced/firelocks,
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/engineering/strelka/engine)
 "dh" = (
 /obj/machinery/door/airlock/glass/engineering{
 	name = "Atmospherics, Hardstorage & Monitoring"
@@ -1501,6 +1504,15 @@
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/security/strelka/reception)
+"dP" = (
+/obj/structure/railing{
+	dir = 4
+	},
+/obj/structure/cable/white{
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/airless,
+/area/space)
 "dQ" = (
 /obj/structure/cable/white{
 	icon_state = "1-4"
@@ -2862,6 +2874,13 @@
 	},
 /turf/simulated/floor/roguetown/church_marble,
 /area/hallway/strelka/deck2)
+"hq" = (
+/obj/machinery/atmospherics/pipe/simple/visible/red,
+/obj/machinery/fusion_fuel_injector/mapped{
+	id_tag = "engine-i"
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/engineering/strelka/engine)
 "hr" = (
 /turf/simulated/wall/r_wall/prepainted,
 /area/medical/strelka/psywardroom)
@@ -2975,7 +2994,6 @@
 "hH" = (
 /obj/structure/table/reinforced,
 /obj/fiftyspawner/deuterium,
-/obj/structure/railing/grey,
 /obj/machinery/camera/network/engineering{
 	dir = 4
 	},
@@ -2988,7 +3006,6 @@
 /obj/machinery/atmospherics/component/unary/vent_scrubber/on{
 	dir = 8
 	},
-/obj/machinery/air_alarm/east_mount,
 /turf/simulated/floor/plating/indoors,
 /area/maintenance/strelka/bridge)
 "hJ" = (
@@ -3170,6 +3187,15 @@
 /obj/machinery/meter,
 /turf/simulated/floor/plating,
 /area/engineering/atmos/strelka/engineering/atmos)
+"if" = (
+/obj/structure/railing/grey{
+	dir = 1
+	},
+/obj/structure/railing/grey{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/engineering/strelka/engine)
 "ih" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
@@ -3879,12 +3905,9 @@
 /area/strelka/explo)
 "ki" = (
 /obj/machinery/atmospherics/pipe/simple/visible/red{
-	dir = 4
+	dir = 10
 	},
-/obj/spawner/window/low_wall/borosillicate/reinforced/firelocks,
-/turf/simulated/floor/reinforced/nitrogen{
-	initial_gas_mix = "n2=82.1472;TEMP=293.15"
-	},
+/turf/simulated/floor/tiled/techfloor/grid,
 /area/engineering/strelka/engine)
 "kj" = (
 /obj/effect/floor_decal/spline/fancy/wood{
@@ -4569,11 +4592,10 @@
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/engineering/hallway/strelka/engineering)
 "md" = (
-/obj/spawner/window/low_wall/borosillicate/reinforced/firelocks,
 /obj/machinery/atmospherics/pipe/simple/visible/yellow{
 	dir = 5
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/techfloor/grid,
 /area/engineering/strelka/engine)
 "me" = (
 /obj/spawner/window/low_wall/reinforced/firelocks,
@@ -5546,9 +5568,6 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 10
-	},
-/obj/machinery/light{
-	dir = 4
 	},
 /turf/simulated/floor/plating/indoors,
 /area/maintenance/strelka/bridge)
@@ -8397,6 +8416,12 @@
 /obj/machinery/camera/network/security,
 /turf/simulated/floor/tiled/monowhite,
 /area/space)
+"vs" = (
+/obj/machinery/light{
+	dir = 4
+	},
+/turf/simulated/floor/plating/indoors,
+/area/maintenance/strelka/bridge)
 "vt" = (
 /obj/machinery/shield_diffuser,
 /turf/space,
@@ -8788,6 +8813,10 @@
 /obj/structure/table/steel_reinforced,
 /turf/simulated/floor/tiled/monotechmaint,
 /area/shuttle/excursion/strelka)
+"wv" = (
+/obj/machinery/air_alarm/east_mount,
+/turf/simulated/floor/plating/indoors,
+/area/maintenance/strelka/bridge)
 "ww" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 8
@@ -9355,15 +9384,6 @@
 	},
 /turf/simulated/floor/wood/indoors,
 /area/engineering/hallway/strelka/engineering)
-"xV" = (
-/obj/structure/railing/grey{
-	dir = 4
-	},
-/obj/structure/railing/grey{
-	dir = 1
-	},
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/engineering/strelka/engine)
 "xW" = (
 /obj/structure/cable/blue{
 	icon_state = "1-2"
@@ -9426,10 +9446,6 @@
 /obj/machinery/atmospherics/pipe/simple/visible/cyan{
 	dir = 5
 	},
-/obj/machinery/atmospherics/pipe/simple/visible/red{
-	dir = 10
-	},
-/obj/spawner/window/low_wall/borosillicate/reinforced/firelocks,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/engineering/strelka/engine)
 "yd" = (
@@ -11664,7 +11680,6 @@
 /area/security/strelka/cell1)
 "Dn" = (
 /obj/machinery/atmospherics/pipe/simple/visible/cyan,
-/obj/structure/railing/grey,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/engineering/strelka/engine)
 "Ds" = (
@@ -11680,6 +11695,12 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/simulated/floor/plating,
 /area/engineering/hallway/strelka/engineering)
+"Du" = (
+/obj/structure/cable/yellow{
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/engineering/strelka/engine)
 "Dw" = (
 /obj/structure/cable/orange{
 	icon_state = "4-8"
@@ -11730,12 +11751,6 @@
 	},
 /turf/simulated/floor/airless,
 /area/space)
-"DD" = (
-/obj/machinery/fusion_fuel_injector/mapped{
-	id_tag = "engine-i"
-	},
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/engineering/strelka/engine)
 "DF" = (
 /obj/machinery/media/jukebox,
 /obj/effect/floor_decal/techfloor{
@@ -11875,6 +11890,10 @@
 /obj/machinery/camera/network/security{
 	dir = 1
 	},
+/turf/simulated/floor/airless,
+/area/space)
+"Ed" = (
+/obj/structure/marker_beacon/yellow,
 /turf/simulated/floor/airless,
 /area/space)
 "Ef" = (
@@ -12388,8 +12407,8 @@
 /obj/machinery/atmospherics/pipe/simple/visible/red{
 	dir = 6
 	},
-/obj/spawner/window/low_wall/borosillicate/reinforced/firelocks,
-/turf/simulated/floor/plating,
+/obj/structure/railing/grey,
+/turf/simulated/floor/tiled/techfloor/grid,
 /area/engineering/strelka/engine)
 "Fs" = (
 /obj/structure/railing/grey,
@@ -12418,6 +12437,13 @@
 /obj/machinery/door/window/northleft,
 /turf/simulated/floor/carpet/patterened/blue,
 /area/hallway/strelka/deck2)
+"Fu" = (
+/obj/machinery/atmospherics/pipe/simple/visible/red,
+/obj/spawner/window/low_wall/borosillicate/reinforced/firelocks,
+/turf/simulated/floor/reinforced/nitrogen{
+	initial_gas_mix = "n2=82.1472;TEMP=293.15"
+	},
+/area/engineering/strelka/engine)
 "Fv" = (
 /obj/machinery/telecomms/server/presets/command,
 /turf/simulated/floor/tiled/techfloor/grid,
@@ -13155,9 +13181,6 @@
 "Hq" = (
 /obj/machinery/atmospherics/pipe/manifold/visible/yellow{
 	dir = 8
-	},
-/obj/structure/railing/grey{
-	dir = 1
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/engineering/strelka/engine)
@@ -14169,15 +14192,6 @@
 	},
 /turf/simulated/floor/roguetown/church_marble,
 /area/hallway/strelka/deck2)
-"Kq" = (
-/obj/structure/railing/grey{
-	dir = 1
-	},
-/obj/structure/railing/grey{
-	dir = 8
-	},
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/engineering/strelka/engine)
 "Kr" = (
 /obj/machinery/suit_storage_unit/search_and_rescue,
 /obj/machinery/camera/network/security{
@@ -14334,13 +14348,11 @@
 /turf/simulated/floor/carpet/turcarpet,
 /area/bridge/strelka/iaa)
 "KM" = (
+/obj/structure/railing/grey,
 /obj/machinery/atmospherics/pipe/simple/visible/red{
-	dir = 5
+	dir = 4
 	},
-/obj/spawner/window/low_wall/borosillicate/reinforced/firelocks,
-/turf/simulated/floor/reinforced/nitrogen{
-	initial_gas_mix = "n2=82.1472;TEMP=293.15"
-	},
+/turf/simulated/floor/tiled/techfloor/grid,
 /area/engineering/strelka/engine)
 "KN" = (
 /obj/machinery/power/port_gen/pacman{
@@ -14400,9 +14412,6 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/visible/red{
 	dir = 4
-	},
-/obj/structure/railing/grey{
-	dir = 8
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/engineering/strelka/engine)
@@ -15088,13 +15097,6 @@
 	},
 /turf/simulated/wall/r_wall/prepainted,
 /area/shuttle/emt/strelka/main)
-"MG" = (
-/obj/machinery/fusion_fuel_injector/mapped{
-	dir = 1;
-	id_tag = "engine-i"
-	},
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/engineering/strelka/engine)
 "MH" = (
 /obj/machinery/atmospherics/component/unary/freezer{
 	dir = 8;
@@ -15490,13 +15492,6 @@
 /obj/machinery/computer/timeclock/premade/west,
 /turf/simulated/floor/wood/indoors,
 /area/engineering/hallway/strelka/engineering)
-"NN" = (
-/obj/structure/closet/masks,
-/obj/structure/railing/grey{
-	dir = 1
-	},
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/engineering/strelka/engine)
 "NO" = (
 /turf/simulated/wall/r_wall/prepainted,
 /area/shuttle/emt/strelka/main)
@@ -15946,9 +15941,6 @@
 /obj/machinery/atmospherics/component/unary/vent_pump/on{
 	dir = 8
 	},
-/obj/machinery/light{
-	dir = 4
-	},
 /turf/simulated/floor/plating/indoors,
 /area/maintenance/strelka/bridge)
 "OV" = (
@@ -16013,9 +16005,6 @@
 	},
 /obj/structure/cable/yellow{
 	icon_state = "2-4"
-	},
-/obj/structure/railing/grey{
-	dir = 8
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/engineering/strelka/engine)
@@ -17143,11 +17132,10 @@
 /turf/simulated/floor/wood/indoors,
 /area/engineering/hallway/strelka/engineering)
 "Rr" = (
-/obj/spawner/window/low_wall/borosillicate/reinforced/firelocks,
 /obj/machinery/atmospherics/pipe/simple/visible/yellow{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/techfloor/grid,
 /area/engineering/strelka/engine)
 "Rs" = (
 /obj/structure/table/carbon/reinforced,
@@ -18609,6 +18597,16 @@
 /obj/item/folder/red,
 /turf/simulated/floor/tiled/asteroid_steel,
 /area/security/strelka/detective/lab)
+"Vy" = (
+/obj/structure/railing/grey,
+/obj/structure/railing/grey{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/visible/red{
+	dir = 5
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/engineering/strelka/engine)
 "Vz" = (
 /obj/structure/cable/orange{
 	icon_state = "4-8"
@@ -18906,7 +18904,6 @@
 /obj/machinery/atmospherics/pipe/simple/visible/yellow{
 	dir = 10
 	},
-/obj/spawner/window/low_wall/borosillicate/reinforced/firelocks,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/engineering/strelka/engine)
 "Wm" = (
@@ -19700,6 +19697,15 @@
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/bridge/strelka/hallway)
+"XN" = (
+/obj/structure/railing/grey{
+	dir = 8
+	},
+/obj/structure/railing/grey{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/engineering/strelka/engine)
 "XO" = (
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/engineering/hallway/strelka/engineering)
@@ -19893,13 +19899,6 @@
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled/dark,
 /area/engineering/hallway/strelka/engineering)
-"Yr" = (
-/obj/structure/railing/grey,
-/obj/structure/railing/grey{
-	dir = 8
-	},
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/engineering/strelka/engine)
 "Yu" = (
 /obj/structure/cable/white{
 	icon_state = "0-2"
@@ -20404,6 +20403,14 @@
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/hallway/strelka/deck2)
+"ZT" = (
+/obj/machinery/atmospherics/pipe/simple/visible/yellow,
+/obj/machinery/fusion_fuel_injector/mapped{
+	dir = 1;
+	id_tag = "engine-i"
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/engineering/strelka/engine)
 "ZU" = (
 /obj/structure/cable/cyan{
 	icon_state = "1-2"
@@ -31230,15 +31237,15 @@ Uq
 TW
 vC
 vC
-nc
-nc
-nc
-nc
-nu
-nc
-nc
-nc
-nc
+vC
+vC
+vC
+vC
+KP
+vC
+vC
+vC
+vC
 vC
 vC
 Ok
@@ -31424,16 +31431,16 @@ fT
 cw
 vC
 hH
-dg
-QC
-QC
-QC
-QC
-QC
-QC
-QC
-dg
-NN
+Dh
+xx
+nc
+nc
+nu
+nc
+nc
+Vv
+Dh
+Md
 Md
 Ok
 Qe
@@ -31617,17 +31624,17 @@ ON
 ON
 cw
 Hf
+Dh
+Dh
 xx
-dg
+nc
 QC
 QC
 QC
-QC
-QC
-QC
-QC
-dg
+nc
 Vv
+Dh
+Dh
 KD
 XD
 oD
@@ -31811,17 +31818,17 @@ zG
 OY
 Dh
 Dh
+Dh
+Dh
 Mr
 nc
 QC
-QC
-QC
 Cb
 QC
-QC
-QC
 nc
-xV
+if
+Dh
+Dh
 Dh
 BO
 Ti
@@ -32004,19 +32011,19 @@ vC
 dX
 cC
 Gj
-xx
-DD
+Dh
+Dh
 Fr
+hq
+Fu
 mR
-QC
-QC
 aj
-QC
-QC
 ed
+ax
+ZT
 md
-MG
-Vv
+Dh
+Dh
 NR
 KB
 JS
@@ -32199,17 +32206,17 @@ hn
 wk
 Gj
 Dh
-Yr
+Dh
 ki
-QC
-QC
+Vy
+nc
 QC
 fD
 QC
-QC
-QC
+nc
+XN
 Rr
-Kq
+Dh
 Dh
 NR
 gx
@@ -32401,7 +32408,7 @@ nc
 eM
 nc
 nc
-nc
+Vv
 Wl
 Hq
 tH
@@ -32595,8 +32602,8 @@ Iy
 bl
 va
 qS
-qS
-qS
+Du
+Du
 Hr
 VD
 Sp
@@ -43657,7 +43664,7 @@ yO
 yO
 yO
 BI
-yO
+WF
 WF
 OU
 hI
@@ -43853,9 +43860,9 @@ og
 EQ
 Kd
 WF
-VF
-VF
-VF
+vs
+wv
+vs
 VF
 VF
 VF
@@ -44218,12 +44225,12 @@ KP
 KP
 KP
 KP
-hd
-br
-br
-br
-br
-GW
+dC
+Ed
+FB
+FB
+FB
+Ed
 QZ
 EX
 VR
@@ -44241,13 +44248,13 @@ YN
 wH
 gm
 lO
-DR
-br
-cx
-cx
-cx
-cx
-Lv
+FB
+Ed
+FB
+FB
+FB
+Ed
+xp
 KP
 KP
 KP
@@ -44412,12 +44419,12 @@ KP
 KP
 KP
 KP
-KP
-KP
-KP
-KP
-KP
-dC
+hd
+br
+br
+br
+br
+GW
 yp
 qA
 sK
@@ -44435,13 +44442,13 @@ fF
 Ve
 CU
 gr
-xp
-KP
-KP
-KP
-KP
-KP
-KP
+DR
+br
+cx
+cx
+cx
+dP
+Lv
 KP
 KP
 KP
@@ -44609,7 +44616,7 @@ KP
 KP
 KP
 KP
-KP
+BH
 KP
 dC
 QN
@@ -44631,7 +44638,7 @@ yO
 UU
 xp
 KP
-KP
+BH
 KP
 KP
 KP
@@ -44803,7 +44810,7 @@ KP
 KP
 KP
 KP
-KP
+BH
 KP
 Sx
 lg
@@ -44825,7 +44832,7 @@ yO
 Za
 po
 KP
-KP
+BH
 KP
 KP
 KP
@@ -44997,7 +45004,7 @@ KP
 KP
 KP
 KP
-KP
+BH
 KP
 Sx
 lg
@@ -45019,7 +45026,7 @@ yO
 Za
 po
 KP
-KP
+BH
 KP
 KP
 KP
@@ -45191,7 +45198,7 @@ KP
 KP
 KP
 KP
-KP
+BH
 KP
 Sx
 Ea
@@ -45213,7 +45220,7 @@ yO
 sx
 po
 KP
-KP
+BH
 KP
 KP
 KP

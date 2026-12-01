@@ -6596,6 +6596,10 @@
 	},
 /turf/simulated/wall/r_wall/prepainted/civilian,
 /area/shuttle/civvie/strelka)
+"Cg" = (
+/obj/machinery/door/firedoor,
+/turf/simulated/floor/plating/indoors,
+/area/maintenance/strelka/civ)
 "Cl" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden{
 	dir = 4
@@ -8896,7 +8900,6 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/door/airlock/maintenance,
 /obj/machinery/door/firedoor,
 /turf/simulated/floor/plating/indoors,
 /area/maintenance/strelka/civ)
@@ -34171,9 +34174,9 @@ EX
 rP
 ZM
 JU
-ol
-ol
-ol
+Cg
+Lf
+Lf
 Lf
 GZ
 ol
