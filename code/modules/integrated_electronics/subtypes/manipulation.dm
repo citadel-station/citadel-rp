@@ -853,7 +853,7 @@
 	activate_pin(3)
 
 //Renamer made to rename other circuits. Useful for making HUDs for your machines.
-/obj/item/integrated_circuit/manipulation/relabeller
+/obj/item/integrated_circuit/manipulation/relabeler
 	name = "relabeler"
 	desc = "A small circuit that renames other circuits in the assembly.  Useful for inputs."
 	icon_state = "internalbm"
@@ -864,7 +864,7 @@
 	power_draw_per_use = 1
 	spawn_flags = IC_SPAWN_DEFAULT|IC_SPAWN_RESEARCH
 
-/obj/item/integrated_circuit/manipulation/relabeller/do_work(ord)
+/obj/item/integrated_circuit/manipulation/relabeler/do_work(ord)
 	var/obj/item/integrated_circuit/target = get_pin_data_as_type(IC_INPUT, 1, /obj/item/integrated_circuit)
 	if(!assembly || target.loc != assembly)
 		return
