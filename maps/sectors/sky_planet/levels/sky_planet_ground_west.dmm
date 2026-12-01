@@ -173,7 +173,7 @@
 "hG" = (
 /obj/structure/closet/crate/corporate/nanotrasen,
 /obj/random/multiple/mechtool,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "hN" = (
 /obj/structure/salvageable/console_broken_os,
@@ -286,7 +286,7 @@
 "mT" = (
 /obj/structure/table/steel,
 /obj/item/reagent_containers/food/snacks/ribplate,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "nb" = (
 /obj/structure/flora/rock/rock2,
@@ -329,7 +329,7 @@
 /area/sector/sky_planet/ground)
 "od" = (
 /obj/structure/ore_box,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "ol" = (
 /turf/simulated/floor/holofloor/tiled/dark,
@@ -381,7 +381,7 @@
 /obj/item/clothing/under/overalls,
 /obj/item/clothing/under/overalls_fem,
 /obj/item/clothing/under/overalls_fem,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "qm" = (
 /turf/simulated/floor/tiled/techfloor/lythios43c,
@@ -555,7 +555,7 @@
 	pixel_y = 15;
 	pixel_x = 6
 	},
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "xW" = (
 /obj/structure/sandbag,
@@ -611,7 +611,7 @@
 /area/sector/sky_planet/ground)
 "zm" = (
 /obj/structure/closet/crate/corporate/nanotrasen,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "zq" = (
 /obj/structure/catwalk,
@@ -672,14 +672,14 @@
 "Cb" = (
 /obj/structure/table/steel,
 /obj/random/drinkbottle,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "Ch" = (
 /obj/structure/closet/crate/corporate/nanotrasen,
 /obj/item/pickaxe/drill,
 /obj/item/pickaxe/drill,
 /obj/random/multiple/miningdrills,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "CA" = (
 /obj/structure/bed/chair/pew/right{
@@ -725,7 +725,7 @@
 /area/sector/sky_planet/ground/unexplored)
 "Es" = (
 /obj/structure/table/bench/steel,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "Ex" = (
 /obj/spawner/corpse/clown/clownop/space/alt,
@@ -801,7 +801,7 @@
 /area/sector/sky_planet/ground/unexplored)
 "GR" = (
 /obj/structure/inflatable/door,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "GT" = (
 /mob/living/simple_mob/mechanical/corrupt_maint_drone,
@@ -838,7 +838,7 @@
 "HS" = (
 /obj/structure/closet/crate/corporate/nanotrasen,
 /obj/random/ore_bag,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "HT" = (
 /turf/simulated/floor/tiled/techfloor,
@@ -883,7 +883,7 @@
 /obj/item/trash/plate{
 	pixel_y = 10
 	},
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "Jl" = (
 /obj/effect/decal/remains/ribcage,
@@ -909,7 +909,7 @@
 /area/sector/sky_planet/station_city/power)
 "JU" = (
 /obj/structure/table/steel,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "Ke" = (
 /obj/machinery/light/spot/flicker,
@@ -930,7 +930,7 @@
 /obj/item/towel/random,
 /obj/item/towel/random,
 /obj/item/towel/random,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "KK" = (
 /obj/item/flashlight/lantern{
@@ -1044,7 +1044,7 @@
 	pixel_y = 7;
 	pixel_x = 1
 	},
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "ON" = (
 /mob/living/simple_mob/mechanical/combat_drone/lesser,
@@ -1125,7 +1125,7 @@
 /obj/machinery/floodlight{
 	on = 1
 	},
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "Rk" = (
 /obj/machinery/atmospherics/component/binary/pump/high_power/on{
@@ -1138,7 +1138,7 @@
 /turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/station_city/power)
 "Rn" = (
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "Rp" = (
 /obj/structure/flora/rock/rock4,
@@ -1338,7 +1338,7 @@
 /obj/random/mre,
 /obj/random/mre,
 /obj/random/mre,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "WJ" = (
 /obj/random/empty_or_lootable_crate,
@@ -1434,7 +1434,7 @@
 /area/sector/sky_planet/outpost)
 "Zw" = (
 /obj/structure/bed/padded,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 
 (1,1,1) = {"
