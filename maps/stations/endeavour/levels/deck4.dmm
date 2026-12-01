@@ -297,8 +297,10 @@
 	dir = 8
 	},
 /obj/structure/table/reinforced,
-/obj/machinery/photocopier/faxmachine,
 /obj/machinery/fire_alarm/west_mount,
+/obj/machinery/photocopier/faxmachine{
+	department = "Engineering"
+	},
 /turf/simulated/floor/tiled/monotile,
 /area/engineering/engineering_monitoring)
 "akA" = (
