@@ -63,7 +63,7 @@
 /area/sector/sky_planet/station_city/garrison)
 "bd" = (
 /obj/item/spacecash/c500,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "bk" = (
 /turf/simulated/floor/carpet,
@@ -101,7 +101,7 @@
 /area/sector/sky_planet/sky)
 "ce" = (
 /obj/item/spacecash/c10,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "cf" = (
 /turf/simulated/wall/solidrock,
@@ -285,7 +285,7 @@
 /area/sector/sky_planet/sky)
 "fe" = (
 /obj/effect/decal/remains/mummy1,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "fz" = (
 /obj/effect/decal/mecha_wreckage/shuttlecraft,
@@ -516,7 +516,7 @@
 /area/sector/sky_planet/station_city/officers)
 "jT" = (
 /obj/item/clothing/accessory/collar/fluff/goldenstring,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "kg" = (
 /obj/structure/table/bench/wooden,
@@ -602,7 +602,7 @@
 /area/sector/sky_planet/station_city/enlisted)
 "lt" = (
 /obj/item/clothing/gloves/ring/material/gold,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "lw" = (
 /obj/machinery/fitness/heavy/lifter,
@@ -684,7 +684,7 @@
 /area/sector/sky_planet/station_city/range)
 "nW" = (
 /obj/item/digestion_remains/ribcage,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "oe" = (
 /mob/living/simple_mob/humanoid/taj_guerilla/insurgent/automat,
@@ -716,7 +716,7 @@
 /area/sector/sky_planet/station_city/commander)
 "oK" = (
 /obj/item/toy/plushie/carp/gold,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "oN" = (
 /obj/structure/bed/holobed,
@@ -763,7 +763,7 @@
 /area/sector/sky_planet/station_city/fighters)
 "pe" = (
 /obj/effect/decal/remains/tajaran,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "pf" = (
 /turf/simulated/wall/r_wall,
@@ -831,7 +831,7 @@
 /area/sector/sky_planet/station_city/commander)
 "qb" = (
 /obj/random/cash,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "qk" = (
 /obj/machinery/light/small/poi,
@@ -1173,7 +1173,7 @@
 /turf/simulated/floor/wood/sif,
 /area/sector/sky_planet/sky)
 "vK" = (
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "vM" = (
 /obj/structure/railing{
@@ -1326,7 +1326,7 @@
 /area/sector/sky_planet/station_city/garrison)
 "zM" = (
 /obj/item/stack/material/gold,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "zN" = (
 /obj/machinery/light/poi,
@@ -1406,7 +1406,7 @@
 /area/sector/sky_planet/sky)
 "BF" = (
 /obj/structure/statue/gold/hop,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "BJ" = (
 /obj/random/multiple/corp_crate/no_weapons,
@@ -1441,7 +1441,7 @@
 /area/sector/sky_planet/sky)
 "Cf" = (
 /obj/item/coin/gold,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "Cg" = (
 /obj/structure/cable/heavyduty{
@@ -1541,7 +1541,7 @@
 /area/sector/sky_planet/station_city/garrison)
 "DE" = (
 /obj/item/storage/toolbox/gold_fake,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "DF" = (
 /obj/structure/cable/yellow{
@@ -1811,7 +1811,7 @@
 /area/sector/sky_planet/sky)
 "Jt" = (
 /obj/effect/decal/remains/mummy2,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "Ju" = (
 /obj/structure/salvageable/autolathe,
@@ -2005,7 +2005,7 @@
 /area/sector/sky_planet/station_city/fighters)
 "Nu" = (
 /obj/item/reagent_containers/food/drinks/golden_cup,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "Nz" = (
 /turf/simulated/floor/wood/sif/broken,
@@ -2085,7 +2085,7 @@
 /area/sector/sky_planet/sky)
 "PO" = (
 /obj/item/digestion_remains/skull/tajaran,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "PT" = (
 /obj/structure/table/rack/shelf,
@@ -2222,7 +2222,7 @@
 /area/sector/sky_planet/sky)
 "RX" = (
 /obj/effect/decal/remains/ribcage,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "RY" = (
 /obj/structure/salvageable/server,
@@ -2299,7 +2299,7 @@
 /area/sector/sky_planet/sky)
 "Uo" = (
 /obj/item/clothing/ears/earring/stud/gold,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "Ur" = (
 /obj/item/spacecash/c1000,

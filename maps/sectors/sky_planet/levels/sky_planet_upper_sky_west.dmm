@@ -1546,7 +1546,7 @@
 /area/sector/sky_planet/sky)
 "gb" = (
 /obj/random/humanoidremains,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "gc" = (
 /obj/structure/flora/fey/grass/grass3,
@@ -3360,7 +3360,7 @@
 /area/sector/sky_planet/station_city/dock)
 "mJ" = (
 /obj/random/multiple/treasure,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "mK" = (
 /obj/effect/floor_decal/borderfloorblack{
@@ -4961,7 +4961,7 @@
 /area/sector/sky_planet/station_city/offices)
 "sm" = (
 /mob/living/simple_mob/aggressive/dragoon/yellow,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "sp" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/red{
@@ -7692,7 +7692,7 @@
 /area/shuttle/redcomet)
 "CW" = (
 /mob/living/simple_mob/aggressive/dragoon/red,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "CY" = (
 /turf/simulated/wall/r_wall/prepainted/security,
@@ -9628,7 +9628,7 @@
 /area/sector/sky_planet/outpost/docking_port1)
 "Jw" = (
 /obj/random/coin,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "Jy" = (
 /obj/random/multiple/corp_crate/no_weapons,
@@ -13233,7 +13233,7 @@
 /area/sector/sky_planet/station_city/police)
 "WI" = (
 /obj/random/cash,
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "WL" = (
 /obj/item/reagent_containers/glass/bucket,
@@ -13986,7 +13986,7 @@
 /turf/simulated/floor/wood/indoors,
 /area/sector/sky_planet/station_city/restaurant)
 "Zt" = (
-/turf/simulated/floor/outdoors/ash_sand/indoors,
+/turf/simulated/floor/outdoors/dirt/indoors,
 /area/sector/sky_planet/rock)
 "Zv" = (
 /obj/machinery/door/airlock,
