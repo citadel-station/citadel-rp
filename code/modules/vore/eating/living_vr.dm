@@ -688,6 +688,8 @@
 
 			if(istype(U,/obj/item/material/kitchen/utensil/fork))
 				S += "stabbing pains."
+			else if(istype(U,/obj/item/material/kitchen/utensil/chopsticks))
+				S += "stabbing pains and splinters."
 			else
 				S += "the last scoop."
 			to_chat(src, "<span class='notice'>[S]</span>")
