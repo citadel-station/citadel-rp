@@ -1,0 +1,5 @@
+author: "its-helvi"
+delete-after: True
+changes:
+  - rscadd: "Medical and xenobiology-knowing roles can see genders on examine."
+  - bugfix: "Nanotrasen would like to remind their crew to avoid throwing slime cores, chemical bottles, and other potentially-fragile objects at smart fridges."

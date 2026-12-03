@@ -1,0 +1,14 @@
+author: "anon841-afk"
+delete-after: True
+changes:
+  - rscadd: "papercode screen output allows [br] for linebreaks, amongst others"
+  - rscadd: "list converter circuit for converting entries en masse"
+  - rscadd: "timer circuit"
+  - tweak: "camera circuits now capture visible emotes + showmessage output"
+  - tweak: "belt clip assembly now equipable on belt slot, pen assembly can use ear slot"
+  - tweak: "circuit tools fit on belts"
+  - tweak: "detailer now has verb for colour wheel (context menu)"
+  - bugfix: "integrated clock now works as a clock"
+  - bugfix: "sci borgs can hold circuit tools"
+  - bugfix: "removing cells now triggers power loss (farewell, perma lights)"
+  - bugfix: "internal battery monitor now monitors internal battery (lol)"
