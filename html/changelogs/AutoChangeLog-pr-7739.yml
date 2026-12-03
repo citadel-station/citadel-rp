@@ -1,6 +1,0 @@
-author: "its-helvi"
-delete-after: True
-changes:
-  - bugfix: "reagent filters work"
-  - bugfix: "custom filters work"
-  - tweak: "string filter reworked to let custom filters not need to worry about strings, since it had no reason to exist anyway"

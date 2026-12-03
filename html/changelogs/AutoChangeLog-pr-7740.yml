@@ -1,7 +1,0 @@
-author: "its-helvi"
-delete-after: True
-changes:
-  - rscadd: "chopsticks"
-  - tweak: "service vendors contain chopsticks"
-  - bugfix: "eating the last bit of food with a utensil makes it drop its trash item"
-  - tweak: "eating with utensils is slower than eating with your hand, because if you're bothering to use a utensil you probably want to roleplay a bit"
