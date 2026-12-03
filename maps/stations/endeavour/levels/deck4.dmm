@@ -20085,6 +20085,9 @@
 /obj/effect/floor_decal/corner/black/border{
 	dir = 10
 	},
+/obj/machinery/computer/cryopod/robot{
+	pixel_y = -30
+	},
 /turf/simulated/floor/tiled/monowhite,
 /area/engineering/drone_fabrication)
 "spY" = (
