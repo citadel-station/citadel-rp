@@ -599,6 +599,11 @@
 	},
 /turf/simulated/floor,
 /area/sector/sky_planet/outpost)
+"zb" = (
+/obj/structure/filingcabinet/chestdrawer,
+/obj/item/paper/motov_intelligence,
+/turf/simulated/floor/tiled/monotechmaint,
+/area/sector/sky_planet/station_city/power)
 "zc" = (
 /obj/machinery/light/flicker{
 	dir = 8
@@ -1155,7 +1160,7 @@
 /turf/simulated/floor/outdoors/rocks/outdoors,
 /area/sector/sky_planet/ground)
 "RD" = (
-/mob/living/simple_mob/humanoid/taj_guerilla/insurgent/dual_pistols/merc_faction,
+/mob/living/simple_mob/humanoid/taj_guerilla/insurgent/dual_pistols,
 /turf/simulated/floor/tiled/monotechmaint,
 /area/sector/sky_planet/station_city/power)
 "RZ" = (
@@ -34014,7 +34019,7 @@ qD
 HF
 rO
 rO
-HF
+zb
 sx
 EK
 EK
