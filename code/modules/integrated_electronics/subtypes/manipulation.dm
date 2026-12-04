@@ -852,6 +852,38 @@
 
 	activate_pin(3)
 
+//Renamer made to rename other circuits. Useful for making HUDs for your machines.
+/obj/item/integrated_circuit/manipulation/relabeler
+	name = "relabeler"
+	desc = "A small circuit that renames other circuits in the assembly.  Useful for inputs."
+	icon_state = "internalbm"
+	extended_desc = "This circuit accepts a string as input, and can be pulsed to rename another circuit."
+	inputs = list("target" = IC_PINTYPE_REF,"name" = IC_PINTYPE_STRING)
+	outputs = list("current name" = IC_PINTYPE_STRING)
+	activators = list("rename" = IC_PINTYPE_PULSE_IN,"get name" = IC_PINTYPE_PULSE_IN,"pulse out" = IC_PINTYPE_PULSE_OUT)
+	power_draw_per_use = 1
+	spawn_flags = IC_SPAWN_DEFAULT|IC_SPAWN_RESEARCH
+
+/obj/item/integrated_circuit/manipulation/relabeler/do_work(ord)
+	var/obj/item/integrated_circuit/target = get_pin_data_as_type(IC_INPUT, 1, /obj/item/integrated_circuit)
+	if(!assembly || target.loc != assembly)
+		return
+	switch(ord)
+		if(1)
+			var/new_name = sanitizeSafe(get_pin_data(IC_INPUT, 2),MAX_NAME_LEN)
+			if(new_name)
+				target.displayed_name = new_name
+				var/index = assembly.assembly_components.Find(target)
+				assembly.ui_circuit_props.Cut(index, 1 + index)
+				assembly.ui_circuit_props.Insert(index, list(list("name" = new_name,"ref" = REF(target),"removable" = removable,"input" = target.can_be_asked_input)))
+
+		else
+			set_pin_data(IC_OUTPUT, 1, target.displayed_name)
+			push_data()
+
+	activate_pin(3)
+
+
 /obj/item/integrated_circuit/manipulation/weapon_firing
 	name = "weapon firing mechanism"
 	desc = "This somewhat complicated system allows one to slot in a gun, direct it towards a position, and remotely fire it."
