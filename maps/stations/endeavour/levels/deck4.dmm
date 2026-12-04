@@ -13054,10 +13054,10 @@
 /obj/machinery/door/firedoor{
 	dir = 8
 	},
-/obj/map_helper/access_helper/airlock/station/maintenance,
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
+/obj/map_helper/access_helper/airlock/station/engineering/department,
 /turf/simulated/floor/plating,
 /area/station/engineering/substation/deck4amidships/endeavour)
 "lGl" = (
@@ -17376,6 +17376,7 @@
 "pEy" = (
 /obj/structure/table/steel,
 /obj/item/storage/bag/circuits/basic,
+/obj/item/integrated_circuit_printer,
 /turf/simulated/floor,
 /area/storage/tech)
 "pEH" = (
