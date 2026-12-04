@@ -7,9 +7,10 @@
 /datum/gm_action/gravity/set_up()
 	length = rand(length, length * 5)
 	// Setup which levels we will disrupt gravit on.
-	zLevels = (LEGACY_MAP_DATUM).station_levels.Copy()
-	for(var/datum/planet/P in SSplanets.planets)
-		zLevels -= P.expected_z_levels
+	// Only true space stations / ships are affected, not planet-based stations.
+	zLevels = list()
+	if(!SSplanets.any_levels_on_planet((LEGACY_MAP_DATUM).station_levels))
+		zLevels = (LEGACY_MAP_DATUM).station_levels.Copy()
 
 /datum/gm_action/gravity/announce()
 	command_announcement.Announce("Feedback surge detected in mass-distributions systems. Artificial gravity has been disabled whilst the system \
@@ -33,4 +34,7 @@
 		command_announcement.Announce("Gravity generators are again functioning within normal parameters. Sorry for any inconvenience.", "Gravity Restored")
 
 /datum/gm_action/gravity/get_weight()
+	// Never picked on planet-based stations.
+	if(SSplanets.any_levels_on_planet((LEGACY_MAP_DATUM).station_levels))
+		return 0
 	return 30 + (metric.count_people_in_department(DEPARTMENT_EVERYONE) * 20)
