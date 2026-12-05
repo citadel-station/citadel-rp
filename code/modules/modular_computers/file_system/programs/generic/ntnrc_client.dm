@@ -193,6 +193,7 @@
 
 	data["active_channel"] = active_channel
 	data["username"] = username
+	data["selfref"] = ref(src)
 	data["adminmode"] = netadmin_mode
 	var/datum/ntnet_conversation/channel = ntnet_global.get_chat_channel_by_id(active_channel)
 	if(channel)
@@ -208,7 +209,9 @@
 				authed = TRUE
 			var/datum/computer_file/program/chatclient/cl = C
 			clients.Add(list(list(
-				"name" = cl.username
+				"name" = cl.username,
+				"muted" = (cl in channel.muted_clients),
+				"ref" = ref(cl)
 			)))
 		data["authed"] = authed
 		//no fishing for ui data allowed

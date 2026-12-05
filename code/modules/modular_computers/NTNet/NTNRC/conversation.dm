@@ -6,6 +6,7 @@ var/global/ntnrc_uid = 0
 	var/datum/computer_file/program/chatclient/operator // "Administrator" of this channel. Creator starts as channel's operator,
 	var/list/messages = list()
 	var/list/clients = list()
+	var/list/muted_clients = list()
 	var/password
 
 /datum/ntnet_conversation/New()
@@ -63,3 +64,15 @@ var/global/ntnrc_uid = 0
 
 	add_status_message("[client.username] has changed channel title from [title] to [newtitle]")
 	title = newtitle
+
+/datum/ntnet_conversation/proc/mute_client(var/datum/computer_file/program/chatclient/C)
+	if(!istype(C) || C == operator) // can't mute an admin
+		return
+	muted_clients.Add(C)
+	add_status_message("[C.username] has been muted.")
+
+/datum/ntnet_conversation/proc/unmute_client(var/datum/computer_file/program/chatclient/C)
+	if(!istype(C) || !(C in muted_clients))
+		return
+	muted_clients.Remove(C)
+	add_status_message("[C.username] has been unmuted.")
