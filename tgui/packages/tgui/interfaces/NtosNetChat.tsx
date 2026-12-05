@@ -111,7 +111,7 @@ export const NtosNetChat = (props) => {
                 <Stack.Item grow>
                   <Button.Input
                     fluid
-                    content="New Channel..."
+                    buttonText="New Channel..."
                     onCommit={(value) => act('PRG_newchannel', {
                       new_channel_name: value,
                     })} />
@@ -264,8 +264,8 @@ export const NtosNetChat = (props) => {
                         <>
                           <Button.Input
                             fluid
-                            content="Save log..."
-                            value='new_loc'
+                            buttonText="Save log..."
+                            value='new_log'
                             onCommit={(value) => act('PRG_savelog', {
                               log_name: value,
                             })} />
