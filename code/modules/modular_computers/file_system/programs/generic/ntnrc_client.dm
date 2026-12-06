@@ -93,7 +93,10 @@
 				netadmin_mode = TRUE
 				return TRUE
 		if("PRG_changename")
-			var/newname = reject_bad_text(params["new_name"])
+			var/newname = reject_bad_text(params["new_name"], max_length = 64)
+			if(!newname)
+				return
+			newname = replacetext(newname, regex(@"[^\w]", "g"), "") // letters, digits, underscores only
 			if(!newname)
 				return
 			for(var/C in ntnet_global.chat_channels)

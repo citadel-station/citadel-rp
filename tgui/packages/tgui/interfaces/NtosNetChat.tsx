@@ -97,6 +97,16 @@ export const NtosNetChat = (props) => {
         return "label";
     }
   };
+  const client_staticon = (client) => {
+    switch (client.status) {
+      case CLIENT_ONLINE:
+        return "circle";
+      case CLIENT_AWAY:
+        return "moon";
+      case CLIENT_OFFLINE:
+        return "circle-o";
+    }
+  };
   // client from this computer!
   const this_client = clients.find(client => client.ref === selfref);
   return (
@@ -216,7 +226,7 @@ export const NtosNetChat = (props) => {
                               basis={0}
                               grow
                               color={client_color(client)}>
-                              {client.name}
+                              <Icon name={client_staticon(client)} /> {client.name}
                             </Stack.Item>
                             {client !== this_client && (
                               <>

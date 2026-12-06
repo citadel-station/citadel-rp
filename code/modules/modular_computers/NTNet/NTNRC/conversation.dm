@@ -16,6 +16,11 @@ var/global/ntnrc_uid = 0
 		ntnet_global.chat_channels.Add(src)
 	..()
 
+/datum/ntnet_conversation/Destroy()
+	if(ntnet_global)
+		ntnet_global.chat_channels.Remove(src)
+	..()
+
 /datum/ntnet_conversation/proc/add_message(var/message, var/username)
 	var/formatted_message = "[stationtime2text()] [username]: [message]"
 	messages.Add(formatted_message)
@@ -86,6 +91,8 @@ var/global/ntnrc_uid = 0
 	var/static/regex/match_ping = regex(@"(?:\A|[^\w])@(\w+)", "g")
 	while(match_ping.Find(clean_message))
 		receivers += match_ping.group[1]
+	if(!receivers.len)
+		return
 	for(var/datum/computer_file/program/chatclient/C in clients)
 		if(C.username in receivers)
 			C.push_notify(formatted_message)
