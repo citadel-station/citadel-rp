@@ -152,32 +152,45 @@
 		if("PRG_mute_user")
 			if(!authed || !channel)
 				return
-			var/datum/computer_file/program/chatclient/C = locate(params["ref"]) in channel.clients
-			if(!C || !istype(C))
+			var/datum/computer_file/program/chatclient/victim = locate(params["ref"]) in channel.clients
+			if(!victim || !istype(victim))
 				return
 
-			if(!(C in channel.muted_clients))
-				channel.mute_client(C)
+			if(!(victim in channel.muted_clients))
+				channel.mute_client(victim)
 			else
-				channel.unmute_client(C)
+				channel.unmute_client(victim)
+			return TRUE
+		if("PRG_ping_user")
+			if(!channel)
+				return
+			if(src in channel.muted_clients)
+				return
+			var/datum/computer_file/program/chatclient/receiver = locate(params["ref"]) in channel.clients
+			if(!receiver || !istype(receiver))
+				return
+
+			channel.ping_client(receiver, username)
 			return TRUE
 
 
 /datum/computer_file/program/chatclient/process_tick()
 	..()
 	var/datum/ntnet_conversation/channel = ntnet_global.get_chat_channel_by_id(active_channel)
-	if(program_state != PROGRAM_STATE_KILLED)
-		ui_header = "ntnrc_idle.gif"
-		if(channel)
-			// Remember the last message. If there is no message in the channel remember null.
-			last_message = length(channel.messages) ? channel.messages[channel.messages.len - 1] : null
+	switch(program_state)
+		if(PROGRAM_STATE_ACTIVE)
+			ui_header = "ntnrc_idle.gif"
+			if(channel)
+				// Remember the last message. If there is no message in the channel remember null.
+				last_message = length(channel.messages) ? channel.messages[channel.messages.len - 1] : null
+			else
+				last_message = null
+		if(PROGRAM_STATE_BACKGROUND)
+			if(channel?.messages?.len)
+				ui_header = last_message == channel.messages[channel.messages.len - 1] ? "ntnrc_idle.gif" : "ntnrc_new.gif"
 		else
-			last_message = null
-		return 1
-	if(channel?.messages?.len)
-		ui_header = last_message == channel.messages[channel.messages.len - 1] ? "ntnrc_idle.gif" : "ntnrc_new.gif"
-	else
-		ui_header = "ntnrc_idle.gif"
+			ui_header = "ntnrc_idle.gif"
+	return 1
 
 /datum/computer_file/program/chatclient/kill_program(forced = FALSE)
 	for(var/C in ntnet_global.chat_channels)
@@ -248,3 +261,7 @@
 		data["messages"] = list()
 
 	return data
+
+// should have turned on do not disturb
+/datum/computer_file/program/chatclient/proc/push_notify(var/message)
+	computer.visible_message(SPAN_NOTICE("[icon2html(thing = computer, target = world)] \"[message]\""), range = 2)
