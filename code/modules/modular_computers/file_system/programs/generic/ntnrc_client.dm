@@ -43,6 +43,8 @@
 				if(channel.password == message)
 					channel.add_client(src)
 					return TRUE
+			if(src in channel.muted_clients)
+				return
 
 			channel.add_message(message, username)
 			// var/mob/living/user = usr
@@ -147,6 +149,19 @@
 
 			channel.password = new_password
 			return TRUE
+		if("PRG_mute_user")
+			if(!authed || !channel)
+				return
+			var/datum/computer_file/program/chatclient/C = locate(params["ref"]) in channel.clients
+			if(!C || !istype(C))
+				return
+
+			if(!(C in channel.muted_clients))
+				channel.mute_client(C)
+			else
+				channel.unmute_client(C)
+			return TRUE
+
 
 /datum/computer_file/program/chatclient/process_tick()
 	..()
