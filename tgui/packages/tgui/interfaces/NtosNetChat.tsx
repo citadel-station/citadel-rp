@@ -48,7 +48,7 @@ const NoChannelDimmer = (props) => {
           Click a channel to start chatting!
         </Stack.Item>
         <Stack.Item fontSize="15px">
-          (If you&apos;re new, you may wannaa set your name in the bottom left!)
+          (If you&apos;re new, you may wanna set your name in the bottom left!)
         </Stack.Item>
       </Stack>
     </Dimmer>

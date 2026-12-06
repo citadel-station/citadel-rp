@@ -17,9 +17,9 @@ var/global/ntnrc_uid = 0
 	..()
 
 /datum/ntnet_conversation/proc/add_message(var/message, var/username)
-	message = "[stationtime2text()] [username]: [message]"
-	messages.Add(message)
-	check_for_pings(message)
+	var/formatted_message = "[stationtime2text()] [username]: [message]"
+	messages.Add(formatted_message)
+	check_for_pings(message, formatted_message)
 	trim_message_list()
 
 /datum/ntnet_conversation/proc/add_status_message(var/message)
@@ -78,17 +78,17 @@ var/global/ntnrc_uid = 0
 	muted_clients.Remove(C)
 	add_status_message("[C.username] has been unmuted.")
 
-/datum/ntnet_conversation/proc/check_for_pings(var/message)
+/datum/ntnet_conversation/proc/check_for_pings(var/message, var/formatted_message)
 	if(!istext(message))
 		return
 	var/clean_message = reject_bad_text(message)
 	var/list/receivers = list()
-	var/static/regex/match_ping = regex(@"(?:[^\w+])@(\w+)", "g")
+	var/static/regex/match_ping = regex(@"(?:\A|[^\w])@(\w+)", "g")
 	while(match_ping.Find(clean_message))
 		receivers += match_ping.group[1]
 	for(var/datum/computer_file/program/chatclient/C in clients)
 		if(C.username in receivers)
-			C.push_notify(message)
+			C.push_notify(formatted_message)
 
 /datum/ntnet_conversation/proc/ping_client(var/datum/computer_file/program/chatclient/C, var/sender_username)
 	if(!istype(C))

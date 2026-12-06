@@ -93,7 +93,7 @@
 				netadmin_mode = TRUE
 				return TRUE
 		if("PRG_changename")
-			var/newname = sanitize(params["new_name"])
+			var/newname = reject_bad_text(params["new_name"])
 			if(!newname)
 				return
 			for(var/C in ntnet_global.chat_channels)
@@ -196,6 +196,7 @@
 	for(var/C in ntnet_global.chat_channels)
 		var/datum/ntnet_conversation/channel = C
 		channel.remove_client(src)
+	active_channel = null
 	..()
 
 /datum/computer_file/program/chatclient/ui_static_data(mob/user, datum/tgui/ui)
@@ -239,7 +240,9 @@
 			clients.Add(list(list(
 				"name" = cl.username,
 				"muted" = (cl in channel.muted_clients),
-				"ref" = ref(cl)
+				"ref" = ref(cl),
+				"status" = cl.program_state,
+				"operator" = (cl == channel.operator)
 			)))
 		data["authed"] = authed
 		//no fishing for ui data allowed
