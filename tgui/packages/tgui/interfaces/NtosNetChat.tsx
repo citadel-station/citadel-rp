@@ -105,6 +105,8 @@ export const NtosNetChat = (props) => {
         return "moon";
       case CLIENT_OFFLINE:
         return "circle-o";
+      default:
+        return "circle-o";
     }
   };
   // client from this computer!
