@@ -539,3 +539,11 @@
 	name = "Arrowhead note"
 	desc = "A letter saying where the the 4th racing shuttle is."
 	info = "2543-02-20, We had too sell the Arrowhead. Its win during the first edition made us secure a nice deal with the FTU, Enough offer us a good plan for the futur.I heard they would put the shuttle to rent, maybe for some VIPs.The rest of our shuttle will stay here. Legally, they can be freely used by wannabe racers."
+
+/obj/item/paper/motov_intelligence
+	name = "Insurgent Intelligence"
+	icon_state = "folder_red"
+	desc = "A folder containing important looking documents. They seem to relate to ongoing insurgent operations in Hadii's Folly."
+	info = "<i> This information seems to be in some sort of code. Likely an encrypted form of Siik. You will need to send it to an intelligence analyst to make sense of it."
+
+
