@@ -21768,7 +21768,7 @@
 	},
 /obj/machinery/embedded_controller/radio/airlock/docking_port{
 	pixel_x = -24;
-	tag = "solar_salvage_docker"
+	id_tag = "solar_salvage_docker"
 	},
 /obj/effect/shuttle_landmark/triumph/trade/scavenger,
 /turf/simulated/floor/tiled/techfloor,
