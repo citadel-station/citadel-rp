@@ -540,6 +540,9 @@
  * * minimum - minimum to be considered to be there. Do not set this to 0 or this proc will always succeed.
  */
 /datum/reagent_holder/proc/has_any(list/reagent_ids, minimum = 0.00001)
+	// no volumes means we have nothing
+	if(!reagent_volumes)
+		return FALSE
 	for(var/datum/reagent/id as anything in reagent_ids)
 		if(ispath(id))
 			id = initial(id.id)
@@ -557,6 +560,9 @@
  */
 /datum/reagent_holder/proc/has_multiple(list/reagent_ids)
 	. = INFINITY
+	// no volumes means we have nothing, so zero multiples of anything
+	if(!reagent_volumes)
+		return 0
 	// *sigh*
 	for(var/datum/reagent/reagent as anything in reagent_ids)
 		. = min(., reagent_volumes[ispath(reagent)? initial(reagent.id) : reagent] / reagent_ids[reagent])
