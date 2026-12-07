@@ -597,6 +597,10 @@
 /turf/simulated/floor/tiled/neutral,
 /area/tradeport/commons)
 "abQ" = (
+/obj/machinery/atmospherics/component/unary/vent_pump/high_volume{
+	frequency = 1380;
+	id_tag = "trade_pumps"
+	},
 /obj/map_helper/airlock/atmos/chamber_pump,
 /turf/simulated/floor/plating,
 /area/tradeport/commons)
@@ -7255,7 +7259,6 @@
 	power_rating = 20000
 	},
 /obj/map_helper/airlock/atmos/chamber_pump,
-/obj/map_helper/airlock/sensor/chamber_sensor,
 /obj/effect/floor_decal/rust,
 /obj/effect/shuttle_landmark/triumph/trade/udang,
 /obj/overmap/entity/visitable/ship/landable/trade/udang,
@@ -8004,10 +8007,6 @@
 	req_one_access = null
 	},
 /turf/simulated/floor/wood,
-/area/tradeport/commons)
-"avZ" = (
-/obj/machinery/atmospherics/pipe/simple/visible,
-/turf/simulated/wall/r_wall,
 /area/tradeport/commons)
 "awa" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -12347,6 +12346,10 @@
 	},
 /obj/map_helper/airlock/atmos/chamber_pump,
 /obj/structure/handrail,
+/obj/map_helper/airlock/sensor/chamber_sensor,
+/obj/machinery/airlock_sensor{
+	pixel_y = 26
+	},
 /turf/simulated/floor/plating,
 /area/shuttle/udang/main)
 "aHF" = (
@@ -19327,7 +19330,6 @@
 	power_rating = 20000
 	},
 /obj/map_helper/airlock/atmos/chamber_pump,
-/obj/map_helper/airlock/sensor/chamber_sensor,
 /obj/effect/shuttle_landmark/triumph/trade/scoophead,
 /obj/overmap/entity/visitable/ship/landable/trade/scoophead,
 /turf/simulated/floor/plating,
@@ -19634,6 +19636,10 @@
 /turf/simulated/floor/plating,
 /area/shuttle/salvager)
 "cZd" = (
+/obj/machinery/airlock_sensor/airlock_exterior{
+	pixel_x = -25
+	},
+/obj/map_helper/airlock/sensor/chamber_sensor,
 /turf/simulated/floor/plating,
 /area/shuttle/scoophead/main)
 "daD" = (
@@ -22347,6 +22353,13 @@
 /area/tradeport/commons)
 "iRS" = (
 /obj/machinery/telecomms/relay/preset/telecomms,
+/obj/machinery/airlock_sensor/airlock_exterior/shuttle{
+	frequency = 1380;
+	id_tag = "scoophead_exterior_sensor";
+	master_tag = "tradeport_scoophead_docker";
+	pixel_y = 28
+	},
+/obj/map_helper/airlock/sensor/ext_sensor,
 /turf/simulated/floor/plating,
 /area/shuttle/scoophead/main)
 "iUU" = (
@@ -28531,14 +28544,6 @@
 "ygR" = (
 /obj/machinery/door/airlock/voidcraft/vertical,
 /obj/map_helper/airlock/door/ext_door,
-/obj/map_helper/airlock/sensor/ext_sensor,
-/obj/machinery/airlock_sensor/airlock_exterior/shuttle{
-	frequency = 1380;
-	id_tag = "scoophead_exterior_sensor";
-	master_tag = "tradeport_scoophead_docker";
-	pixel_x = 24;
-	pixel_y = -8
-	},
 /obj/structure/cable/pink{
 	icon_state = "1-2"
 	},
@@ -57810,7 +57815,7 @@ aFn
 abe
 aEn
 acj
-avZ
+anq
 azm
 aVr
 agH
