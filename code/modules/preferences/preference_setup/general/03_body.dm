@@ -978,7 +978,7 @@ var/global/list/valid_bloodtypes = list("A+", "A-", "B+", "B-", "AB+", "AB-", "O
 		barkbox.set_bark(pref.bark_id)
 		var/total_delay
 		for(var/i in 1 to (round((32 / pref.bark_speed)) + 1))
-			addtimer(CALLBACK(barkbox, /atom/proc/bark, list(user), 7, 70, BARK_DO_VARY(pref.bark_pitch, pref.bark_vary)), total_delay)
+			addtimer(CALLBACK(barkbox, TYPE_PROC_REF(/atom, bark), list(user), 7, 70, BARK_DO_VARY(pref.bark_pitch, pref.bark_vary)), total_delay)
 			total_delay += rand(DS2TICKS(pref.bark_speed/4), DS2TICKS(pref.bark_speed/4) + DS2TICKS(pref.bark_speed/4)) TICKS
 		QDEL_IN(barkbox, total_delay)
 
