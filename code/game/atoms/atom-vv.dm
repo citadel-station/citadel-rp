@@ -247,6 +247,9 @@
 					atom_break()
 				else if(was_failing && !now_failing)
 					atom_fix()
+		if(NAMEOF(src, vocal_bark))
+			if(isfile(var_value))
+				vocal_bark = sound(var_value) //bark() expects vocal_bark to already be a sound datum, for performance reasons. adminbus QoL!
 
 /atom/vv_get_var(var_name, resolve)
 	switch(var_name)

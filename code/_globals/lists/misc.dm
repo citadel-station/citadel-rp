@@ -11,3 +11,7 @@ GLOBAL_LIST_EMPTY(wire_color_directory) // This is an associative list with the 
 GLOBAL_LIST_EMPTY(tagger_locations)
 
 GLOBAL_LIST_INIT(color_vars, list("color"))
+
+//Bark bits
+GLOBAL_LIST_EMPTY(bark_list)
+GLOBAL_LIST_EMPTY(bark_random_list)

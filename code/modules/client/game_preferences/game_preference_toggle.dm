@@ -167,6 +167,11 @@
 	key = "instrument_music"
 	legacy_key = "SOUND_INSTRUMENT"
 
+/datum/game_preference_toggle/sfx/barks
+	name = "Vocal Barks"
+	description = "Hear vocal barks"
+	key = "vocal_barks"
+
 /datum/game_preference_toggle/music
 	abstract_type = /datum/game_preference_toggle/music
 	category = "Sound - Music"
