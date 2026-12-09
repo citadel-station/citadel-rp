@@ -960,7 +960,7 @@ var/global/list/valid_bloodtypes = list("A+", "A-", "B+", "B-", "AB+", "AB-", "O
 
 	else if(href_list["barkvary"])
 		var/datum/bark/B = GLOB.bark_list[pref.bark_id]
-		var/borkset = input(user, "Choose your desired baseline bark pitch. Min: [initial(B.minvariance)]. Max: [initial(B.maxvariance)]", "Character Preference") as null|num
+		var/borkset = input(user, "Choose your desired bark pitch variance. Min: [initial(B.minvariance)]. Max: [initial(B.maxvariance)]", "Character Preference") as null|num
 		if(borkset)
 			pref.bark_vary = clamp(borkset, initial(B.minvariance), initial(B.maxvariance))
 		return PREFERENCES_REFRESH
