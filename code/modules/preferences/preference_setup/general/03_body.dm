@@ -6,6 +6,12 @@ var/global/list/valid_bloodtypes = list("A+", "A-", "B+", "B-", "AB+", "AB-", "O
 	var/icon/bgstate = "000"
 	var/list/bgstate_options = list("000", "midgrey", "FFF", "white", "steel", "techmaint", "dark", "plating", "reinforced")
 
+	var/bark_id = "mutedc3"
+	var/bark_speed = 4
+	var/bark_pitch = 1
+	var/bark_vary = 0.2
+	COOLDOWN_DECLARE(bark_previewing)
+
 /datum/category_item/player_setup_item/general/body
 	name = "Body"
 	sort_order = 3
@@ -52,6 +58,10 @@ var/global/list/valid_bloodtypes = list("A+", "A-", "B+", "B-", "AB+", "AB-", "O
 	S["Runechat_red"]		>> pref.r_floating_chat
 	S["Runechat_green"]		>> pref.g_floating_chat
 	S["Runechat_blue"]		>> pref.b_floating_chat
+	S["bark_id"]			>> pref.bark_id
+	S["bark_speed"]			>> pref.bark_speed
+	S["bark_pitch"]			>> pref.bark_pitch
+	S["bark_vary"]			>> pref.bark_vary
 
 /datum/category_item/player_setup_item/general/body/save_character(var/savefile/S)
 	S["hair_red"]			<< pref.r_hair
@@ -94,6 +104,10 @@ var/global/list/valid_bloodtypes = list("A+", "A-", "B+", "B-", "AB+", "AB-", "O
 	S["Runechat_red"]		<< pref.r_floating_chat
 	S["Runechat_green"]		<< pref.g_floating_chat
 	S["Runechat_blue"]		<< pref.b_floating_chat
+	S["bark_id"]			<< pref.bark_id
+	S["bark_speed"]			<< pref.bark_speed
+	S["bark_pitch"]			<< pref.bark_pitch
+	S["bark_vary"]			<< pref.bark_vary
 
 /datum/category_item/player_setup_item/general/body/sanitize_character(var/savefile/S)
 	pref.r_hair			= sanitize_integer(pref.r_hair, 0, 255, initial(pref.r_hair))
@@ -136,6 +150,11 @@ var/global/list/valid_bloodtypes = list("A+", "A-", "B+", "B-", "AB+", "AB-", "O
 	pref.r_floating_chat	= sanitize_integer(pref.r_floating_chat, 0, 255, initial(pref.r_floating_chat))
 	pref.g_floating_chat 	= sanitize_integer(pref.g_floating_chat, 0, 255, initial(pref.g_floating_chat))
 	pref.b_floating_chat 	= sanitize_integer(pref.b_floating_chat, 0, 255, initial(pref.g_floating_chat))
+	pref.bark_id			= sanitize_inlist(pref.bark_id, GLOB.bark_list, initial(pref.bark_id))
+	var/datum/bark/bark_path = GLOB.bark_list[pref.bark_id]
+	pref.bark_speed			= sanitize_integer(pref.bark_speed, initial(bark_path.minspeed), initial(bark_path.maxspeed), initial(pref.bark_speed))
+	pref.bark_pitch			= sanitize_integer(pref.bark_pitch, initial(bark_path.minpitch), initial(bark_path.maxpitch), initial(pref.bark_pitch))
+	pref.bark_vary			= sanitize_integer(pref.bark_vary, initial(bark_path.minvariance), initial(bark_path.maxvariance), initial(pref.bark_vary))
 
 // Moved from /datum/preferences/proc/copy_to()
 /datum/category_item/player_setup_item/general/body/copy_to_mob(datum/preferences/prefs, mob/M, data, flags)
@@ -178,6 +197,10 @@ var/global/list/valid_bloodtypes = list("A+", "A-", "B+", "B-", "AB+", "AB-", "O
 	character.s_base			= pref.s_base
 	character.body_alpha        = pref.body_alpha
 	character.hair_alpha        = pref.hair_alpha
+	character.set_bark(pref.bark_id)
+	character.vocal_speed		= pref.bark_speed
+	character.vocal_pitch		= pref.bark_pitch
+	character.vocal_pitch_range	= pref.bark_vary
 
 	// Destroy/cyborgize organs and limbs.
 	character.synthetic = null
@@ -450,6 +473,14 @@ var/global/list/valid_bloodtypes = list("A+", "A-", "B+", "B-", "AB+", "AB-", "O
 	. += "<b>Use Custom Runechat Color:</b> <a href='?src=\ref[src];runechat_color=1'>[pref.custom_floating_chat_color ? "Yes" : "No"]</b></a><br>"
 	if(pref.custom_floating_chat_color)
 		. += "<a href='?src=\ref[src];runechat_color_select=1'>Change Color</a> [color_square(pref.r_floating_chat, pref.g_floating_chat, pref.b_floating_chat)]<br>"
+
+	. += "<br><b>Vocal Bark preferences</b><br>"
+	var/datum/bark/B = GLOB.bark_list[pref.bark_id]
+	. += "<b>Vocal Bark Sound:</b><a href='?src=\ref[src];barksound=1'>[B ? initial(B.name) : "INVALID"]</a><br>"
+	. += "<b>Vocal Bark Speed:</b> <a href='?src=\ref[src];barkspeed=1'>[pref.bark_speed]</a><br>"
+	. += "<b>Vocal Bark Pitch:</b> <a href='?src=\ref[src];barkpitch=1'>[pref.bark_pitch]</a><br>"
+	. += "<b>Vocal Bark Variance:</b> <a href='?src=\ref[src];barkvary=1'>[pref.bark_vary]</a><br>"
+	. += "<br><a href='?src=\ref[src];barkpreview=1'>Preview Bark</a><br>"
 
 	. = jointext(.,null)
 
@@ -892,6 +923,64 @@ var/global/list/valid_bloodtypes = list("A+", "A-", "B+", "B-", "AB+", "AB-", "O
 			pref.g_floating_chat = new_color[2]
 			pref.b_floating_chat = new_color[3]
 			return PREFERENCES_REFRESH
+
+	else if(href_list["barksound"])
+		var/list/woof_woof = list()
+		for(var/path in GLOB.bark_list)
+			var/datum/bark/B = GLOB.bark_list[path]
+			if(initial(B.ignore))
+				continue
+			if(initial(B.ckeys_allowed))
+				var/list/allowed = initial(B.ckeys_allowed)
+				if(!allowed.Find(user.client.ckey))
+					continue
+			woof_woof[initial(B.name)] = initial(B.id)
+		var/new_bork = input(user, "Choose your desired vocal bark", "Character Preference") as null|anything in woof_woof
+		if(new_bork)
+			pref.bark_id = woof_woof[new_bork]
+			var/datum/bark/B = GLOB.bark_list[pref.bark_id] //Now we need sanitization to take into account bark-specific min/max values
+			pref.bark_speed = round(clamp(pref.bark_speed, initial(B.minspeed), initial(B.maxspeed)), 1)
+			pref.bark_pitch = clamp(pref.bark_pitch, initial(B.minpitch), initial(B.maxpitch))
+			pref.bark_vary = clamp(pref.bark_vary, initial(B.minvariance), initial(B.maxvariance))
+		return PREFERENCES_REFRESH
+
+	else if(href_list["barkspeed"])
+		var/datum/bark/B = GLOB.bark_list[pref.bark_id]
+		var/borkset = input(user, "Choose your desired bark speed (Higher is slower, lower is faster). Min: [initial(B.minspeed)]. Max: [initial(B.maxspeed)]", "Character Preference") as null|num
+		if(borkset)
+			pref.bark_speed = round(clamp(borkset, initial(B.minspeed), initial(B.maxspeed)), 1)
+		return PREFERENCES_REFRESH
+
+	else if(href_list["barkpitch"])
+		var/datum/bark/B = GLOB.bark_list[pref.bark_id]
+		var/borkset = input(user, "Choose your desired baseline bark pitch. Min: [initial(B.minpitch)]. Max: [initial(B.maxpitch)]", "Character Preference") as null|num
+		if(borkset)
+			pref.bark_pitch = clamp(borkset, initial(B.minpitch), initial(B.maxpitch))
+		return PREFERENCES_REFRESH
+
+	else if(href_list["barkvary"])
+		var/datum/bark/B = GLOB.bark_list[pref.bark_id]
+		var/borkset = input(user, "Choose your desired bark pitch variance. Min: [initial(B.minvariance)]. Max: [initial(B.maxvariance)]", "Character Preference") as null|num
+		if(borkset)
+			pref.bark_vary = clamp(borkset, initial(B.minvariance), initial(B.maxvariance))
+		return PREFERENCES_REFRESH
+
+	else if(href_list["barkpreview"])
+		if(SSticker.current_state == GAME_STATE_INIT) //Timers don't tick at all during game startup, so let's just give an error message
+			to_chat(user, "<span class='warning'>Bark previews can't play during initialization!</span>")
+			return
+		if(!COOLDOWN_FINISHED(pref, bark_previewing))
+			return
+		if(!user)
+			return
+		COOLDOWN_START(pref, bark_previewing, (5 SECONDS))
+		var/atom/movable/barkbox = new(get_turf(user))
+		barkbox.set_bark(pref.bark_id)
+		var/total_delay
+		for(var/i in 1 to (round((32 / pref.bark_speed)) + 1))
+			addtimer(CALLBACK(barkbox, TYPE_PROC_REF(/atom, bark), list(user), 7, 70, BARK_DO_VARY(pref.bark_pitch, pref.bark_vary)), total_delay)
+			total_delay += rand(DS2TICKS(pref.bark_speed/4), DS2TICKS(pref.bark_speed/4) + DS2TICKS(pref.bark_speed/4)) TICKS
+		QDEL_IN(barkbox, total_delay)
 
 	return ..()
 

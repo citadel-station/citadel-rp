@@ -111,6 +111,9 @@
 	blocks_emissive = EMISSIVE_BLOCK_GENERIC
 	// todo: anchored / unanchored should be replaced by movement force someday, how to handle that?
 
+	vocal_bark_id = "synth"
+	vocal_pitch = 0.6
+
 	//* Construction / Deconstruction *//
 
 	/// allow default part replacement. null for disallowed, number for time.

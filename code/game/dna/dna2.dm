@@ -64,8 +64,12 @@
 #define DNA_UI_WING3_R     45
 #define DNA_UI_WING3_G     46
 #define DNA_UI_WING3_B     47
+#define DNA_UI_BARK_SOUND  48
+#define DNA_UI_BARK_SPEED  49
+#define DNA_UI_BARK_PITCH  50
+#define DNA_UI_BARK_VARY   51
 ///! Needs to match the highest number above.
-#define DNA_UI_LENGTH      47
+#define DNA_UI_LENGTH      51
 /// (original was UI+11)
 #define DNA_SE_LENGTH 50
 
@@ -213,6 +217,11 @@ var/global/list/datum/gene/dna_genes[0]
 	if(character.wing_style)
 		wing_style = GLOB.legacy_wing_lookup.Find(character.wing_style.type)
 
+	//! Vocal bark sounds
+	var/bark_sound = 0
+	if(character.vocal_bark_id)
+		bark_sound = GLOB.bark_list.Find(character.vocal_bark_id)
+
 	//! Playerscale (This assumes list is sorted big->small)
 	var/size_multiplier = player_sizes_list.len // If fail to find, take smallest
 	for(var/N in player_sizes_list)
@@ -298,6 +307,11 @@ var/global/list/datum/gene/dna_genes[0]
 
 	SetUIValueRange(DNA_UI_HAIR_STYLE,  hair,  GLOB.legacy_hair_lookup.len,       1)
 	SetUIValueRange(DNA_UI_BEARD_STYLE, beard, GLOB.legacy_facial_hair_lookup.len,1)
+
+	SetUIValueRange(DNA_UI_BARK_SOUND, bark_sound, GLOB.bark_list.len, 1)
+	SetUIValueRange(DNA_UI_BARK_SPEED, character.vocal_speed * 4, 16)
+	SetUIValueRange(DNA_UI_BARK_PITCH, character.vocal_pitch * 30, 48)
+	SetUIValueRange(DNA_UI_BARK_VARY, character.vocal_pitch_range * 48, 48)
 
 	body_markings.Cut()
 
