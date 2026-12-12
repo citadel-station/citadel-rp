@@ -100,9 +100,6 @@
 /obj/effect/step_trigger/teleporter/roguemine_loop/south,
 /turf/space,
 /area/asteroid/rogue/zone2)
-"xH" = (
-/turf/space/basic,
-/area/asteroid/rogue/zone2)
 "zk" = (
 /obj/item/stack/ore/phoron{
 	amount = 10
@@ -7026,7 +7023,7 @@ gp
 gp
 gp
 gp
-xH
+gp
 gp
 gp
 gp
