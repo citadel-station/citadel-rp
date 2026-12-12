@@ -291,7 +291,7 @@
 
 	needs_reload = TRUE
 	reload_time = 1.5 SECONDS //Assume use of speedloaders
-	reload_max = 5		// Not the best default, but it fits the pistol
+	reload_max = 5
 
 	ai_holder_type = /datum/ai_holder/polaris/simple_mob/merc/ranged/shotgun //He is compensating for sawn rifle range by getting close
 
@@ -311,7 +311,7 @@
 	reload_time = 3 SECONDS //REally fast for reloading two mags
 	reload_max = 14		//2 Pistols 7 bullets each
 
-	ai_holder_type = /datum/ai_holder/polaris/simple_mob/merc/ranged/shotgun //Also likes getting close
+	ai_holder_type = /datum/ai_holder/polaris/simple_mob/merc/ranged
 
 	loot_list = list(/obj/item/gun/projectile/ballistic/colt/taj = 100, /obj/item/gun/projectile/ballistic/colt/taj = 100)
 
