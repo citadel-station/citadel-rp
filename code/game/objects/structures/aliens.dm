@@ -72,13 +72,13 @@
 
 	anchored = 1
 	density = 0
-	color = "#332342"
+	color = "#969696"
 	plane = TURF_PLANE
 	layer = ABOVE_TURF_LAYER
 	integrity = 20
 	integrity_max = 20
 	var/obj/structure/alien/weeds/node/linked_node = null
-	var/static/list/weedImageCache
+	//var/static/list/weedImageCache
 
 /obj/structure/alien/weeds/Initialize(mapload, node)
 	. = ..()
@@ -88,14 +88,6 @@
 	if(icon_state == "weeds")
 		icon_state = pick("weeds", "weeds1", "weeds2")
 
-	fullUpdateWeedOverlays()
-
-/obj/structure/alien/weeds/Destroy()
-	var/turf/T = get_turf(src)
-	linked_node = null
-	. = ..()
-	for (var/obj/structure/alien/weeds/W in range(1,T))
-		W.updateWeedOverlays()
 
 /obj/structure/alien/weeds/node
 	icon_state = "weednode"
@@ -121,59 +113,10 @@
 			W.linked_node = null
 	return ..()
 
-/obj/structure/alien/weeds/proc/updateWeedOverlays()
-
-	cut_overlays()
-	var/list/overlays_to_add = list()
-
-	if(!weedImageCache || !weedImageCache.len)
-		weedImageCache = list()
-//		weedImageCache.len = 4
-		weedImageCache[WEED_NORTH_EDGING] = image('icons/mob/alien.dmi', "weeds_side_n", layer=2.11, pixel_y = -32)
-		weedImageCache[WEED_SOUTH_EDGING] = image('icons/mob/alien.dmi', "weeds_side_s", layer=2.11, pixel_y = 32)
-		weedImageCache[WEED_EAST_EDGING] = image('icons/mob/alien.dmi', "weeds_side_e", layer=2.11, pixel_x = -32)
-		weedImageCache[WEED_WEST_EDGING] = image('icons/mob/alien.dmi', "weeds_side_w", layer=2.11, pixel_x = 32)
-
-	var/turf/N = get_step(src, NORTH)
-	var/turf/S = get_step(src, SOUTH)
-	var/turf/E = get_step(src, EAST)
-	var/turf/W = get_step(src, WEST)
-	if(!locate(/obj/structure/alien) in N.contents)
-		if(istype(N, /turf/simulated/floor))
-			overlays_to_add += weedImageCache[WEED_SOUTH_EDGING]
-	if(!locate(/obj/structure/alien) in S.contents)
-		if(istype(S, /turf/simulated/floor))
-			overlays_to_add += weedImageCache[WEED_NORTH_EDGING]
-	if(!locate(/obj/structure/alien) in E.contents)
-		if(istype(E, /turf/simulated/floor))
-			overlays_to_add += weedImageCache[WEED_WEST_EDGING]
-	if(!locate(/obj/structure/alien) in W.contents)
-		if(istype(W, /turf/simulated/floor))
-			overlays_to_add += weedImageCache[WEED_EAST_EDGING]
-
-	add_overlay(overlays_to_add)
-
-/obj/structure/alien/weeds/proc/fullUpdateWeedOverlays()
-	for (var/obj/structure/alien/weeds/W in range(1,src))
-		W.updateWeedOverlays()
-
-	return
-
 /obj/structure/alien/weeds/process(delta_time)
 	set background = 1
 	var/turf/U = get_turf(src)
-/*
-	if (locate(/obj/movable, U))
-		U = locate(/obj/movable, U)
-		if(U.density == 1)
-			qdel(src)
-			return
-Alien plants should do something if theres a lot of poison
-	if(U.poison> 200000)
-		health -= round(U.poison/200000)
-		update()
-		return
-*/
+
 	if (istype(U, /turf/space))
 		qdel(src)
 		return
