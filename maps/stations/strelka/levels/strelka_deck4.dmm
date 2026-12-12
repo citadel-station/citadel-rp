@@ -152,7 +152,9 @@
 /obj/effect/floor_decal/spline/fancy/wood/corner,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "aB" = (
 /obj/effect/floor_decal/techfloor{
@@ -326,7 +328,9 @@
 	dir = 8
 	},
 /obj/machinery/door/firedoor/glass,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "aV" = (
 /obj/effect/floor_decal/spline/fancy/wood,
@@ -589,7 +593,9 @@
 /obj/machinery/door/firedoor/glass{
 	dir = 4
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "bS" = (
 /obj/machinery/shower{
@@ -655,7 +661,9 @@
 /obj/machinery/atmospherics/component/unary/vent_scrubber/on{
 	dir = 1
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "ck" = (
 /obj/effect/floor_decal/spline/fancy/wood{
@@ -672,7 +680,7 @@
 /area/bridge/strelka/captain)
 "cn" = (
 /obj/machinery/atmospherics/component/unary/vent_pump/on,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "cp" = (
 /obj/spawner/window/low_wall/borosillicate/reinforced/firelocks,
@@ -929,7 +937,7 @@
 /obj/structure/cable/orange{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "de" = (
 /obj/effect/floor_decal/spline/fancy/wood,
@@ -1031,10 +1039,8 @@
 /turf/simulated/floor/carpet/patterened/blue/alt,
 /area/crew_quarters/bar/strelka)
 "dR" = (
-/obj/spawner/window/low_wall/firelocks{
-	layer = 2.9
-	},
 /obj/machinery/door/blast/strelka/blockade,
+/obj/spawner/window/low_wall/borosillicate/reinforced/firelocks,
 /turf/simulated/floor/plating,
 /area/crew_quarters/kitchen/strelka)
 "dW" = (
@@ -1051,7 +1057,9 @@
 /obj/machinery/atmospherics/component/unary/vent_pump/on{
 	dir = 1
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "dZ" = (
 /obj/machinery/shower,
@@ -1118,7 +1126,9 @@
 	dir = 1
 	},
 /obj/machinery/atmospherics/component/unary/vent_scrubber/on,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "ex" = (
 /obj/structure/cable/orange{
@@ -1312,7 +1322,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
 	dir = 4
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "fc" = (
 /obj/machinery/door/blast/strelka/blockade,
@@ -1728,7 +1738,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
 	},
-/turf/simulated/floor/bmarble,
+/turf/simulated/floor/roguetown/church_marble,
 /area/crew_quarters/bar/strelka)
 "gT" = (
 /obj/machinery/light{
@@ -2020,7 +2030,9 @@
 	dir = 1
 	},
 /obj/machinery/atmospherics/component/unary/vent_pump/on,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "hV" = (
 /obj/machinery/light{
@@ -2037,7 +2049,7 @@
 /obj/structure/cable/orange{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "hX" = (
 /turf/simulated/floor/tiled/dark,
@@ -2355,13 +2367,15 @@
 /obj/machinery/door/airlock/multi_tile/glass/civilian/alt{
 	name = "Bar and crew quarters"
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "jo" = (
 /obj/effect/floor_decal/spline/fancy/wood/corner{
 	dir = 1
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "jp" = (
 /obj/structure/grille,
@@ -2544,7 +2558,7 @@
 /obj/machinery/light/fairy{
 	dir = 1
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "jT" = (
 /obj/structure/grille,
@@ -2712,7 +2726,7 @@
 /obj/structure/cable/orange{
 	icon_state = "2-4"
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "kx" = (
 /obj/machinery/atmospherics/component/unary/vent_scrubber/on,
@@ -2840,7 +2854,9 @@
 "kQ" = (
 /obj/effect/floor_decal/spline/fancy/wood,
 /obj/structure/window/reinforced,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "kR" = (
 /obj/structure/grille,
@@ -2925,7 +2941,7 @@
 	dir = 1
 	},
 /obj/machinery/light/flamp,
-/turf/simulated/floor/bmarble,
+/turf/simulated/floor/roguetown/church_marble,
 /area/hallway/strelka/dormhallway)
 "lm" = (
 /obj/spawner/window/low_wall/borosillicate/reinforced/firelocks,
@@ -3032,7 +3048,7 @@
 /obj/machinery/status_display{
 	pixel_x = 30
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "lD" = (
 /obj/structure/cable{
@@ -3055,7 +3071,7 @@
 /obj/structure/cable/orange{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "lF" = (
 /obj/effect/floor_decal/techfloor,
@@ -3274,7 +3290,7 @@
 	name = "Bar and crew quarters"
 	},
 /obj/machinery/door/firedoor/glass,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "mn" = (
 /obj/spawner/window/low_wall/borosillicate/reinforced/firelocks,
@@ -3310,14 +3326,16 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 6
 	},
-/turf/simulated/floor/bmarble,
+/turf/simulated/floor/roguetown/church_marble,
 /area/crew_quarters/bar/strelka)
 "mw" = (
 /turf/simulated/wall/wood/hardwood,
 /area/hallway/strelka/deck4)
 "mC" = (
 /obj/effect/floor_decal/spline/fancy/wood,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "mE" = (
 /obj/structure/table/woodentable,
@@ -3441,7 +3459,9 @@
 /obj/machinery/atmospherics/component/unary/vent_pump/on{
 	dir = 1
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "nf" = (
 /turf/simulated/wall/r_wall/prepainted,
@@ -3497,7 +3517,9 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "np" = (
 /obj/effect/floor_decal/rust/mono_rusted3{
@@ -3564,7 +3586,9 @@
 /obj/machinery/door/firedoor/glass{
 	dir = 4
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "nJ" = (
 /turf/simulated/wall/wood/hardwood,
@@ -3701,7 +3725,7 @@
 /obj/structure/cable/orange{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "on" = (
 /obj/spawner/window/low_wall/borosillicate/reinforced/firelocks,
@@ -3835,7 +3859,9 @@
 /obj/machinery/door/firedoor/glass{
 	dir = 4
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "oK" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -3903,7 +3929,9 @@
 /obj/structure/window/reinforced{
 	dir = 4
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "oY" = (
 /obj/structure/loot_pile/maint/boxfort,
@@ -4003,7 +4031,9 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "ps" = (
 /obj/effect/floor_decal/spline/fancy/wood/corner{
@@ -4016,7 +4046,9 @@
 	dir = 1
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "pu" = (
 /obj/structure/bed/chair/comfy/brown{
@@ -4293,7 +4325,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 8
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "qz" = (
 /obj/machinery/door/firedoor/glass{
@@ -4345,7 +4377,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 9
 	},
-/turf/simulated/floor/bmarble,
+/turf/simulated/floor/roguetown/church_marble,
 /area/crew_quarters/bar/strelka)
 "qI" = (
 /turf/simulated/floor/tiled/monowhite,
@@ -4367,7 +4399,7 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "qS" = (
 /obj/spawner/window/low_wall/borosillicate/reinforced/firelocks,
@@ -4441,7 +4473,7 @@
 	dir = 8;
 	pixel_x = -20
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "rl" = (
 /turf/simulated/floor/tiled/asteroid_steel,
@@ -4583,7 +4615,9 @@
 /obj/machinery/door/firedoor/glass{
 	dir = 4
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "rG" = (
 /obj/effect/floor_decal/spline/fancy/wood{
@@ -4728,7 +4762,7 @@
 /obj/structure/cable/orange{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "rZ" = (
 /obj/structure/toilet{
@@ -4768,6 +4802,7 @@
 	dir = 1
 	},
 /obj/structure/disposalpipe/trunk,
+/obj/machinery/door/blast/strelka/blockade,
 /turf/simulated/shuttle/floor/glass,
 /area/crew_quarters/kitchen/strelka)
 "sf" = (
@@ -4840,7 +4875,7 @@
 /obj/effect/floor_decal/techfloor{
 	dir = 1
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "sq" = (
 /obj/machinery/light{
@@ -5067,7 +5102,7 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/bridge/strelka)
 "tj" = (
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "tk" = (
 /obj/structure/table/woodentable,
@@ -5362,7 +5397,7 @@
 /obj/structure/cable/orange{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "uH" = (
 /obj/structure/sink{
@@ -5437,6 +5472,10 @@
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/bridge/strelka)
+"uR" = (
+/obj/effect/floor_decal/spline/fancy/wood/three_quarters,
+/turf/simulated/floor/roguetown/church_marble,
+/area/crew_quarters/bar/strelka)
 "uT" = (
 /obj/structure/bed/chair/sofa/brown/right{
 	dir = 8
@@ -5732,7 +5771,9 @@
 /obj/structure/window/reinforced{
 	dir = 1
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "wd" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -5766,7 +5807,9 @@
 /obj/structure/window/reinforced{
 	dir = 1
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "wg" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -5792,7 +5835,7 @@
 	layer = 5
 	},
 /obj/structure/flora/pottedplant/hedge,
-/turf/simulated/floor/bmarble,
+/turf/simulated/floor/roguetown/church_marble,
 /area/hallway/strelka/dormhallway)
 "wk" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -5905,7 +5948,7 @@
 /obj/machinery/light_switch{
 	pixel_y = -26
 	},
-/turf/simulated/floor/bmarble,
+/turf/simulated/floor/roguetown/church_marble,
 /area/crew_quarters/bar/strelka)
 "wF" = (
 /obj/effect/floor_decal/spline/fancy/wood{
@@ -6127,7 +6170,9 @@
 /obj/structure/window/reinforced{
 	dir = 1
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "xy" = (
 /obj/structure/closet,
@@ -6402,7 +6447,7 @@
 	pixel_y = 32
 	},
 /obj/item/trash/raisins,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "yu" = (
 /obj/structure/table/carbon/reinforced,
@@ -6618,7 +6663,7 @@
 /obj/machinery/light/small/old{
 	dir = 8
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "ze" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -6655,7 +6700,9 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "zj" = (
 /obj/effect/floor_decal/spline/fancy/wood,
@@ -6931,7 +6978,9 @@
 	dir = 1
 	},
 /obj/machinery/atmospherics/component/unary/vent_scrubber/on,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "Ac" = (
 /obj/effect/floor_decal/spline/fancy/wood/cee{
@@ -6984,7 +7033,7 @@
 /area/fitness/strelka/mime)
 "Ap" = (
 /obj/machinery/atmospherics/component/unary/vent_scrubber/on,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "Au" = (
 /obj/structure/window/reinforced/survival_pod{
@@ -7070,7 +7119,9 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "AD" = (
 /obj/structure/cable/orange{
@@ -7217,7 +7268,9 @@
 /obj/structure/window/reinforced{
 	dir = 1
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "Bi" = (
 /obj/spawner/window/low_wall/borosillicate/reinforced/firelocks,
@@ -7326,7 +7379,7 @@
 /area/library/strelka/library)
 "BB" = (
 /obj/machinery/holopad,
-/turf/simulated/floor/bmarble,
+/turf/simulated/floor/roguetown/church_marble,
 /area/crew_quarters/bar/strelka)
 "BC" = (
 /obj/machinery/computer/communications{
@@ -7584,7 +7637,7 @@
 	pixel_y = -30;
 	pixel_x = -12
 	},
-/turf/simulated/floor/bmarble,
+/turf/simulated/floor/roguetown/church_marble,
 /area/crew_quarters/bar/strelka)
 "Cy" = (
 /obj/structure/flora/pottedplant/shoot{
@@ -7827,7 +7880,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 8
 	},
-/turf/simulated/floor/bmarble,
+/turf/simulated/floor/roguetown/church_marble,
 /area/crew_quarters/bar/strelka)
 "Dy" = (
 /obj/structure/table/hardwoodtable,
@@ -7852,7 +7905,9 @@
 /obj/machinery/door/firedoor/glass{
 	dir = 4
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "DC" = (
 /obj/machinery/atmospherics/component/unary/vent_scrubber/on{
@@ -7934,7 +7989,9 @@
 /obj/machinery/light{
 	dir = 4
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "DS" = (
 /obj/machinery/beehive,
@@ -8253,7 +8310,7 @@
 /obj/machinery/computer/ship/navigation/telescreen{
 	pixel_x = 31
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "Fm" = (
 /obj/effect/floor_decal/spline/fancy/wood,
@@ -8489,7 +8546,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "Gh" = (
 /obj/structure/reagent_dispensers/watertank/high,
@@ -8507,7 +8564,9 @@
 /area/chapel/strelka)
 "Gp" = (
 /obj/structure/fans/tiny,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "Gs" = (
 /obj/effect/floor_decal/spline/fancy/wood{
@@ -8519,7 +8578,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
 	dir = 8
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "Gu" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -8662,7 +8721,7 @@
 	layer = 5
 	},
 /obj/structure/flora/pottedplant/hedge,
-/turf/simulated/floor/bmarble,
+/turf/simulated/floor/roguetown/church_marble,
 /area/hallway/strelka/dormhallway)
 "Ha" = (
 /obj/structure/table/carbon/reinforced,
@@ -8706,7 +8765,9 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/atmospherics/component/unary/vent_scrubber/on,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "Hk" = (
 /obj/effect/floor_decal/spline/fancy/wood{
@@ -8716,7 +8777,9 @@
 	dir = 4
 	},
 /obj/structure/window/reinforced,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "Hl" = (
 /obj/effect/floor_decal/carpet,
@@ -8809,7 +8872,7 @@
 /obj/machinery/computer/ship/navigation/telescreen{
 	pixel_x = -31
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "HO" = (
 /turf/simulated/wall/r_wall/prepainted,
@@ -8823,7 +8886,9 @@
 /area/chapel/strelka/morgue)
 "HR" = (
 /obj/machinery/holopad,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "HS" = (
 /turf/simulated/wall/r_wall/prepainted/command,
@@ -9021,7 +9086,6 @@
 	layer = 1
 	},
 /obj/structure/flora/ausbushes/leafybush,
-/obj/machinery/light/fairy,
 /obj/structure/window/reinforced{
 	dir = 8
 	},
@@ -9084,7 +9148,7 @@
 	dir = 1
 	},
 /mob/living/simple_mob/animal/passive/cat/kitten,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "IJ" = (
 /obj/structure/table/carbon/reinforced,
@@ -9193,7 +9257,9 @@
 /obj/machinery/door/firedoor/glass{
 	dir = 4
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "IZ" = (
 /obj/effect/floor_decal/spline/fancy/wood{
@@ -9246,7 +9312,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 4
 	},
-/turf/simulated/floor/bmarble,
+/turf/simulated/floor/roguetown/church_marble,
 /area/crew_quarters/bar/strelka)
 "Jk" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -9486,7 +9552,9 @@
 /obj/machinery/door/airlock/multi_tile/glass/civilian{
 	dir = 4
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "Kf" = (
 /obj/structure/railing{
@@ -9622,7 +9690,7 @@
 /obj/structure/cable/orange{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "Ky" = (
 /obj/structure/grille,
@@ -9720,7 +9788,9 @@
 	dir = 8
 	},
 /obj/structure/flora/pottedplant/hedge,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "KU" = (
 /obj/machinery/account_database{
@@ -9762,7 +9832,9 @@
 /obj/machinery/atmospherics/component/unary/vent_scrubber/on{
 	dir = 1
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "Ld" = (
 /obj/machinery/camera/network/security,
@@ -9812,7 +9884,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 5
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "Lq" = (
 /obj/machinery/power/apc/north_mount,
@@ -9892,7 +9964,7 @@
 /area/hallway/strelka/deck4)
 "LF" = (
 /obj/structure/railing,
-/turf/simulated/floor/bmarble,
+/turf/simulated/floor/roguetown/church_marble,
 /area/hallway/strelka/dormhallway)
 "LH" = (
 /obj/structure/sink{
@@ -10024,7 +10096,7 @@
 	dir = 10
 	},
 /obj/structure/table/hardwoodtable,
-/turf/simulated/floor/bmarble,
+/turf/simulated/floor/roguetown/church_marble,
 /area/crew_quarters/bar/strelka)
 "Me" = (
 /obj/effect/floor_decal/spline/fancy/wood/cee{
@@ -10041,7 +10113,9 @@
 "Mi" = (
 /obj/effect/floor_decal/spline/fancy/wood,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "Mj" = (
 /obj/effect/floor_decal/spline/fancy/wood{
@@ -10101,7 +10175,9 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/cryopod/robot/door/shuttle,
 /obj/structure/fans/tiny,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "Mu" = (
 /obj/structure/curtain/open/black,
@@ -10872,7 +10948,7 @@
 	dir = 8
 	},
 /obj/machinery/vending/cigarette,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "Pm" = (
 /obj/effect/floor_decal/spline/fancy/wood{
@@ -10946,7 +11022,9 @@
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "PA" = (
 /obj/structure/table/wooden_reinforced,
@@ -11020,7 +11098,9 @@
 /obj/machinery/atmospherics/component/unary/vent_pump/on{
 	dir = 1
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "PU" = (
 /obj/machinery/light{
@@ -11214,7 +11294,9 @@
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "QO" = (
 /obj/structure/flora/ausbushes/ywflowers,
@@ -11306,7 +11388,7 @@
 /obj/item/reagent_containers/glass/rag{
 	pixel_x = 9
 	},
-/turf/simulated/floor/bmarble,
+/turf/simulated/floor/roguetown/church_marble,
 /area/crew_quarters/bar/strelka)
 "Rf" = (
 /turf/simulated/floor/tiled/techfloor/monogrid,
@@ -11626,7 +11708,7 @@
 /obj/machinery/atmospherics/component/unary/vent_scrubber/on{
 	dir = 4
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "Sy" = (
 /turf/simulated/wall/r_wall/prepainted/command,
@@ -11852,7 +11934,7 @@
 	dir = 4
 	},
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "Tk" = (
 /obj/effect/floor_decal/industrial/halfstair{
@@ -11946,7 +12028,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "TG" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -12218,7 +12300,9 @@
 /obj/machinery/door/firedoor/glass{
 	dir = 4
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "UK" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -12429,7 +12513,9 @@
 /area/hallway/strelka/deck4)
 "Vy" = (
 /obj/effect/floor_decal/spline/fancy/wood/corner,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "VA" = (
 /turf/simulated/floor/tiled/asteroid_steel,
@@ -12454,7 +12540,9 @@
 /turf/simulated/floor/carpet/turcarpet,
 /area/library/strelka/library)
 "VL" = (
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "VM" = (
 /turf/simulated/wall/r_wall/prepainted,
@@ -12487,7 +12575,7 @@
 /obj/structure/cable/orange{
 	icon_state = "0-2"
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "VV" = (
 /turf/simulated/wall/wood/hardwood/prepainted/command,
@@ -12593,7 +12681,9 @@
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "WC" = (
 /obj/structure/table/carbon/reinforced,
@@ -12706,7 +12796,9 @@
 	dir = 8
 	},
 /obj/machinery/door/firedoor/glass,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "Xa" = (
 /obj/structure/grille,
@@ -12747,7 +12839,7 @@
 /obj/structure/cable/orange{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "Xl" = (
 /obj/structure/table/bench/wooden,
@@ -12825,7 +12917,9 @@
 	dir = 1
 	},
 /obj/machinery/atmospherics/component/unary/vent_pump/on,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "Xv" = (
 /obj/machinery/light{
@@ -13079,7 +13173,7 @@
 /obj/structure/railing{
 	dir = 1
 	},
-/turf/simulated/floor/bmarble,
+/turf/simulated/floor/roguetown/church_marble,
 /area/hallway/strelka/dormhallway)
 "Yd" = (
 /obj/structure/table/carbon/reinforced,
@@ -13114,7 +13208,7 @@
 /obj/machinery/atmospherics/component/unary/vent_pump/on{
 	dir = 8
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "Yi" = (
 /obj/structure/catwalk,
@@ -13135,7 +13229,7 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 5
 	},
-/turf/simulated/floor/bmarble,
+/turf/simulated/floor/roguetown/church_marble,
 /area/crew_quarters/bar/strelka)
 "Yr" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -13158,7 +13252,9 @@
 	icon_state = "4-8"
 	},
 /obj/structure/window/reinforced,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "Yu" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -13205,7 +13301,7 @@
 	dir = 8
 	},
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "YB" = (
 /obj/item/stool/padded,
@@ -13395,7 +13491,9 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/atmospherics/component/unary/vent_pump/on,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "Zh" = (
 /obj/machinery/holopad,
@@ -13433,7 +13531,9 @@
 	dir = 8
 	},
 /obj/structure/window/reinforced,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "Zo" = (
 /obj/machinery/atmospherics/component/unary/vent_scrubber/on{
@@ -13492,7 +13592,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/wood/sif/indoors,
 /area/crew_quarters/bar/strelka)
 "Zw" = (
 /obj/structure/bed,
@@ -13518,7 +13618,7 @@
 	dir = 8
 	},
 /obj/effect/floor_decal/industrial/halfstair,
-/turf/simulated/floor/wood/indoors,
+/turf/simulated/floor/roguetown/church_marble,
 /area/hallway/strelka/dormhallway)
 "ZB" = (
 /obj/effect/floor_decal/techfloor{
@@ -13593,7 +13693,7 @@
 /obj/structure/railing{
 	dir = 8
 	},
-/turf/simulated/floor/bmarble,
+/turf/simulated/floor/roguetown/church_marble,
 /area/hallway/strelka/dormhallway)
 "ZN" = (
 /obj/effect/floor_decal/techfloor{
@@ -13632,7 +13732,9 @@
 /obj/structure/window/reinforced{
 	dir = 1
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "ZW" = (
 /obj/structure/table/carbon/reinforced,
@@ -32162,7 +32264,7 @@ tj
 tj
 Gf
 sX
-cQ
+uR
 Rd
 Cw
 XO

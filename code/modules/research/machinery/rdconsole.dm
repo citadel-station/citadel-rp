@@ -214,3 +214,7 @@ GLOBAL_LIST_BOILERPLATE(rdconsoles, /obj/machinery/computer/rdconsole)
 /obj/machinery/computer/rdconsole/core
 	name = "Core R&D Console"
 	id = 1
+
+/obj/machinery/computer/rdconsole/outpost
+	name = "Outpost R&D Console"
+	id = 3

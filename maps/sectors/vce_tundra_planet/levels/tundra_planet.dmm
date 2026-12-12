@@ -5045,7 +5045,6 @@
 /obj/machinery/computer/ship/navigation/telescreen{
 	pixel_x = 32
 	},
-/obj/overmap/entity/visitable/ship/landable/fleet/caravan,
 /turf/simulated/floor/carpet/patterened/blue/alt,
 /area/sector/tundra/shuttle2)
 "IC" = (
@@ -5135,7 +5134,6 @@
 /obj/machinery/computer/ship/navigation/telescreen{
 	pixel_x = 32
 	},
-/obj/overmap/entity/visitable/ship/landable/fleet/caravan,
 /turf/simulated/floor/carpet/patterened/blue/alt,
 /area/sector/tundra/shuttle1)
 "Jb" = (

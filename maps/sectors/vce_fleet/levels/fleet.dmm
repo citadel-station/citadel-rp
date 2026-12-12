@@ -644,10 +644,6 @@
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/fleet/tug)
-"ayd" = (
-/obj/spawner/window/low_wall/reinforced/firelocks,
-/turf/simulated/floor/tiled/techfloor,
-/area/shuttle/cargoravana)
 "ayf" = (
 /obj/structure/table/bench/wooden,
 /obj/machinery/air_alarm/alarms_hidden{
@@ -989,13 +985,6 @@
 /obj/structure/window/reinforced/survival_pod,
 /turf/simulated/floor/tiled/techfloor/monogrid,
 /area/shuttle/fleet/battlestar)
-"aOE" = (
-/obj/vehicle/sealed/mecha/working/hoverpod/shuttlepod,
-/obj/effect/floor_decal/industrial/loading{
-	dir = 1
-	},
-/turf/simulated/floor/reinforced,
-/area/shuttle/fleet/trade_ship/general)
 "aOU" = (
 /obj/machinery/atmospherics/pipe/manifold4w/hidden,
 /turf/simulated/floor/tiled/dark,
@@ -1295,7 +1284,7 @@
 	icon_state = "1-4"
 	},
 /obj/structure/cable/white{
-	icon_state = "4-8"
+	icon_state = "2-4"
 	},
 /turf/simulated/floor/plating,
 /area/shuttle/fleet/trade_ship/general)
@@ -2154,6 +2143,7 @@
 	},
 /obj/map_helper/airlock/sensor/chamber_sensor,
 /obj/overmap/entity/visitable/ship/landable/fleet/passenger,
+/obj/effect/shuttle_landmark/fleet/passenger,
 /turf/simulated/floor/tiled/eris/techmaint_cargo,
 /area/shuttle/fleet/passenger)
 "bEm" = (
@@ -5747,8 +5737,10 @@
 /turf/simulated/floor/plating/indoors,
 /area/sector/fleet/room1)
 "ezk" = (
-/obj/vehicle/sealed/mecha/working/hoverpod/combatpod,
 /obj/effect/floor_decal/industrial/outline/yellow,
+/obj/vehicle/sealed/mecha/combat/gygax/old{
+	name = "Old Gygax"
+	},
 /turf/simulated/floor/tiled/monotechmaint,
 /area/shuttle/fleet/trade_ship/general)
 "ezw" = (
@@ -6963,6 +6955,15 @@
 	},
 /turf/simulated/floor/tiled/techfloor/monogrid,
 /area/shuttle/fleet/providence)
+"fCV" = (
+/obj/effect/floor_decal/industrial/loading{
+	dir = 1
+	},
+/obj/vehicle/sealed/mecha/combat/fighter/duke/cw/loaded{
+	dir = 4
+	},
+/turf/simulated/floor/reinforced,
+/area/shuttle/fleet/trade_ship/general)
 "fDV" = (
 /obj/machinery/computer/ship/engines,
 /obj/structure/table/standard,
@@ -8521,6 +8522,9 @@
 	},
 /obj/effect/floor_decal/techfloor/orange{
 	dir = 1
+	},
+/obj/structure/cable/white{
+	icon_state = "1-8"
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/fleet/trade_ship/general)
@@ -14470,11 +14474,6 @@
 /obj/effect/floor_decal/industrial/outline/yellow,
 /turf/simulated/floor/reinforced,
 /area/shuttle/fleet/battlestar)
-"mbO" = (
-/obj/vehicle/sealed/mecha/working/hoverpod/shuttlepod,
-/obj/effect/floor_decal/industrial/loading,
-/turf/simulated/floor/reinforced,
-/area/shuttle/fleet/trade_ship/general)
 "mbX" = (
 /obj/effect/floor_decal/carpet{
 	dir = 1
@@ -14892,7 +14891,6 @@
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
 	},
-/obj/overmap/entity/visitable/ship/landable/fleet/battlestar,
 /turf/simulated/floor,
 /area/shuttle/fleet/battlestar)
 "mrC" = (
@@ -14973,6 +14971,15 @@
 	},
 /turf/simulated/floor/tiled/eris/dark/techfloor,
 /area/shuttle/fleet/passenger)
+"mva" = (
+/obj/effect/floor_decal/industrial/loading{
+	dir = 1
+	},
+/obj/vehicle/sealed/mecha/combat/fighter/allure/loaded{
+	dir = 4
+	},
+/turf/simulated/floor/reinforced,
+/area/shuttle/fleet/trade_ship/general)
 "mvh" = (
 /obj/machinery/door/airlock/hatch{
 	req_one_access = null
@@ -15375,9 +15382,6 @@
 /obj/machinery/holopad/ship/starts_inactive,
 /turf/simulated/floor/tiled/steel_dirty/red,
 /area/shuttle/fleet/bolt)
-"mIp" = (
-/turf/simulated/wall/durasteel,
-/area/shuttle/cargoravana)
 "mIQ" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -15643,6 +15647,7 @@
 	},
 /obj/machinery/holopad/ship,
 /obj/overmap/entity/visitable/ship/landable/fleet/utilitymicro2,
+/obj/effect/shuttle_landmark/fleet/micro2,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/fleet/utilitymicro2)
 "mUy" = (
@@ -16046,8 +16051,8 @@
 /obj/structure/window/reinforced{
 	dir = 8
 	},
-/obj/structure/table/steel_reinforced,
 /obj/effect/floor_decal/industrial/outline/yellow,
+/obj/vehicle/sealed/mecha/working/hoverpod,
 /turf/simulated/floor/tiled/monotechmaint,
 /area/shuttle/fleet/trade_ship/general)
 "nph" = (
@@ -16099,6 +16104,7 @@
 	},
 /obj/machinery/holopad/ship,
 /obj/overmap/entity/visitable/ship/landable/fleet/utilitymicro,
+/obj/effect/shuttle_landmark/fleet/micro,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/fleet/utilitymicro)
 "nsr" = (
@@ -18682,6 +18688,9 @@
 /obj/structure/cable/yellow{
 	icon_state = "4-8"
 	},
+/obj/structure/cable/white{
+	icon_state = "1-2"
+	},
 /turf/simulated/floor/plating,
 /area/shuttle/fleet/trade_ship/general)
 "pyl" = (
@@ -19646,6 +19655,7 @@
 	dir = 4
 	},
 /obj/structure/table/steel_reinforced,
+/obj/structure/flora/pottedplant/smelly,
 /turf/simulated/floor/tiled/monotechmaint,
 /area/shuttle/fleet/trade_ship/general)
 "qmv" = (
@@ -20271,6 +20281,13 @@
 	},
 /turf/simulated/floor/tiled/old_tile/beige,
 /area/shuttle/fleet/caravan)
+"qNG" = (
+/obj/machinery/door/blast/regular{
+	id = "FTUFIGTAHANGAR"
+	},
+/obj/structure/fans/tiny,
+/turf/simulated/floor/reinforced,
+/area/shuttle/fleet/trade_ship/general)
 "qOi" = (
 /obj/structure/window/reinforced{
 	dir = 1
@@ -21400,6 +21417,7 @@
 /obj/structure/table/rack/shelf,
 /obj/machinery/light,
 /obj/item/spacecash/c1000,
+/obj/item/spacecash/c1000,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/fleet/trade_ship/general)
 "rLX" = (
@@ -22347,6 +22365,7 @@
 /obj/structure/cable/white{
 	icon_state = "2-8"
 	},
+/obj/structure/flora/pottedplant/stoutbush,
 /turf/simulated/floor/tiled/monotechmaint,
 /area/shuttle/fleet/trade_ship/general)
 "suZ" = (
@@ -22670,6 +22689,7 @@
 	name = "Shop Shutters";
 	opacity = 0
 	},
+/obj/structure/flora/pottedplant/flower,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/fleet/trade_ship/general)
 "sGP" = (
@@ -22717,6 +22737,7 @@
 	dir = 4
 	},
 /obj/machinery/air_alarm/alarms_hidden/north_mount,
+/obj/structure/flora/pottedplant/stoutbush,
 /turf/simulated/floor/tiled/monotechmaint,
 /area/shuttle/fleet/trade_ship/general)
 "sJE" = (
@@ -22964,6 +22985,16 @@
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/fleet/battlestar)
+"sWU" = (
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/obj/structure/cable/yellow{
+	icon_state = "1-2"
+	},
+/obj/structure/flora/pottedplant/stoutbush,
+/turf/simulated/floor/tiled/monotechmaint,
+/area/shuttle/fleet/trade_ship/general)
 "sXa" = (
 /obj/effect/floor_decal/rust,
 /obj/effect/floor_decal/rust,
@@ -23246,8 +23277,8 @@
 /obj/structure/window/reinforced{
 	dir = 4
 	},
-/obj/structure/table/steel_reinforced,
 /obj/effect/floor_decal/industrial/outline/yellow,
+/obj/vehicle/sealed/mecha/working/hoverpod,
 /turf/simulated/floor/tiled/monotechmaint,
 /area/shuttle/fleet/trade_ship/general)
 "tkO" = (
@@ -26821,6 +26852,13 @@
 	},
 /turf/simulated/floor/tiled/techfloor/monogrid,
 /area/shuttle/fleet/battlestar)
+"wlP" = (
+/obj/effect/floor_decal/techfloor/orange{
+	dir = 1
+	},
+/obj/vehicle/sealed/mecha/working/hoverpod/combatpod,
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/shuttle/fleet/trade_ship/general)
 "wlR" = (
 /obj/machinery/door/airlock/derelict{
 	dir = 4;
@@ -26895,6 +26933,16 @@
 	},
 /turf/simulated/floor/tiled/monotechmaint,
 /area/shuttle/fleet/biodancy)
+"wsh" = (
+/obj/effect/floor_decal/techfloor/orange/corner{
+	dir = 4
+	},
+/obj/machinery/power/apc/alarms_hidden/no_cell/west_mount,
+/obj/structure/cable/white{
+	icon_state = "0-4"
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/shuttle/fleet/trade_ship/general)
 "wsi" = (
 /obj/machinery/door/airlock/external,
 /obj/map_helper/airlock/door/ext_door,
@@ -27865,10 +27913,6 @@
 	},
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
-	},
-/obj/machinery/power/apc/alarms_hidden/no_cell/west_mount,
-/obj/structure/cable/white{
-	icon_state = "0-4"
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/fleet/trade_ship/general)
@@ -57139,8 +57183,8 @@ aeS
 bUv
 rKm
 rKm
-xay
-xay
+rKm
+lCx
 rqM
 jFc
 rKm
@@ -57334,7 +57378,7 @@ aeS
 bUv
 rKm
 rKm
-xay
+lCx
 xay
 yeT
 jdG
@@ -58694,7 +58738,7 @@ fUH
 fUH
 fUH
 dKZ
-dKZ
+sWU
 joR
 kFe
 vpT
@@ -59293,7 +59337,7 @@ imD
 tdq
 xlf
 kAd
-nRf
+wsh
 rKm
 aeS
 aeS
@@ -59860,13 +59904,13 @@ bUv
 rKm
 wPc
 bnw
-lBm
+mva
 jlJ
 fAI
 jlJ
 fAI
 jlJ
-lBm
+fCV
 tYx
 rKm
 bUv
@@ -60061,7 +60105,7 @@ jlJ
 lBm
 jlJ
 lBm
-tYx
+wlP
 rKm
 bUv
 aeS
@@ -60247,14 +60291,14 @@ aeS
 bUv
 rKm
 rKm
-mbO
-lBm
 jlJ
 lBm
 jlJ
 lBm
 jlJ
-aOE
+lBm
+jlJ
+lBm
 rKm
 rKm
 bUv
@@ -60636,12 +60680,12 @@ aeS
 bUv
 rKm
 rKm
-tOv
-tOv
-tOv
-tOv
-tOv
-tOv
+qNG
+qNG
+qNG
+qNG
+qNG
+qNG
 rKm
 rKm
 bUv
@@ -61100,7 +61144,7 @@ aeS
 aeS
 aeS
 aeS
-ayd
+vkS
 vkS
 qyP
 gPa
@@ -61108,7 +61152,7 @@ nyz
 qTD
 daa
 ssB
-mIp
+ssB
 aeS
 aeS
 aeS

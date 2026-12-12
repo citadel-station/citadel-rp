@@ -10,7 +10,7 @@
 /obj/machinery/light{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbay)
 "ad" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden{
@@ -24,9 +24,8 @@
 /area/shuttle/civvie/strelka)
 "ag" = (
 /obj/structure/cable/blue{
-	icon_state = "0-2"
+	icon_state = "4-8"
 	},
-/obj/machinery/power/apc/west_mount,
 /turf/simulated/floor/wood/indoors,
 /area/strelka/pilot)
 "ai" = (
@@ -122,6 +121,19 @@
 	},
 /turf/simulated/floor/plating/indoors,
 /area/maintenance/strelka/civ)
+"aK" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 8
+	},
+/obj/structure/cable{
+	icon_state = "4-8"
+	},
+/obj/structure/loot_pile/maint/trash,
+/turf/simulated/floor/plating/indoors,
+/area/maintenance/strelka/civ)
 "aL" = (
 /obj/effect/floor_decal/borderfloorblack{
 	alpha = 255;
@@ -136,7 +148,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "aN" = (
 /turf/simulated/floor/tiled/techmaint,
@@ -151,10 +163,6 @@
 /obj/machinery/light,
 /turf/simulated/floor/tiled/techfloor,
 /area/hallway/strelka/deck1)
-"aP" = (
-/obj/machinery/portable_atmospherics/canister/oxygen,
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/strelka/pilot/eva)
 "aU" = (
 /obj/effect/floor_decal/borderfloorblack{
 	alpha = 255;
@@ -171,7 +179,7 @@
 	dir = 4
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "aW" = (
 /obj/machinery/power/apc/east_mount,
@@ -426,16 +434,20 @@
 /turf/simulated/floor/tiled/dark,
 /area/bridge/strelka/balista)
 "bP" = (
-/obj/machinery/door/airlock{
-	name = "Pilot Locker Room"
+/obj/effect/floor_decal/techfloor{
+	dir = 8
 	},
-/obj/structure/cable/blue{
-	icon_state = "1-2"
+/obj/effect/floor_decal/techfloor{
+	dir = 4
 	},
-/obj/machinery/door/firedoor,
-/obj/map_helper/access_helper/airlock/station/exploration/pilot,
-/turf/simulated/floor/wood/indoors,
-/area/strelka/pilot/eva)
+/obj/structure/closet/secure_closet/pilot,
+/obj/effect/floor_decal/industrial/outline/blue,
+/obj/machinery/recharger/wallcharger{
+	pixel_y = -28;
+	pixel_x = 3
+	},
+/turf/simulated/floor/tiled/steel_grid,
+/area/strelka/pilot)
 "bQ" = (
 /obj/effect/floor_decal/borderfloorblack{
 	dir = 8
@@ -446,7 +458,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "bS" = (
 /obj/effect/floor_decal/borderfloorblack{
@@ -458,7 +470,7 @@
 	pixel_x = -22;
 	dir = 4
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbaysec)
 "bU" = (
 /obj/machinery/atmospherics/component/unary/engine{
@@ -530,7 +542,7 @@
 	},
 /obj/machinery/atmospherics/component/binary/passive_gate/on,
 /obj/effect/floor_decal/borderfloorblack,
-/turf/simulated/floor/tiled/monodark,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbay)
 "ck" = (
 /obj/effect/floor_decal/corner_techfloor_grid{
@@ -607,7 +619,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbaysec)
 "cC" = (
 /obj/machinery/camera/network/security{
@@ -852,7 +864,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "dv" = (
 /obj/effect/floor_decal/borderfloorblack{
@@ -913,8 +925,16 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
+"dI" = (
+/obj/effect/floor_decal/borderfloorblack,
+/obj/effect/floor_decal/spline/fancy/wood,
+/obj/structure/cable/blue{
+	icon_state = "1-8"
+	},
+/turf/simulated/floor/carpet/patterened/blue,
+/area/strelka/pilot)
 "dJ" = (
 /obj/effect/floor_decal/borderfloorblack,
 /obj/structure/flora/ausbushes/fullgrass,
@@ -935,7 +955,9 @@
 /obj/effect/floor_decal/grass_edge{
 	dir = 8
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck1)
 "dO" = (
 /obj/structure/bed/chair/comfy/brown{
@@ -1132,7 +1154,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "eL" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -1144,7 +1166,7 @@
 	pixel_y = -22;
 	pixel_x = -24
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbaysec)
 "eM" = (
 /obj/effect/floor_decal/borderfloorblack,
@@ -1427,7 +1449,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "gh" = (
 /obj/effect/floor_decal/borderfloorblack{
@@ -1642,7 +1664,7 @@
 	dir = 4
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "hd" = (
 /obj/machinery/door/blast/regular,
@@ -1679,6 +1701,14 @@
 /obj/item/paper/pamphlet/strelka,
 /turf/simulated/floor/tiled/steel,
 /area/strelka/checkpoint)
+"hj" = (
+/obj/machinery/atmospherics/component/unary/vent_scrubber/on{
+	dir = 8
+	},
+/obj/machinery/suit_storage_unit/pilot,
+/obj/machinery/air_alarm/south_mount,
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/strelka/pilot)
 "hk" = (
 /obj/machinery/recharger/wallcharger{
 	pixel_x = 32;
@@ -1751,7 +1781,7 @@
 /area/strelka/fighterbay)
 "hA" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbaysec)
 "hC" = (
 /obj/effect/floor_decal/borderfloorblack{
@@ -1826,6 +1856,9 @@
 /turf/simulated/floor/reinforced,
 /area/strelka/civhangar)
 "hV" = (
+/obj/structure/cable/blue{
+	icon_state = "1-2"
+	},
 /turf/simulated/floor/carpet/patterened/blue,
 /area/strelka/pilot)
 "hX" = (
@@ -2186,7 +2219,7 @@
 	dir = 4
 	},
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "jh" = (
 /obj/effect/floor_decal/borderfloorblack,
@@ -2210,7 +2243,7 @@
 /obj/machinery/light{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbay)
 "jo" = (
 /obj/machinery/atmospherics/pipe/simple/hidden{
@@ -2460,7 +2493,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbay)
 "jU" = (
 /obj/effect/floor_decal/spline/fancy/wood,
@@ -2469,7 +2502,9 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck1)
 "jW" = (
 /obj/machinery/door/blast/regular,
@@ -2528,7 +2563,8 @@
 /obj/machinery/atmospherics/pipe/manifold4w/hidden/scrubbers,
 /obj/effect/floor_decal/spline/plain,
 /obj/effect/floor_decal/borderfloorblack,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/obj/effect/floor_decal/borderfloorblack/full,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "kj" = (
 /obj/structure/cable/blue{
@@ -2623,7 +2659,7 @@
 	dir = 4
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbay)
 "kQ" = (
 /obj/effect/floor_decal/borderfloorblack,
@@ -2686,7 +2722,7 @@
 	pixel_x = -22;
 	dir = 4
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbay)
 "lc" = (
 /obj/machinery/shield_diffuser,
@@ -2699,6 +2735,10 @@
 	},
 /turf/simulated/wall/r_wall,
 /area/shuttle/personalmicro4)
+"lg" = (
+/obj/machinery/suit_storage_unit/pilot,
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/strelka/pilot)
 "lh" = (
 /obj/machinery/atmospherics/pipe/simple/hidden{
 	dir = 10
@@ -2867,7 +2907,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "lJ" = (
 /turf/simulated/wall/r_wall/prepainted,
@@ -2997,7 +3037,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "lY" = (
 /obj/structure/table/rack/shelf/steel,
@@ -3335,7 +3375,7 @@
 /obj/machinery/door/blast/shutters{
 	id = "Secbaron"
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "nu" = (
 /obj/effect/floor_decal/borderfloorblack{
@@ -3373,9 +3413,6 @@
 /obj/machinery/atmospherics/component/unary/vent_pump/on{
 	dir = 1
 	},
-/obj/machinery/light_switch{
-	pixel_y = -21
-	},
 /turf/simulated/floor/carpet/patterened/blue,
 /area/strelka/pilot)
 "nC" = (
@@ -3402,7 +3439,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbay)
 "nF" = (
 /obj/machinery/door/firedoor,
@@ -3432,7 +3469,7 @@
 	dir = 4
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbaysec)
 "nP" = (
 /obj/effect/floor_decal/techfloor{
@@ -3538,23 +3575,6 @@
 /obj/machinery/shield_diffuser,
 /turf/simulated/floor/reinforced,
 /area/strelka/fighterbaysec)
-"oh" = (
-/obj/machinery/door/airlock{
-	name = "Pilot Lockerroom"
-	},
-/obj/structure/cable/blue{
-	icon_state = "4-8"
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 8
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/machinery/door/firedoor,
-/obj/map_helper/access_helper/airlock/station/exploration/pilot,
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/strelka/pilot/eva)
 "ol" = (
 /turf/simulated/wall/r_wall/prepainted,
 /area/maintenance/strelka/civ)
@@ -3568,7 +3588,7 @@
 /obj/machinery/atmospherics/component/unary/vent_pump/on{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbay)
 "ow" = (
 /obj/effect/shuttle_landmark/automatic{
@@ -3630,7 +3650,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "oI" = (
 /obj/structure/stairs/spawner/south,
@@ -3690,7 +3710,7 @@
 	pixel_x = -22;
 	dir = 4
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbay)
 "pf" = (
 /obj/machinery/atmospherics/pipe/tank/air{
@@ -3813,7 +3833,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "pM" = (
 /obj/structure/cable/white{
@@ -3974,16 +3994,6 @@
 	},
 /turf/simulated/floor/reinforced,
 /area/strelka/fighterbay)
-"qI" = (
-/obj/effect/floor_decal/techfloor,
-/obj/effect/floor_decal/techfloor{
-	dir = 1
-	},
-/obj/effect/floor_decal/industrial/outline/blue,
-/obj/machinery/light,
-/obj/machinery/suit_storage_unit/pilot,
-/turf/simulated/floor/tiled/steel_grid,
-/area/strelka/pilot/eva)
 "qJ" = (
 /obj/machinery/atmospherics/component/unary/vent_pump/on{
 	dir = 1
@@ -4010,7 +4020,7 @@
 	dir = 4
 	},
 /obj/machinery/atmospherics/pipe/simple/visible/universal,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbay)
 "qS" = (
 /obj/structure/cable/white{
@@ -4065,7 +4075,7 @@
 	dir = 1
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbaysec)
 "ra" = (
 /obj/structure/bed/chair/comfy/brown,
@@ -4088,8 +4098,13 @@
 /turf/simulated/floor/carpet/turcarpet,
 /area/shuttle/personalmicro1)
 "rd" = (
-/obj/structure/closet/secure_closet/pilot,
-/turf/simulated/floor/wood/indoors,
+/obj/effect/floor_decal/techfloor,
+/obj/effect/floor_decal/techfloor{
+	dir = 1
+	},
+/obj/effect/floor_decal/industrial/outline/blue,
+/obj/machinery/suit_storage_unit/pilot,
+/turf/simulated/floor/tiled/steel_grid,
 /area/strelka/pilot)
 "re" = (
 /obj/effect/floor_decal/borderfloorblack{
@@ -4105,7 +4120,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "ri" = (
 /obj/machinery/computer/communications,
@@ -4231,25 +4246,34 @@
 	dir = 4;
 	req_access = list(47)
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbay)
 "ry" = (
-/obj/structure/table/carbon/reinforced,
-/obj/structure/flora/pottedplant/flower{
-	pixel_y = 10
-	},
-/turf/simulated/floor/wood/indoors,
+/obj/machinery/suit_cycler/pilot,
+/turf/simulated/floor/tiled/techfloor/grid,
 /area/strelka/pilot)
 "rA" = (
-/turf/simulated/wall/r_wall/prepainted,
-/area/strelka/pilot/eva)
+/obj/structure/closet/secure_closet/pilot,
+/obj/effect/floor_decal/techfloor{
+	dir = 8
+	},
+/obj/effect/floor_decal/techfloor{
+	dir = 4
+	},
+/obj/effect/floor_decal/industrial/outline/blue,
+/obj/machinery/recharger/wallcharger{
+	pixel_y = -28;
+	pixel_x = 3
+	},
+/turf/simulated/floor/tiled/steel_grid,
+/area/strelka/pilot)
 "rC" = (
 /obj/effect/floor_decal/borderfloorblack{
 	dir = 8
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/fire_alarm/west_mount,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbaysec)
 "rG" = (
 /obj/structure/flora/ausbushes/fernybush,
@@ -4266,7 +4290,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "rK" = (
 /obj/effect/floor_decal/borderfloor,
@@ -4308,8 +4332,8 @@
 /obj/structure/cable/blue{
 	icon_state = "1-2"
 	},
-/obj/machinery/light{
-	dir = 4
+/obj/structure/cable/blue{
+	icon_state = "2-4"
 	},
 /turf/simulated/floor/tiled/dark,
 /area/hallway/strelka/deck1)
@@ -4777,15 +4801,10 @@
 /turf/simulated/shuttle/plating/airless/carry,
 /area/shuttle/personalmicro3)
 "uc" = (
-/obj/structure/cable/blue{
-	icon_state = "1-4"
-	},
 /obj/machinery/fire_alarm/alarms_hidden/west_mount,
-/obj/machinery/atmospherics/component/unary/vent_pump/on{
-	dir = 1
-	},
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/strelka/pilot/eva)
+/obj/machinery/air_alarm/north_mount,
+/turf/simulated/floor/plating/indoors,
+/area/maintenance/strelka/civ)
 "uf" = (
 /obj/effect/floor_decal/steeldecal/steel_decals_central6,
 /obj/effect/floor_decal/industrial/hatch/yellow,
@@ -4829,8 +4848,9 @@
 	dir = 1
 	},
 /obj/machinery/holopad,
-/obj/machinery/light{
-	dir = 1
+/obj/machinery/power/apc/north_mount,
+/obj/structure/cable/blue{
+	icon_state = "0-2"
 	},
 /turf/simulated/floor/carpet/patterened/blue,
 /area/strelka/pilot)
@@ -4876,7 +4896,9 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 8
 	},
-/obj/machinery/light,
+/obj/structure/cable/blue{
+	icon_state = "4-8"
+	},
 /turf/simulated/floor/carpet/patterened/blue,
 /area/strelka/pilot)
 "uF" = (
@@ -5060,7 +5082,9 @@
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck1)
 "vq" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -5132,7 +5156,7 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/fire_alarm/west_mount,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbay)
 "vS" = (
 /obj/effect/floor_decal/borderfloorblack{
@@ -5249,7 +5273,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "wx" = (
 /obj/effect/floor_decal/borderfloorblack{
@@ -5312,21 +5336,6 @@
 	},
 /turf/simulated/floor/tiled/asteroid_steel,
 /area/strelka/hangardeck)
-"wI" = (
-/obj/structure/cable/blue{
-	icon_state = "2-8"
-	},
-/obj/structure/cable/blue{
-	icon_state = "1-8"
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 10
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/strelka/pilot/eva)
 "wK" = (
 /obj/effect/floor_decal/corner_techfloor_grid{
 	dir = 5
@@ -5405,7 +5414,9 @@
 /obj/effect/floor_decal/spline/plain{
 	dir = 1
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/strelka/toolstorage)
 "wY" = (
 /obj/machinery/embedded_controller/radio/airlock/docking_port{
@@ -5497,12 +5508,6 @@
 	},
 /turf/space,
 /area/space)
-"xs" = (
-/obj/structure/cable/blue{
-	icon_state = "4-8"
-	},
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/strelka/pilot/eva)
 "xu" = (
 /obj/machinery/holopad/ship,
 /turf/simulated/floor/tiled/techfloor,
@@ -5651,7 +5656,8 @@
 /obj/effect/floor_decal/borderfloorblack{
 	dir = 1
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/obj/effect/floor_decal/borderfloorblack/full,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "yf" = (
 /obj/effect/shuttle_landmark/automatic{
@@ -5672,7 +5678,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "yk" = (
 /obj/machinery/door/firedoor/glass{
@@ -5788,14 +5794,6 @@
 /obj/item/vehicle_module/weapon/energy/phase,
 /turf/simulated/floor/tiled/monodark,
 /area/strelka/fighterbaysec)
-"yM" = (
-/obj/machinery/suit_storage_unit/pilot,
-/obj/machinery/recharger/wallcharger{
-	pixel_x = 4;
-	pixel_y = 28
-	},
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/strelka/pilot/eva)
 "yN" = (
 /obj/effect/floor_decal/borderfloorblack{
 	dir = 8
@@ -5867,6 +5865,10 @@
 /obj/machinery/atmospherics/component/unary/vent_scrubber/on{
 	dir = 1
 	},
+/obj/machinery/light_switch{
+	dir = 4;
+	pixel_x = 23
+	},
 /turf/simulated/floor/wood/indoors,
 /area/strelka/pilot)
 "zl" = (
@@ -5937,8 +5939,12 @@
 /obj/effect/floor_decal/borderfloorblack{
 	dir = 10
 	},
-/obj/machinery/atmospherics/pipe/manifold4w/hidden/scrubbers,
-/obj/machinery/atmospherics/pipe/manifold4w/hidden/supply,
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/dark,
 /area/hallway/strelka/deck1)
 "zr" = (
@@ -5996,8 +6002,17 @@
 /turf/simulated/floor/tiled/techfloor/monogrid,
 /area/strelka/toolstorage)
 "zu" = (
-/turf/simulated/wall/r_wall/prepainted/command,
-/area/strelka/pilot/eva)
+/obj/structure/closet/crate,
+/obj/item/stack/material/glass{
+	amount = 50
+	},
+/obj/item/stack/material/steel{
+	amount = 50;
+	pixel_x = 2;
+	pixel_y = 2
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/strelka/civ)
 "zv" = (
 /obj/effect/floor_decal/borderfloorblack{
 	dir = 8
@@ -6008,7 +6023,7 @@
 	pixel_x = -22;
 	dir = 4
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbaysec)
 "zw" = (
 /obj/machinery/computer/ship/engines,
@@ -6165,7 +6180,8 @@
 /obj/effect/floor_decal/grass_edge{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/obj/effect/floor_decal/borderfloorblack/full,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "zY" = (
 /obj/machinery/atmospherics/component/unary/vent_scrubber/on{
@@ -6370,7 +6386,7 @@
 /obj/structure/cable/blue{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbay)
 "Bf" = (
 /obj/structure/cable{
@@ -6469,7 +6485,7 @@
 	dir = 8
 	},
 /obj/effect/floor_decal/borderfloorblack,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbay)
 "BC" = (
 /obj/machinery/holopad/ship,
@@ -6598,6 +6614,7 @@
 /area/shuttle/civvie/strelka)
 "Cg" = (
 /obj/machinery/door/firedoor,
+/obj/machinery/door/airlock/maintenance,
 /turf/simulated/floor/plating/indoors,
 /area/maintenance/strelka/civ)
 "Cl" = (
@@ -6841,7 +6858,9 @@
 	dir = 5
 	},
 /obj/effect/floor_decal/spline/plain,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/strelka/toolstorage)
 "Dg" = (
 /obj/machinery/embedded_controller/radio/simple_docking_controller,
@@ -6883,6 +6902,10 @@
 	},
 /turf/simulated/floor/tiled/techfloor/monogrid,
 /area/strelka/hangardeck)
+"Dt" = (
+/obj/spawner/window/low_wall/borosillicate/reinforced/firelocks,
+/turf/simulated/floor/plating/indoors,
+/area/maintenance/strelka/civ)
 "DA" = (
 /obj/effect/floor_decal/techfloor{
 	dir = 1
@@ -6927,7 +6950,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "DG" = (
 /obj/machinery/light,
@@ -6939,24 +6962,8 @@
 /obj/machinery/atmospherics/pipe/simple/hidden{
 	dir = 5
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbaysec)
-"DJ" = (
-/obj/structure/table/rack/shelf,
-/obj/item/tank/jetpack/oxygen,
-/obj/item/tank/jetpack/oxygen,
-/obj/item/tank/jetpack/oxygen,
-/obj/item/tank/oxygen,
-/obj/item/tank/oxygen,
-/obj/item/tank/oxygen,
-/obj/item/tank/oxygen,
-/obj/item/tank/oxygen,
-/obj/machinery/recharger/wallcharger{
-	pixel_x = 4;
-	pixel_y = 28
-	},
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/strelka/pilot/eva)
 "DL" = (
 /obj/structure/table/rack/shelf/steel,
 /obj/structure/window/reinforced{
@@ -6978,7 +6985,7 @@
 /turf/simulated/floor/wood/indoors,
 /area/rnd/research/testingrange)
 "DN" = (
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbay)
 "DQ" = (
 /obj/structure/table/carbon/reinforced,
@@ -7014,7 +7021,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "DZ" = (
 /obj/effect/shuttle_landmark/automatic{
@@ -7167,12 +7174,6 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/security/strelka/armory2)
-"EA" = (
-/obj/effect/floor_decal/borderfloorblack,
-/obj/effect/floor_decal/spline/fancy/wood,
-/obj/machinery/air_alarm/south_mount,
-/turf/simulated/floor/carpet/patterened/blue,
-/area/strelka/pilot)
 "EB" = (
 /obj/effect/floor_decal/grass_edge{
 	dir = 1
@@ -7194,15 +7195,6 @@
 /obj/effect/floor_decal/industrial/outline/blue,
 /turf/simulated/floor/tiled/dark,
 /area/bridge/strelka/balista)
-"EH" = (
-/obj/effect/floor_decal/techfloor,
-/obj/effect/floor_decal/techfloor{
-	dir = 1
-	},
-/obj/effect/floor_decal/industrial/outline/blue,
-/obj/machinery/suit_storage_unit/pilot,
-/turf/simulated/floor/tiled/steel_grid,
-/area/strelka/pilot/eva)
 "EI" = (
 /obj/structure/cable/blue{
 	icon_state = "1-8"
@@ -7346,7 +7338,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 6
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "EV" = (
 /turf/simulated/floor/plating,
@@ -7531,7 +7523,9 @@
 	dir = 1
 	},
 /obj/effect/floor_decal/spline/fancy/wood,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck1)
 "FT" = (
 /obj/machinery/door/firedoor/glass{
@@ -8212,7 +8206,8 @@
 /obj/effect/floor_decal/borderfloorblack{
 	dir = 1
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/obj/effect/floor_decal/borderfloorblack/full,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "IR" = (
 /obj/effect/floor_decal/borderfloorblack{
@@ -8246,7 +8241,8 @@
 	},
 /obj/effect/floor_decal/spline/plain,
 /obj/effect/floor_decal/borderfloorblack,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/obj/effect/floor_decal/borderfloorblack/full,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "IV" = (
 /obj/machinery/power/apc/south_mount,
@@ -8286,7 +8282,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "Ja" = (
 /obj/machinery/air_alarm/west_mount,
@@ -8384,7 +8380,7 @@
 	dir = 8
 	},
 /obj/machinery/fire_alarm/west_mount,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "Js" = (
 /obj/effect/shuttle_landmark/automatic{
@@ -8424,7 +8420,7 @@
 	dir = 4
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "JG" = (
 /obj/effect/floor_decal/borderfloorblack{
@@ -8504,15 +8500,6 @@
 	},
 /obj/effect/floor_decal/borderfloorblack{
 	dir = 6
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 8
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/structure/cable/blue{
-	icon_state = "4-8"
 	},
 /obj/structure/cable/blue{
 	icon_state = "1-8"
@@ -8656,19 +8643,14 @@
 /obj/effect/floor_decal/borderfloorblack,
 /turf/simulated/floor/tiled/dark,
 /area/hallway/strelka/deck1)
-"Ky" = (
-/obj/effect/floor_decal/borderfloorblack,
-/obj/effect/floor_decal/spline/fancy/wood,
-/obj/machinery/light,
-/turf/simulated/floor/carpet/patterened/blue,
-/area/strelka/pilot)
 "Kz" = (
 /obj/effect/floor_decal/borderfloorblack{
 	dir = 8
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/obj/effect/floor_decal/borderfloorblack/full,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "KD" = (
 /obj/effect/floor_decal/grass_edge{
@@ -8738,7 +8720,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 6
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbaysec)
 "KM" = (
 /obj/effect/floor_decal/techfloor,
@@ -8773,17 +8755,6 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/hallway/strelka/deck1)
-"KS" = (
-/obj/machinery/recharger/wallcharger{
-	pixel_x = 4;
-	pixel_y = 28
-	},
-/obj/machinery/atmospherics/component/unary/vent_scrubber/on{
-	dir = 8
-	},
-/obj/machinery/suit_storage_unit/pilot,
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/strelka/pilot/eva)
 "KW" = (
 /obj/effect/floor_decal/grass_edge,
 /obj/structure/cable/white{
@@ -8856,7 +8827,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "Lu" = (
 /obj/effect/floor_decal/borderfloorblack,
@@ -8892,7 +8863,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "LA" = (
 /obj/structure/cable{
@@ -8901,6 +8872,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/door/firedoor,
+/obj/machinery/door/airlock/maintenance,
 /turf/simulated/floor/plating/indoors,
 /area/maintenance/strelka/civ)
 "LB" = (
@@ -8963,7 +8935,7 @@
 	dir = 8
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbaysec)
 "LZ" = (
 /obj/effect/shuttle_landmark/automatic{
@@ -9033,7 +9005,9 @@
 	dir = 1
 	},
 /obj/machinery/atmospherics/component/unary/vent_pump/on,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck1)
 "Mo" = (
 /obj/structure/sign/deck/first{
@@ -9070,7 +9044,9 @@
 /obj/structure/cable{
 	icon_state = "1-4"
 	},
-/obj/machinery/atmospherics/pipe/manifold/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 5
+	},
 /turf/simulated/floor/plating/indoors,
 /area/maintenance/strelka/civ)
 "Mv" = (
@@ -9108,16 +9084,15 @@
 /turf/simulated/floor/tiled/dark,
 /area/hallway/strelka/deck1)
 "MF" = (
-/obj/structure/closet/secure_closet/pilot,
-/obj/effect/floor_decal/techfloor{
-	dir = 8
+/obj/structure/closet/crate,
+/obj/item/stack/material/wood/hard{
+	amount = 25
 	},
-/obj/effect/floor_decal/techfloor{
-	dir = 4
+/obj/item/stack/material/wood{
+	amount = 25
 	},
-/obj/effect/floor_decal/industrial/outline/blue,
-/turf/simulated/floor/tiled/steel_grid,
-/area/strelka/pilot/eva)
+/turf/simulated/floor/plating,
+/area/maintenance/strelka/civ)
 "MG" = (
 /obj/machinery/door/blast/strelka/blockade,
 /turf/simulated/floor/tiled/monodark,
@@ -9185,7 +9160,7 @@
 	dir = 8
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "MT" = (
 /obj/effect/floor_decal/corner_techfloor_grid{
@@ -9208,7 +9183,7 @@
 	dir = 8
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbay)
 "MY" = (
 /obj/structure/cable/blue{
@@ -9221,7 +9196,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "Nc" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden{
@@ -9318,7 +9293,7 @@
 	pixel_x = -22;
 	dir = 4
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbaysec)
 "NJ" = (
 /obj/effect/floor_decal/techfloor,
@@ -9559,7 +9534,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "Oq" = (
 /obj/effect/floor_decal/borderfloorblack{
@@ -9618,7 +9593,7 @@
 /obj/machinery/camera/network/security{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbaysec)
 "OC" = (
 /obj/machinery/door/airlock/maintenance,
@@ -9670,7 +9645,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbay)
 "OX" = (
 /obj/effect/floor_decal/grass_edge{
@@ -9847,7 +9822,9 @@
 	dir = 1
 	},
 /obj/effect/floor_decal/spline/plain,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/strelka/toolstorage)
 "PS" = (
 /obj/effect/floor_decal/borderfloorblack{
@@ -9866,7 +9843,7 @@
 	dir = 4;
 	pixel_x = -23
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "PT" = (
 /obj/machinery/door/firedoor/glass,
@@ -9933,7 +9910,9 @@
 	icon_state = "4-9"
 	},
 /obj/machinery/atmospherics/component/unary/vent_scrubber/on,
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck1)
 "Qi" = (
 /obj/effect/shuttle_landmark/automatic{
@@ -10093,6 +10072,16 @@
 /obj/spawner/window/low_wall/reinforced/firelocks,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/civvie/strelka)
+"QT" = (
+/obj/effect/floor_decal/techfloor,
+/obj/effect/floor_decal/techfloor{
+	dir = 1
+	},
+/obj/effect/floor_decal/industrial/outline/blue,
+/obj/machinery/light,
+/obj/machinery/suit_storage_unit/pilot,
+/turf/simulated/floor/tiled/steel_grid,
+/area/strelka/pilot)
 "QV" = (
 /obj/structure/window/reinforced/survival_pod{
 	dir = 8
@@ -10151,7 +10140,7 @@
 	dir = 8
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "Rj" = (
 /obj/structure/sign/sec1,
@@ -10277,9 +10266,6 @@
 /obj/machinery/camera/network/security{
 	dir = 1
 	},
-/obj/machinery/atmospherics/component/unary/vent_pump/on{
-	dir = 4
-	},
 /turf/simulated/floor/plating/indoors,
 /area/maintenance/strelka/civ)
 "RM" = (
@@ -10295,7 +10281,7 @@
 	dir = 8;
 	pixel_x = -20
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "RO" = (
 /obj/effect/shuttle_landmark/automatic{
@@ -10333,13 +10319,6 @@
 	},
 /turf/simulated/floor/tiled/asteroid_steel,
 /area/strelka/hangardeck)
-"Sd" = (
-/obj/structure/cable/blue{
-	icon_state = "4-8"
-	},
-/obj/machinery/holopad,
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/strelka/pilot/eva)
 "Se" = (
 /obj/spawner/window/low_wall/reinforced/firelocks,
 /obj/structure/cable/blue{
@@ -10417,7 +10396,7 @@
 /obj/machinery/atmospherics/component/unary/vent_pump/on{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbay)
 "Sr" = (
 /obj/machinery/gateway/centerstation,
@@ -10470,7 +10449,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "SA" = (
 /obj/machinery/button/remote/blast_door{
@@ -10552,17 +10531,6 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/bridge/strelka/balista)
-"SM" = (
-/obj/effect/floor_decal/techfloor{
-	dir = 8
-	},
-/obj/effect/floor_decal/techfloor{
-	dir = 4
-	},
-/obj/structure/closet/secure_closet/pilot,
-/obj/effect/floor_decal/industrial/outline/blue,
-/turf/simulated/floor/tiled/steel_grid,
-/area/strelka/pilot/eva)
 "SO" = (
 /obj/item/radio/intercom{
 	dir = 1;
@@ -10666,6 +10634,10 @@
 /obj/structure/flora/ausbushes/fullgrass,
 /turf/simulated/floor/reinforced,
 /area/strelka/hangardeck)
+"Tu" = (
+/obj/structure/loot_pile/maint/technical,
+/turf/simulated/floor/plating/indoors,
+/area/maintenance/strelka/civ)
 "Tv" = (
 /obj/effect/floor_decal/corner_techfloor_grid{
 	dir = 5
@@ -10677,6 +10649,16 @@
 /obj/machinery/lathe/autolathe,
 /turf/simulated/floor/tiled/techfloor/monogrid,
 /area/security/strelka/armory)
+"Tx" = (
+/obj/machinery/door/airlock{
+	name = "Pilot Office"
+	},
+/obj/map_helper/access_helper/airlock/station/exploration/pilot,
+/obj/structure/cable/blue{
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/wood/indoors,
+/area/strelka/pilot)
 "Tz" = (
 /obj/effect/floor_decal/borderfloorblack{
 	dir = 8
@@ -10812,7 +10794,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "Ua" = (
 /obj/structure/flora/ausbushes/brflowers,
@@ -10933,7 +10915,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbaysec)
 "Ux" = (
 /obj/effect/shuttle_landmark/automatic{
@@ -10961,14 +10943,6 @@
 /obj/structure/railing,
 /turf/simulated/floor/tiled/dark,
 /area/hallway/strelka/deck1)
-"UF" = (
-/obj/machinery/suit_cycler/pilot,
-/obj/machinery/recharger/wallcharger{
-	pixel_x = 4;
-	pixel_y = 28
-	},
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/strelka/pilot/eva)
 "UJ" = (
 /obj/structure/flora/ausbushes/fullgrass,
 /obj/structure/flora/pottedplant/hedge,
@@ -11145,7 +11119,9 @@
 /obj/effect/floor_decal/grass_edge{
 	dir = 8
 	},
-/turf/simulated/floor/roguetown/church_marble,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck1)
 "VF" = (
 /obj/effect/floor_decal/borderfloorblack,
@@ -11154,17 +11130,6 @@
 	},
 /turf/simulated/floor/tiled/asteroid_steel,
 /area/strelka/hangardeck)
-"VG" = (
-/obj/structure/cable/blue{
-	icon_state = "0-8"
-	},
-/obj/machinery/light{
-	dir = 4
-	},
-/obj/machinery/power/apc/east_mount,
-/obj/machinery/air_alarm/south_mount,
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/strelka/pilot/eva)
 "VI" = (
 /obj/machinery/computer/ship/sensors,
 /turf/simulated/floor/glass/reinforced/indoors,
@@ -11729,14 +11694,14 @@
 	dir = 4
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbay)
 "Yg" = (
 /obj/effect/floor_decal/borderfloorblack{
 	alpha = 255;
 	dir = 4
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbaysec)
 "Yh" = (
 /obj/machinery/door/firedoor/glass{
@@ -11827,7 +11792,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck2)
 "YJ" = (
 /obj/structure/window/basic,
@@ -11980,7 +11945,7 @@
 	dir = 4
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden,
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbaysec)
 "Zk" = (
 /obj/structure/cable/blue{
@@ -12010,6 +11975,9 @@
 	dir = 1
 	},
 /obj/machinery/recharger,
+/obj/machinery/light{
+	dir = 1
+	},
 /turf/simulated/floor/carpet/patterened/blue,
 /area/strelka/pilot)
 "Zo" = (
@@ -12068,7 +12036,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden{
 	dir = 6
 	},
-/turf/simulated/floor/tiled/techfloor/monogrid,
+/turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbay)
 "ZL" = (
 /obj/structure/railing{
@@ -33596,7 +33564,7 @@ JV
 JV
 JV
 TO
-Lf
+fi
 ol
 ol
 lc
@@ -34178,7 +34146,7 @@ Cg
 Lf
 Lf
 Lf
-GZ
+aK
 ol
 ol
 XR
@@ -34365,16 +34333,16 @@ ml
 ml
 ml
 ml
+Tx
 RS
-rA
-oh
-rA
-zu
-zu
+RS
+ol
+Tu
+Lf
 yC
 vq
-ol
-ol
+Dt
+Dt
 XR
 XR
 XR
@@ -34561,10 +34529,10 @@ jE
 Wn
 ag
 bP
-wI
+RS
 uc
-SM
-zu
+Lf
+Lf
 Lf
 GZ
 Zx
@@ -34755,8 +34723,8 @@ rq
 Sg
 uE
 rA
-KS
-Sd
+RS
+Lf
 MF
 zu
 ba
@@ -34947,16 +34915,16 @@ hr
 RS
 uo
 hV
-hq
+dI
 rA
-UF
-xs
-MF
-zu
-xd
+RS
+Lf
+Lf
+Lf
+Lf
 GZ
-Zx
-Zx
+Dt
+Dt
 XR
 XR
 XR
@@ -35142,12 +35110,12 @@ RS
 mR
 dO
 hq
-rA
-yM
-xs
-SM
-zu
+bP
+RS
+Lf
 oc
+eX
+eX
 gv
 Zx
 Zx
@@ -35335,13 +35303,13 @@ aO
 RS
 Zn
 lj
-EA
-rA
-DJ
-xs
-EH
-zu
+hq
+hj
+RS
+Lf
 TB
+Lf
+Lf
 Zx
 Zx
 Zx
@@ -35529,13 +35497,13 @@ oy
 ml
 in
 BC
-Ky
-rA
-aP
-VG
-EH
-zu
+hq
+QT
+RS
+Lf
+Lf
 Zx
+Dt
 Zx
 Zx
 XR
@@ -35724,12 +35692,12 @@ ml
 cO
 ro
 nA
-rA
-rA
-zu
-qI
-zu
+lg
+RS
+Lf
 Zx
+Zx
+Dt
 Zx
 XR
 XR
@@ -35919,10 +35887,10 @@ te
 wD
 zi
 rd
-zu
-zu
-zu
-zu
+RS
+Dt
+Zx
+Zx
 XR
 XR
 XR
@@ -36113,8 +36081,8 @@ RS
 RS
 RS
 RS
-zu
-zu
+RS
+Dt
 XR
 XR
 XR

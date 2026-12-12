@@ -21,9 +21,12 @@
 		/datum/map/sector/miningbase,
 		/datum/map/sector/asteroid_field1,
 		/datum/map/sector/asteroid_field2,
+		/datum/map/sector/asteroid_field3,
 		/datum/map/sector/delerict_casino,
 		/datum/map/sector/surt,
 		/datum/map/sector/ice_comet,
+		/datum/map/sector/drifting_planet,
+		/datum/map/sector/science_outpost,
 	)
 
 	// todo: remove after dev is done

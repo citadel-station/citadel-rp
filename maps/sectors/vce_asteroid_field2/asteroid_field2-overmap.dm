@@ -2,13 +2,13 @@
 	name = "VCE S1AF2 Asteroid field Delta"
 	desc = "A mundane asteroid field perfect for mining."
 	scanner_desc = @{"[b][i]Stellar Body[/b][/i]: Asteroid field Delta
-[b]Class[/b]: Level 1 Asteroid Field
+[b]Class[/b]: Level 3 Asteroid Field
 [b]Habitability[/b]: Impossible
 [b]Population[/b]: N/A
 [b]Controlling Goverment[/b]: N/A
 [b]Relationship with NT[/b]: N/A
-[b]Relevant Contacts[/b]: Standard carp bank located.
-[b]Ores detection[/b]: Majority  of Plasma / Titanium / Uranium.
+[b]Relevant Contacts[/b]: Large carp bank and hostiles located.
+[b]Ores detection[/b]: Majority  of Phoron / Titanium / Uranium.
 [b]Notes[/b]: May be used for low level mining."}
 	icon_state = "debrisfield"
 	color = "#daa922"
