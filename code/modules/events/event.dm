@@ -27,6 +27,10 @@
 	if(!enabled)
 		return 0
 
+	// Gravity failure makes no sense on planet-based stations.
+	if(event_type == /datum/event/gravity && SSplanets.any_levels_on_planet((LEGACY_MAP_DATUM).station_levels))
+		return 0
+
 	var/job_weight = 0
 	for(var/role in role_weights)
 		if(role in active_with_role)

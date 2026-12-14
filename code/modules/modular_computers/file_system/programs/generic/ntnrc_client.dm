@@ -43,6 +43,8 @@
 				if(channel.password == message)
 					channel.add_client(src)
 					return TRUE
+			if(src in channel.muted_clients)
+				return
 
 			channel.add_message(message, username)
 			// var/mob/living/user = usr
@@ -91,7 +93,10 @@
 				netadmin_mode = TRUE
 				return TRUE
 		if("PRG_changename")
-			var/newname = sanitize(params["new_name"])
+			var/newname = reject_bad_text(params["new_name"], max_length = 64)
+			if(!newname)
+				return
+			newname = replacetext(newname, regex(@"[^\w]", "g"), "") // letters, digits, underscores only
 			if(!newname)
 				return
 			for(var/C in ntnet_global.chat_channels)
@@ -103,7 +108,7 @@
 		if("PRG_savelog")
 			if(!channel)
 				return
-			var/logname = stripped_input(params["log_name"])
+			var/logname = reject_bad_text(params["log_name"])
 			if(!logname)
 				return
 			var/datum/computer_file/data/logfile = new /datum/computer_file/data/logfile()
@@ -147,27 +152,54 @@
 
 			channel.password = new_password
 			return TRUE
+		if("PRG_mute_user")
+			if(!authed || !channel)
+				return
+			var/datum/computer_file/program/chatclient/victim = locate(params["ref"]) in channel.clients
+			if(!victim || !istype(victim))
+				return
+
+			if(!(victim in channel.muted_clients))
+				channel.mute_client(victim)
+			else
+				channel.unmute_client(victim)
+			return TRUE
+		if("PRG_ping_user")
+			if(!channel)
+				return
+			if(src in channel.muted_clients)
+				return
+			var/datum/computer_file/program/chatclient/receiver = locate(params["ref"]) in channel.clients
+			if(!receiver || !istype(receiver))
+				return
+
+			channel.ping_client(receiver, username)
+			return TRUE
+
 
 /datum/computer_file/program/chatclient/process_tick()
 	..()
 	var/datum/ntnet_conversation/channel = ntnet_global.get_chat_channel_by_id(active_channel)
-	if(program_state != PROGRAM_STATE_KILLED)
-		ui_header = "ntnrc_idle.gif"
-		if(channel)
-			// Remember the last message. If there is no message in the channel remember null.
-			last_message = length(channel.messages) ? channel.messages[channel.messages.len - 1] : null
+	switch(program_state)
+		if(PROGRAM_STATE_ACTIVE)
+			ui_header = "ntnrc_idle.gif"
+			if(channel)
+				// Remember the last message. If there is no message in the channel remember null.
+				last_message = length(channel.messages) ? channel.messages[channel.messages.len - 1] : null
+			else
+				last_message = null
+		if(PROGRAM_STATE_BACKGROUND)
+			if(channel?.messages?.len)
+				ui_header = last_message == channel.messages[channel.messages.len - 1] ? "ntnrc_idle.gif" : "ntnrc_new.gif"
 		else
-			last_message = null
-		return 1
-	if(channel?.messages?.len)
-		ui_header = last_message == channel.messages[channel.messages.len - 1] ? "ntnrc_idle.gif" : "ntnrc_new.gif"
-	else
-		ui_header = "ntnrc_idle.gif"
+			ui_header = "ntnrc_idle.gif"
+	return 1
 
 /datum/computer_file/program/chatclient/kill_program(forced = FALSE)
 	for(var/C in ntnet_global.chat_channels)
 		var/datum/ntnet_conversation/channel = C
 		channel.remove_client(src)
+	active_channel = null
 	..()
 
 /datum/computer_file/program/chatclient/ui_static_data(mob/user, datum/tgui/ui)
@@ -193,6 +225,7 @@
 
 	data["active_channel"] = active_channel
 	data["username"] = username
+	data["selfref"] = ref(src)
 	data["adminmode"] = netadmin_mode
 	var/datum/ntnet_conversation/channel = ntnet_global.get_chat_channel_by_id(active_channel)
 	if(channel)
@@ -208,7 +241,11 @@
 				authed = TRUE
 			var/datum/computer_file/program/chatclient/cl = C
 			clients.Add(list(list(
-				"name" = cl.username
+				"name" = cl.username,
+				"muted" = (cl in channel.muted_clients),
+				"ref" = ref(cl),
+				"status" = cl.program_state,
+				"operator" = (cl == channel.operator)
 			)))
 		data["authed"] = authed
 		//no fishing for ui data allowed
@@ -230,3 +267,7 @@
 		data["messages"] = list()
 
 	return data
+
+// should have turned on do not disturb
+/datum/computer_file/program/chatclient/proc/push_notify(var/message)
+	computer.visible_message(SPAN_NOTICE("[icon2html(thing = computer, target = world)] \"[message]\""), range = 2)

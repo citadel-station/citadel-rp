@@ -32,3 +32,36 @@
   - bugfix: Cyborgs can now properly use their material holders again.
   - bugfix: The RUST engine will now properly have side effects if instability gets
       too high.
+2026-10-17:
+  Shadowtail117:
+  - rscdel: Removed asbestos.
+2026-10-18:
+  timothyteakettle:
+  - bugfix: fixes toy sword, xenoarch guns and battery rack missing icons
+2026-10-20:
+  AlphaM01:
+  - tweak: simplemob mech movespeed reduced
+  - tweak: tweaked a handful of mob movespeed variables
+  - bugfix: fixed movespeed for a few mobs that were incorrectly set
+  anon841-afk:
+  - rscadd: Seed extractor ic chip now functions.
+2026-10-27:
+  Shadowtail117:
+  - bugfix: The Atlas' supermatter chamber is now surrounded on all sides by reinforced
+      borosilicate glass.
+2026-10-29:
+  CharlesWedge:
+  - rscadd: The Tajaran double barrel for some over-under flavor.
+  - rscadd: Two new variants of Tajaran Insurgent.
+  - rscadd: Two new Miaphus POIs
+  - rscdel: The Miaphus Research Station POI
+  - tweak: Miaphus can now only spawn one sniper nest/
+  - tweak: All of Sky Planet AKA Lythios 43A now Motov'maal
+  - balance: The Icelance pump laser rifle now only shoots 3 shots.
+2026-10-31:
+  Shadowtail117:
+  - rscadd: Added a doorbell to the mining outpost, and corresponding chimes on the
+      station.
+  its-helvi:
+  - rscadd: Added a reskinned food bag for Scorians and a related crafting recipe
+      for it.

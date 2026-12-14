@@ -1,0 +1,34 @@
+2026-12-03:
+  anon841-afk:
+  - rscadd: papercode screen output allows [br] for linebreaks, amongst others
+  - rscadd: list converter circuit for converting entries en masse
+  - rscadd: timer circuit
+  - tweak: camera circuits now capture visible emotes + showmessage output
+  - tweak: belt clip assembly now equipable on belt slot, pen assembly can use ear
+      slot
+  - tweak: circuit tools fit on belts
+  - tweak: detailer now has verb for colour wheel (context menu)
+  - bugfix: integrated clock now works as a clock
+  - bugfix: sci borgs can hold circuit tools
+  - bugfix: removing cells now triggers power loss (farewell, perma lights)
+  - bugfix: internal battery monitor now monitors internal battery (lol)
+  its-helvi:
+  - bugfix: reagent filters work
+  - bugfix: custom filters work
+  - tweak: string filter reworked to let custom filters not need to worry about strings,
+      since it had no reason to exist anyway
+  - rscadd: Medical and xenobiology-knowing roles can see genders on examine.
+  - bugfix: Nanotrasen would like to remind their crew to avoid throwing slime cores,
+      chemical bottles, and other potentially-fragile objects at smart fridges.
+  - rscadd: chopsticks
+  - tweak: service vendors contain chopsticks
+  - bugfix: eating the last bit of food with a utensil makes it drop its trash item
+  - tweak: eating with utensils is slower than eating with your hand, because if you're
+      bothering to use a utensil you probably want to roleplay a bit
+  - bugfix: A recent discovery of an apparent new species of xenobiological slime
+      was found to be the result of severe bluespace fluctuations caused by test subjects
+      slipping. This has been corrected.
+  - bugfix: Said bluespace fluctuations also caused animals to slip farther than expected.
+      This has also been corrected. Apologies to our diligent mechanical engineers
+      who now have to consider kinetic friction.
+  - bugfix: Galosh designs have been updated for better traction.

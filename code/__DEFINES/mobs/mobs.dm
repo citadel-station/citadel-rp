@@ -268,6 +268,12 @@
 /// If you examine the same atom twice in this timeframe, we call examine_more() instead of examine()
 #define EXAMINE_MORE_TIME 1 SECONDS
 
+/// What jobs should be able to differentiate a different species' gender?
+/// Xenobiologists and Medical staff should have some kind of idea
+#define EXAMINE_MEDICAL_JOBS list("Senior Researcher", "Research Director", "Medical Doctor", "Senior Physician", "Chief Medical Officer", "Paramedic", "Off-duty Medic", "Off-duty Scientist")
+/// Alt job titles that aren't tied to the human mob
+#define EXAMINE_MEDICAL_ALT_JOBS list("Xenobiologist")
+
 #define SLEEP_CHECK_DEATH(X) sleep(X); if(QDELETED(src) || stat == DEAD) return;
 
 //! Blood levels

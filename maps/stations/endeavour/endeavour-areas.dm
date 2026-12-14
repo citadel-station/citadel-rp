@@ -620,7 +620,7 @@
 /area/station/engineering/substation/deck4forward/endeavour
 	name = "\improper Deck 4 Foreward Substation"
 	icon_state = "engineering"
-	ambience = 'sound/ambience/engineering/engineering3.ogg'
+	ambience = AMBIENCE_SUBSTATION
 
 /area/station/engineering/substation/deck4amidships/endeavour
 	name = "\improper Deck 4 Amidships Substation"
@@ -754,7 +754,7 @@
 /area/station/engineering/substation/deck4forward/endeavour
 	name = "\improper Deck 4 Foreward Substation"
 	icon_state = "engineering"
-	ambience = 'sound/ambience/engineering/engineering3.ogg'
+	ambience = AMBIENCE_SUBSTATION
 
 /area/station/engineering/substation/deck4amidships/endeavour
 	name = "\improper Deck 4 Amidships Substation"

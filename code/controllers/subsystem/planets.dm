@@ -45,6 +45,15 @@ SUBSYSTEM_DEF(planets)
 	z_to_planet[z_index] = existing
 	LAZYDISTINCTADD(existing.expected_z_levels, z_index)
 
+/**
+ * Returns whether any of the given z-levels is part of a planet.
+ */
+/datum/controller/subsystem/planets/proc/any_levels_on_planet(list/levels)
+	for(var/z in levels)
+		if(z <= length(z_to_planet) && z_to_planet[z])
+			return TRUE
+	return FALSE
+
 /datum/controller/subsystem/planets/proc/addTurf(turf/T)
 	if(T.turf_flags & (TURF_PLANET_QUEUED | TURF_PLANET_REGISTERED))
 		return

@@ -10256,12 +10256,10 @@
 /turf/simulated/floor/plating,
 /area/maintenance/substation/dock)
 "hyg" = (
-/obj/structure/disposalpipe/junction{
-	dir = 1
-	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 9
 	},
+/obj/structure/disposalpipe/junction/flipped,
 /turf/simulated/floor/wood,
 /area/crew_quarters/coffee_shop)
 "hyE" = (
@@ -12000,6 +11998,7 @@
 	},
 /obj/structure/table/standard,
 /obj/machinery/recharger,
+/obj/item/shield/riot/tower/explo,
 /turf/simulated/floor/tiled,
 /area/exploration/explorer_prep)
 "iPi" = (

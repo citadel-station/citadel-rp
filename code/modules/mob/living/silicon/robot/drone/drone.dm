@@ -18,6 +18,7 @@
 	local_transmit = 1
 	can_repick_frame = FALSE
 	can_repick_module = FALSE
+	module = /datum/prototype/robot_module/drone
 
 	description_info = "Drones are player-controlled synthetics which are lawed to maintain the station and not \
 	interact with anyone else, except for other drones.  They hold a wide array of tools to build, repair, maintain, and clean. \
@@ -46,7 +47,6 @@
 	var/mail_destination = ""
 	var/obj/machinery/drone_fabricator/master_fabricator
 	var/law_type = /datum/ai_lawset/drone
-	var/module_type = /obj/item/robot_module_legacy/drone
 	var/obj/item/hat
 	var/hat_x_offset = 0
 	var/hat_y_offset = -13

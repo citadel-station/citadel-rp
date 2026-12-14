@@ -24,7 +24,7 @@
 			thrower_id = T.GetIdCard()
 
 		//98% chance the expert makes it
-		if(expert_job && thrower_id && thrower_id.rank == expert_job && prob(98))
+		if(expert_job && thrower_id && thrower_id.assignment == expert_job && prob(98))
 			stock(AM)
 
 		//20% chance a non-expert makes it
