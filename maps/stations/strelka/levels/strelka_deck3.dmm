@@ -6055,7 +6055,7 @@
 /obj/machinery/embedded_controller/radio/simple_docking_controller{
 	dir = 8;
 	frequency = 1380;
-	id_tag = "supply_shuttle";
+	id_tag = "cargo_bay";
 	pixel_x = 25
 	},
 /turf/simulated/floor/reinforced/lythios43c,
@@ -8323,7 +8323,7 @@
 /obj/effect/shuttle_landmark{
 	base_area = /area/quartermaster/strelka/cargo/hangar;
 	base_turf = /turf/simulated/floor/reinforced;
-	docking_controller = "supply_shuttle";
+	docking_controller = "cargo_bay";
 	landmark_tag = "supply_dock";
 	name = "Strelka Cargo Dock"
 	},
