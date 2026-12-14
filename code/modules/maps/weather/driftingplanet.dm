@@ -1,8 +1,8 @@
 /datum/atmosphere/planet/driftingplanet
 	base = list(
-		/datum/gas/oxygen = 0.20,
-		/datum/gas/nitrogen = 0.20,
-		/datum/gas/carbon_dioxide = 0.60,
+		/datum/gas/oxygen = 0.24,
+		/datum/gas/nitrogen = 0.72,
+		/datum/gas/carbon_dioxide = 0.04,
 	)
 	pressure_low = 110.1
 	pressure_high = 110.1
@@ -13,8 +13,8 @@
 	seconds_in_day = 2 HOURS
 
 /datum/planet/driftingplanet
-	name = "Lava Land"
-	desc = "The fabled."
+	name = "Drifting planet"
+	desc = "The ruin."
 	current_time = new /datum/time/driftingplanet()
 	weather_holder = /datum/weather_holder/driftingplanet
 

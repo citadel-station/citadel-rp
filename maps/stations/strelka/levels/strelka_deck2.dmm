@@ -718,6 +718,12 @@
 	},
 /turf/simulated/floor/airless,
 /area/strelka/pointdefense)
+"bQ" = (
+/obj/machinery/door/firedoor/glass{
+	dir = 4
+	},
+/turf/simulated/floor/wood/indoors,
+/area/engineering/hallway/strelka/engineering)
 "bS" = (
 /obj/structure/cable/orange{
 	icon_state = "2-8"
@@ -3375,6 +3381,9 @@
 /area/engineering/hallway/strelka/engineering)
 "iF" = (
 /obj/machinery/door/airlock/multi_tile/glass{
+	dir = 4
+	},
+/obj/machinery/door/firedoor/glass{
 	dir = 4
 	},
 /turf/simulated/floor/bmarble{
@@ -7811,6 +7820,7 @@
 	dir = 8;
 	pixel_x = -20
 	},
+/obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/wood/indoors,
 /area/engineering/hallway/strelka/engineering)
 "tO" = (
@@ -15553,6 +15563,7 @@
 	dir = 4
 	},
 /obj/machinery/computer/timeclock/premade/west,
+/obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/wood/indoors,
 /area/engineering/hallway/strelka/engineering)
 "NO" = (
@@ -19092,19 +19103,6 @@
 	},
 /turf/simulated/floor/tiled/monodark,
 /area/strelka/explo)
-"Ws" = (
-/obj/structure/cable{
-	icon_state = "1-2"
-	},
-/obj/effect/floor_decal/spline/fancy/wood{
-	dir = 8
-	},
-/obj/effect/floor_decal/spline/fancy/wood{
-	dir = 4
-	},
-/obj/machinery/door/firedoor/glass,
-/turf/simulated/floor/wood/indoors,
-/area/engineering/hallway/strelka/engineering)
 "Wt" = (
 /obj/structure/closet{
 	name = "Evidence Closet"
@@ -19997,6 +19995,10 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/fuel,
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/tiled/dark,
+/area/engineering/hallway/strelka/engineering)
+"Yr" = (
+/obj/machinery/door/firedoor/glass,
+/turf/simulated/floor/holofloor/tiled/dark,
 /area/engineering/hallway/strelka/engineering)
 "Yu" = (
 /obj/structure/cable/white{
@@ -34642,7 +34644,7 @@ FN
 FN
 NL
 pz
-Ws
+FN
 FN
 pz
 dD
@@ -34830,13 +34832,13 @@ PH
 mA
 Rh
 Rh
-Rh
-Rh
-Rh
+Yq
 Rh
 Rh
 Rh
 Yq
+Rh
+Rh
 Rh
 Rh
 TM
@@ -35416,7 +35418,7 @@ Pp
 UP
 UP
 UP
-UP
+Yr
 iS
 iS
 fq
@@ -35805,7 +35807,7 @@ DI
 ef
 yE
 Pp
-JB
+bQ
 iF
 TJ
 TJ

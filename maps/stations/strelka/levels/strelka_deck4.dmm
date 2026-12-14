@@ -7,7 +7,9 @@
 	dir = 1
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "ab" = (
 /obj/spawner/window/low_wall/borosillicate/reinforced/firelocks,
@@ -389,7 +391,9 @@
 /obj/structure/sign/deck/fourth{
 	pixel_y = 31
 	},
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "bc" = (
 /obj/structure/table/hardwoodtable,
@@ -1382,7 +1386,9 @@
 /obj/machinery/computer/guestpass{
 	pixel_y = 26
 	},
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "fr" = (
 /obj/effect/floor_decal/spline/fancy/wood{
@@ -1421,7 +1427,9 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/door/firedoor/glass,
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "fx" = (
 /obj/effect/floor_decal/spline/fancy/wood{
@@ -1684,7 +1692,9 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "gF" = (
 /obj/machinery/photocopier/faxmachine{
@@ -3918,7 +3928,9 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "oX" = (
 /obj/effect/floor_decal/spline/fancy/wood{
@@ -4306,7 +4318,9 @@
 "qw" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "qx" = (
 /obj/effect/floor_decal/spline/fancy/wood,
@@ -4363,7 +4377,9 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/vending/coffee,
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "qD" = (
 /obj/machinery/door/airlock/glass/civilian{
@@ -4524,7 +4540,9 @@
 /obj/structure/sign/deck/fourth{
 	pixel_y = 31
 	},
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "rs" = (
 /obj/structure/sink{
@@ -5844,7 +5862,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "wm" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -6005,6 +6025,17 @@
 	},
 /turf/simulated/floor/wood/indoors,
 /area/fitness/strelka)
+"wQ" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 8
+	},
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
+/area/hallway/strelka/deck4)
 "wR" = (
 /obj/machinery/fitness/heavy/lifter,
 /obj/machinery/status_display{
@@ -7317,7 +7348,6 @@
 /obj/effect/floor_decal/spline/fancy/wood/cee{
 	dir = 4
 	},
-/obj/overmap/entity/visitable/ship/strelka,
 /turf/simulated/floor/tiled/techfloor,
 /area/bridge/strelka)
 "Bn" = (
@@ -7502,7 +7532,9 @@
 	icon_state = "1-8"
 	},
 /obj/machinery/vending/cigarette,
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "Ce" = (
 /turf/simulated/wall/r_wall/prepainted/command,
@@ -7542,7 +7574,9 @@
 	dir = 1;
 	pixel_y = 18
 	},
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "Cm" = (
 /obj/structure/cable{
@@ -8188,7 +8222,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 9
 	},
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "EM" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
@@ -8861,7 +8897,9 @@
 /obj/machinery/light{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "HK" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -9092,6 +9130,7 @@
 /turf/simulated/floor/fey/forest_grass,
 /area/hydroponics/strelka/hallway/botany)
 "Ix" = (
+/obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/holofloor/tiled/dark,
 /area/hallway/strelka/deck4)
 "Iz" = (
@@ -9489,7 +9528,9 @@
 /area/space)
 "JN" = (
 /obj/machinery/door/firedoor/glass,
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "JO" = (
 /obj/structure/bed/chair/comfy/brown,
@@ -10872,7 +10913,9 @@
 /obj/structure/closet/crate/bin{
 	anchored = 1
 	},
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "OV" = (
 /obj/structure/cable/orange{
@@ -11285,7 +11328,9 @@
 	dir = 8;
 	pixel_x = -20
 	},
-/turf/simulated/floor/tiled/dark,
+/turf/simulated/floor/bmarble{
+	color = "#8D8C8C"
+	},
 /area/hallway/strelka/deck4)
 "QM" = (
 /obj/effect/floor_decal/spline/fancy/wood{
@@ -29746,7 +29791,7 @@ jq
 Nf
 Je
 CH
-HB
+wQ
 Vy
 Hk
 ct
@@ -29757,9 +29802,9 @@ cT
 xx
 jo
 wk
-OC
-OC
-OC
+VL
+VL
+VL
 hd
 mT
 JB
@@ -36537,8 +36582,8 @@ xz
 WH
 VV
 Cl
-OC
-OC
+VL
+VL
 JN
 jr
 EC

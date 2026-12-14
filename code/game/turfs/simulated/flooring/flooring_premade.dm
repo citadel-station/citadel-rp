@@ -824,4 +824,3 @@ CREATE_STANDARD_TURFS(/turf/simulated/floor/plating)
 	name = "road"
 	icon = 'icons/turf/flooring/vce_asset_floor/road.dmi'
 	icon_state = "innermiddle"
-	initial_flooring = /datum/prototype/flooring/roguetown/rock

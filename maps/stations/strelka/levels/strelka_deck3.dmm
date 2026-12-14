@@ -872,6 +872,10 @@
 /obj/structure/catwalk,
 /turf/simulated/floor/plating,
 /area/maintenance/strelka/cargo)
+"dp" = (
+/obj/machinery/door/firedoor/glass,
+/turf/simulated/floor/tiled/dark,
+/area/hallway/strelka/deck3)
 "dq" = (
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 10
@@ -31205,7 +31209,7 @@ XQ
 uD
 uD
 uD
-Wt
+dp
 Wt
 Wt
 gA

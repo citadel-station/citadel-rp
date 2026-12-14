@@ -10421,6 +10421,10 @@
 	},
 /turf/simulated/floor/tiled/asteroid_steel,
 /area/strelka/hangardeck)
+"Sw" = (
+/obj/overmap/entity/visitable/ship/strelka,
+/turf/space,
+/area/space)
 "Sx" = (
 /obj/machinery/computer/shuttle_control/explore/personalmicro3{
 	dir = 1
@@ -12502,7 +12506,7 @@ XR
 XR
 XR
 XR
-XR
+Sw
 XR
 "}
 (3,1,1) = {"
@@ -23036,7 +23040,7 @@ XR
 XR
 XR
 XR
-XR
+Kr
 XR
 XR
 XR
@@ -23112,6 +23116,7 @@ XR
 XR
 XR
 XR
+Ux
 XR
 XR
 XR
@@ -23147,8 +23152,7 @@ XR
 XR
 XR
 XR
-XR
-XR
+ZS
 XR
 XR
 XR
@@ -23789,7 +23793,7 @@ XR
 XR
 XR
 XR
-XR
+HQ
 XR
 XR
 XR
@@ -24497,7 +24501,7 @@ XR
 XR
 XR
 XR
-ZS
+XR
 XR
 XR
 XR
@@ -25051,7 +25055,7 @@ XR
 XR
 XR
 XR
-Ux
+XR
 XR
 XR
 XR
@@ -25537,7 +25541,7 @@ XR
 XR
 XR
 XR
-HQ
+XR
 XR
 XR
 XR
@@ -27699,7 +27703,7 @@ XR
 XR
 XR
 XR
-Kr
+XR
 XR
 XR
 qL
@@ -27961,7 +27965,7 @@ XR
 XR
 XR
 XR
-Ux
+XR
 XR
 XR
 XR
@@ -29223,7 +29227,7 @@ XR
 XR
 XR
 XR
-HQ
+XR
 XR
 XR
 XR
@@ -29836,7 +29840,7 @@ XR
 XR
 XR
 XR
-Kr
+XR
 XR
 XR
 qL
@@ -30123,7 +30127,7 @@ XR
 XR
 XR
 XR
-ZS
+XR
 XR
 XR
 XR
@@ -32356,7 +32360,7 @@ XR
 XR
 XR
 XR
-Kr
+XR
 XR
 XR
 XR
@@ -32935,7 +32939,7 @@ XR
 XR
 XR
 XR
-XR
+Kr
 XR
 XR
 XR
@@ -33199,7 +33203,7 @@ XR
 XR
 XR
 XR
-Ux
+XR
 XR
 XR
 XR
@@ -33297,7 +33301,7 @@ XR
 XR
 XR
 XR
-HQ
+XR
 XR
 XR
 XR
@@ -35361,7 +35365,7 @@ XR
 XR
 XR
 XR
-ZS
+XR
 XR
 XR
 XR
@@ -35816,7 +35820,7 @@ XR
 XR
 XR
 XR
-XR
+HQ
 XR
 XR
 XR
@@ -37697,7 +37701,7 @@ XR
 XR
 XR
 XR
-XR
+ZS
 XR
 XR
 XR
@@ -38242,7 +38246,7 @@ XR
 XR
 XR
 XR
-XR
+Ux
 XR
 XR
 XR

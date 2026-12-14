@@ -12,5 +12,5 @@ The station was used by many faction, NT included. Today, NT made a claim to the
 While people do try and share the station, best to keep to be carefull."}
 	icon_state = "probe"
 	color = "#c13ff5"
-	known = FALSE
+	known = TRUE
 	in_space = 1
