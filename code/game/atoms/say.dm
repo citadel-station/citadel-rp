@@ -104,6 +104,8 @@
 	volume = min(volume, 100)
 	var/turf/T = get_turf(src)
 	for(var/mob/M in hearers)
+		if (M.z != T.z)
+			continue
 		M.playsound_local(T, vol = volume, vary = TRUE, frequency = pitch, falloff = BARK_SOUND_FALLOFF(distance), S = vocal_bark, distance_multiplier = 1, preference = /datum/game_preference_toggle/sfx/barks)
 
 /// Sets the vocal bark for the atom, using the bark's ID
