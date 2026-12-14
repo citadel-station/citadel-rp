@@ -9,7 +9,7 @@
 	show_messages = 1
 	origin_tech = null
 	inhand_default_type = INHAND_DEFAULT_ICON_HOLDERS
-	worn_render_flags = WORN_RENDER_SLOT_ALLOW_DEFAULT
+	worn_render_flags = WORN_RENDER_INHAND_ALLOW_DEFAULT | WORN_RENDER_SLOT_ALLOW_DEFAULT
 	pixel_y = 8
 	throw_range = 14
 	throw_force = 10
