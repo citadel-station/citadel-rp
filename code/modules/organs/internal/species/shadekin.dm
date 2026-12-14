@@ -39,6 +39,19 @@
 	max_single_weight_class = WEIGHT_CLASS_SMALL
 	max_items = 7
 
+/datum/object_system/storage/shadekin/auto_handle_interacted_insertion(obj/item/inserting, datum/event_args/actor/actor, silent, suppressed)
+	. = ..(inserting, actor, silent, TRUE)
+	if(. && !suppressed && !isnull(actor))
+		if(sfx_insert)
+			// todo: variable sound
+			playsound(actor.performer, sfx_insert, 50, 1, -5)
+		actor.visible_feedback(
+			target = parent,
+			range = MESSAGE_RANGE_INVENTORY_SOFT,
+			visible = SPAN_WARNING("[actor.performer] vanishes \the [inserting] into some sort of dimensional pocket!"),
+			visible_self = 	SPAN_WARNING("You vanish \the [inserting] into your dimensional pocket."),
+		)
+
 /obj/item/organ/internal/brain/shadekin/crewkin
 	dark_energy = 50
 	max_dark_energy = 50
