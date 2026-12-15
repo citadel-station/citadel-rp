@@ -32,7 +32,7 @@
 /obj/structure/salvageable/machine_os{
 	color = "#803327"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "ay" = (
 /obj/effect/floor_decal/rust,
@@ -47,7 +47,7 @@
 	dir = 2;
 	color = "#8c6d46"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "aD" = (
 /obj/structure/bed/chair/bay/chair/padded/red/smallnest{
@@ -57,7 +57,7 @@
 	},
 /obj/structure/railing,
 /obj/effect/floor_decal/rust,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "aF" = (
 /obj/effect/floor_decal/ash_edge{
@@ -220,11 +220,11 @@
 /obj/structure/bed/pod{
 	color = "#803327"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "bZ" = (
 /obj/effect/floor_decal/rust,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "cb" = (
 /obj/structure/salvageable/implant_container_os{
@@ -291,7 +291,7 @@
 /obj/structure/table/rack/shelf/steel{
 	color = "#81521d"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "cz" = (
 /obj/machinery/atmospherics/portables_connector{
@@ -368,7 +368,7 @@
 	color = "#803327";
 	id = "driftingarena"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "cU" = (
 /obj/structure/table/steel{
@@ -392,10 +392,7 @@
 /area/sector/driftingplanet/field)
 "cX" = (
 /obj/structure/catwalk,
-/turf/simulated/wall/rust{
-	opacity = 0;
-	density = 0
-	},
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "db" = (
 /obj/effect/floor_decal/rust,
@@ -408,21 +405,18 @@
 /obj/machinery/floodlight{
 	on = 1
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "dh" = (
 /obj/structure/stairs/bottom{
 	dir = 1;
 	color = "#8c6d46"
 	},
-/turf/simulated/wall/rust{
-	opacity = 0;
-	density = 0
-	},
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "dj" = (
 /obj/structure/closet/crate/corporate/nanotrasen,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "dk" = (
 /obj/effect/floor_decal/rust,
@@ -485,7 +479,7 @@
 /obj/structure/table/steel{
 	color = "#81521d"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "dP" = (
 /obj/effect/floor_decal/ash_edge{
@@ -516,7 +510,7 @@
 	id = "driftingarena1";
 	color = "#803327"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "dZ" = (
 /obj/item/gun/projectile/energy/maghowitzer,
@@ -571,7 +565,7 @@
 	color = "#803327";
 	id = "driftingarena"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "ev" = (
 /obj/machinery/deployable/barrier,
@@ -588,7 +582,7 @@
 /obj/structure/table/steel{
 	color = "#803327"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "eB" = (
 /obj/effect/floor_decal/rust,
@@ -712,7 +706,7 @@
 /obj/effect/decal/remains/ribcage{
 	color = "#803327"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "fj" = (
 /obj/structure/table/rack/shelf/steel,
@@ -758,7 +752,7 @@
 /obj/random/mre,
 /obj/random/mre,
 /obj/random/mre,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "fP" = (
 /obj/effect/floor_decal/ash_edge{
@@ -943,7 +937,7 @@
 /obj/structure/bed/pod{
 	color = "#81521d"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "hs" = (
 /obj/machinery/door/firedoor/glass,
@@ -995,7 +989,7 @@
 /obj/structure/table/rack/shelf/steel{
 	color = "#803327"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "hZ" = (
 /obj/structure/girder/reinforced/rusted,
@@ -1027,7 +1021,7 @@
 /obj/structure/railing{
 	dir = 1
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "iu" = (
 /turf/simulated/floor/outdoors/ash_sand/outdoors,
@@ -1326,7 +1320,7 @@
 	},
 /area/sector/driftingplanet/field)
 "kM" = (
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "kR" = (
 /obj/effect/floor_decal/ash_edge{
@@ -1356,7 +1350,7 @@
 /obj/item/tank/oxygen,
 /obj/item/tank/oxygen,
 /obj/item/tank/oxygen,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "lq" = (
 /turf/simulated/floor/road{
@@ -1384,7 +1378,7 @@
 /obj/structure/salvageable/computer_os{
 	color = "#803327"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "lz" = (
 /obj/structure/flora/tree/dead/dry{
@@ -1409,13 +1403,13 @@
 /obj/structure/table/steel{
 	color = "#81521d"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "lH" = (
 /obj/structure/table/bench/steel{
 	color = "#803327"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "lI" = (
 /obj/effect/floor_decal/asteroid,
@@ -1461,7 +1455,7 @@
 /obj/structure/bed/pod{
 	color = "#803327"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "mc" = (
 /obj/spawner/corpse/commander,
@@ -1577,7 +1571,7 @@
 	dir = 1;
 	color = "#8c6d46"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/field)
 "mN" = (
 /obj/structure/railing{
@@ -1742,7 +1736,7 @@
 /obj/structure/railing{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "nK" = (
 /obj/effect/floor_decal/rust,
@@ -1840,7 +1834,7 @@
 /obj/structure/salvageable/computer_os{
 	color = "#803327"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "oO" = (
 /obj/structure/vce/machinery,
@@ -2105,7 +2099,7 @@
 /area/sector/driftingplanet/field)
 "re" = (
 /obj/spawner/window/low_wall/nogrille,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "rf" = (
 /obj/effect/floor_decal/ash_edge{
@@ -2178,7 +2172,7 @@
 	name = "Strange seat";
 	desc = "A strange seat, use a long time ago."
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "rJ" = (
 /obj/effect/floor_decal/rust,
@@ -2197,7 +2191,7 @@
 /obj/structure/table/steel{
 	color = "#803327"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "rO" = (
 /obj/effect/floor_decal/ash_edge{
@@ -2282,13 +2276,13 @@
 /obj/item/cell/basic/tier_1/weapon,
 /obj/item/cell/basic/tier_1/weapon,
 /obj/item/cell/basic/tier_2/weapon,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "sz" = (
 /obj/structure/table/steel{
 	color = "#803327"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "sE" = (
 /obj/effect/floor_decal/ash_edge{
@@ -2342,17 +2336,17 @@
 	dir = 1
 	},
 /obj/effect/floor_decal/rust,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "ti" = (
 /obj/structure/table/steel{
 	color = "#81521d"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "tk" = (
 /obj/structure/salvageable/machine_os,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "ts" = (
 /obj/machinery/conveyor{
@@ -2471,7 +2465,7 @@
 /obj/machinery/door/airlock/derelict{
 	req_one_access = null
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "up" = (
 /obj/structure/handrail,
@@ -2518,7 +2512,7 @@
 	desc = "A strange seat, use a long time ago."
 	},
 /obj/structure/railing,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "uN" = (
 /obj/effect/floor_decal/rust,
@@ -2729,7 +2723,7 @@
 /obj/effect/floor_decal/rust,
 /obj/effect/floor_decal/rust,
 /obj/effect/floor_decal/rust,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "wQ" = (
 /obj/structure/bed/chair/bay/chair/padded/red/smallnest{
@@ -2917,7 +2911,7 @@
 /obj/structure/closet/cabinet{
 	color = "#803327"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "yf" = (
 /obj/effect/floor_decal/rust,
@@ -2976,7 +2970,7 @@
 /area/sector/driftingplanet/factory)
 "yB" = (
 /obj/structure/railing,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "yD" = (
 /obj/structure/girder/reinforced/rusted,
@@ -3057,13 +3051,13 @@
 /obj/structure/railing{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "zD" = (
 /obj/structure/table/rack/shelf/steel{
 	color = "#803327"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "zF" = (
 /obj/effect/floor_decal/rust,
@@ -3083,7 +3077,7 @@
 /area/sector/driftingplanet/field)
 "zN" = (
 /obj/structure/salvageable/console_broken_os,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "zQ" = (
 /obj/effect/decal/remains/ribcage{
@@ -3134,7 +3128,7 @@
 /obj/structure/railing{
 	dir = 1
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "AH" = (
 /obj/effect/floor_decal/rust,
@@ -3199,7 +3193,7 @@
 /obj/structure/closet/crate/corporate/nanotrasen,
 /obj/item/tank/phoron,
 /obj/item/tank/phoron,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "Bk" = (
 /obj/effect/floor_decal/industrial/warning{
@@ -3267,7 +3261,7 @@
 /obj/structure/table/rack/shelf/steel{
 	color = "#81521d"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "BQ" = (
 /obj/structure/loot_pile/maint/technical,
@@ -3286,7 +3280,7 @@
 /mob/living/simple_mob/construct/nuclear/charred{
 	iff_factions = "mercenary"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "BU" = (
 /obj/effect/floor_decal/asteroid{
@@ -3318,7 +3312,7 @@
 /area/sector/driftingplanet/factory)
 "Cf" = (
 /obj/structure/girder/reinforced/rusted,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "Ch" = (
 /obj/item/flashlight/flare{
@@ -3498,12 +3492,12 @@
 /obj/structure/bed/pod{
 	color = "#81521d"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "DT" = (
 /obj/effect/floor_decal/rust,
 /obj/effect/floor_decal/rust,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "DW" = (
 /obj/effect/floor_decal/rust,
@@ -3517,7 +3511,7 @@
 	color = "#803327";
 	id = "driftingarena"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "Ee" = (
 /obj/effect/floor_decal/ash_edge,
@@ -3595,7 +3589,7 @@
 /obj/machinery/door/blast/regular/open{
 	color = "#803327"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "EV" = (
 /obj/structure/railing,
@@ -3678,14 +3672,14 @@
 /obj/machinery/floodlight{
 	on = 1
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "FC" = (
 /obj/random/multiple/mechtool,
 /obj/structure/table/steel{
 	color = "#803327"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "FL" = (
 /obj/structure/railing{
@@ -3707,7 +3701,7 @@
 	color = "#803327"
 	},
 /obj/item/paper/alien/vcedriftingplanet/two,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "FR" = (
 /obj/effect/floor_decal/ash_edge{
@@ -3903,14 +3897,14 @@
 /mob/living/simple_mob/construct/nuclear/charred{
 	iff_factions = "mercenary"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "HR" = (
 /obj/effect/floor_decal/rust,
 /obj/machinery/door/blast/regular/open{
 	color = "#803327"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "HS" = (
 /turf/simulated/floor/outdoors/rocks,
@@ -3971,7 +3965,7 @@
 /obj/structure/closet/cabinet{
 	color = "#81521d"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "Ih" = (
 /obj/effect/floor_decal/rust,
@@ -3990,7 +3984,7 @@
 /obj/structure/railing{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "Il" = (
 /obj/structure/closet/crate/corporate/heph,
@@ -4000,7 +3994,7 @@
 /area/sector/driftingplanet/buildings)
 "In" = (
 /obj/effect/floor_decal/rust,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "Io" = (
 /obj/effect/floor_decal/ash_edge{
@@ -4033,7 +4027,7 @@
 "Is" = (
 /obj/effect/floor_decal/rust,
 /obj/structure/railing,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "Iv" = (
 /obj/effect/floor_decal/rust,
@@ -4106,7 +4100,7 @@
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/factory)
 "IV" = (
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "IX" = (
 /obj/structure/salvageable/titan_wreck/titan,
@@ -4149,7 +4143,7 @@
 /obj/structure/railing{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "Js" = (
 /obj/effect/floor_decal/ash_edge{
@@ -4240,7 +4234,7 @@
 /obj/structure/table/bench/steel{
 	color = "#803327"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "Kz" = (
 /obj/effect/floor_decal/rust,
@@ -4423,7 +4417,7 @@
 /obj/effect/decal/remains/ribcage{
 	color = "#803327"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "MC" = (
 /obj/machinery/door/blast/regular{
@@ -4580,7 +4574,7 @@
 	dir = 1;
 	color = "#8c6d46"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "NO" = (
 /obj/structure/railing,
@@ -4626,7 +4620,7 @@
 "Og" = (
 /obj/structure/closet/crate/corporate/nanotrasen,
 /obj/random/firstaid,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "Oi" = (
 /obj/effect/floor_decal/ash_edge{
@@ -4668,7 +4662,7 @@
 "OB" = (
 /obj/structure/closet/crate/corporate/nanotrasen,
 /obj/item/gun/projectile/ballistic/shotgun/flare/paramed,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "OD" = (
 /obj/effect/floor_decal/rust,
@@ -4773,7 +4767,7 @@
 	icon_state = "flare-on";
 	on = 1
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "Ps" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
@@ -4791,7 +4785,7 @@
 /obj/machinery/door/airlock/derelict{
 	req_one_access = null
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "PC" = (
 /obj/structure/girder/reinforced/rusted,
@@ -4804,7 +4798,7 @@
 /area/sector/driftingplanet/arena)
 "PT" = (
 /obj/structure/salvageable/computer_os,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "PV" = (
 /obj/effect/floor_decal/rust,
@@ -4890,7 +4884,7 @@
 	name = "Strange seat";
 	desc = "A strange seat, use a long time ago."
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "QR" = (
 /obj/structure/salvageable/titan_wreck/titan,
@@ -5078,7 +5072,7 @@
 	name = "Strange seat";
 	desc = "A strange seat, use a long time ago."
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "Tb" = (
 /obj/machinery/computer/shuttle_control/explore/mackerel_lc,
@@ -5178,7 +5172,7 @@
 /area/sector/driftingplanet/buildings)
 "Uc" = (
 /obj/structure/catwalk,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "Ue" = (
 /obj/structure/girder/reinforced/rusted,
@@ -5263,7 +5257,7 @@
 	dir = 1;
 	color = "#8c6d46"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "Vb" = (
 /obj/item/gun/projectile/energy/medigun,
@@ -5390,7 +5384,7 @@
 /area/sector/driftingplanet/field)
 "Wa" = (
 /obj/structure/salvageable/server_os,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "We" = (
 /obj/structure/salvageable/titan_wreck{
@@ -5437,7 +5431,7 @@
 /obj/structure/salvageable/machine_os{
 	color = "#803327"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "Wt" = (
 /obj/effect/floor_decal/rust,
@@ -5542,7 +5536,7 @@
 /obj/structure/railing{
 	dir = 1
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "WY" = (
 /obj/effect/floor_decal/rust,
@@ -5579,7 +5573,7 @@
 	name = "Strange seat";
 	desc = "A strange seat, use a long time ago."
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "Xt" = (
 /obj/effect/decal/remains/robot,
@@ -5599,7 +5593,7 @@
 /obj/structure/salvageable/implant_container_os{
 	color = "#803327"
 	},
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "XI" = (
 /obj/structure/bed/chair/bay/chair/padded/red/smallnest{
@@ -5625,7 +5619,7 @@
 	},
 /obj/effect/floor_decal/rust,
 /obj/effect/floor_decal/rust,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "XQ" = (
 /mob/living/simple_mob/mechanical/mecha/combat/titan/gun,
@@ -5687,7 +5681,7 @@
 	color = "#803327"
 	},
 /obj/random/tool/alien,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "Yo" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -5760,7 +5754,7 @@
 /area/sector/driftingplanet/field)
 "YM" = (
 /obj/spawner/window/reinforced/full/firelocks,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "YN" = (
 /obj/effect/floor_decal/ash_edge{
@@ -5895,7 +5889,7 @@
 "ZC" = (
 /obj/structure/catwalk,
 /obj/structure/railing,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "ZD" = (
 /turf/simulated/wall/solidrock,
@@ -5947,7 +5941,7 @@
 /obj/structure/closet/crate/corporate/nanotrasen,
 /obj/item/gun/projectile/ballistic/shotgun/flare/explo,
 /obj/item/gun/projectile/ballistic/shotgun/flare/explo,
-/turf/simulated/floor/tiled/kafel_full/yellow/virgo3b,
+/turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 
 (1,1,1) = {"

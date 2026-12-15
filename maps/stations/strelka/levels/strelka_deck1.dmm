@@ -850,10 +850,6 @@
 /turf/simulated/floor/tiled/asteroid_steel,
 /area/strelka/hangardeck)
 "du" = (
-/obj/effect/floor_decal/borderfloorblack{
-	alpha = 255;
-	dir = 4
-	},
 /obj/structure/cable/blue{
 	icon_state = "1-2"
 	},
@@ -861,9 +857,6 @@
 	icon_state = "1-8"
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
-/obj/effect/floor_decal/industrial/warning/dust{
-	dir = 4
-	},
 /turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "dv" = (
@@ -1165,6 +1158,9 @@
 	req_access = list(3);
 	pixel_y = -22;
 	pixel_x = -24
+	},
+/obj/effect/floor_decal/borderfloorblack{
+	dir = 8
 	},
 /turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbaysec)
@@ -1781,6 +1777,9 @@
 /area/strelka/fighterbay)
 "hA" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/floor_decal/borderfloorblack{
+	dir = 8
+	},
 /turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbaysec)
 "hC" = (
@@ -2026,6 +2025,22 @@
 "is" = (
 /turf/simulated/wall/r_wall/prepainted,
 /area/strelka/fighterbay)
+"iu" = (
+/obj/structure/cable/blue{
+	icon_state = "1-2"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/effect/floor_decal/borderfloorblack/corner{
+	dir = 4
+	},
+/obj/effect/floor_decal/industrial/warning/dust/corner{
+	dir = 4
+	},
+/obj/effect/floor_decal/industrial/hatch/yellow,
+/turf/simulated/floor/reinforced/indoors,
+/area/hallway/strelka/deck1)
 "iw" = (
 /obj/machinery/shield_diffuser,
 /turf/simulated/floor/airless,
@@ -3760,7 +3775,25 @@
 /obj/machinery/camera/network/security{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor,
+/obj/effect/floor_decal/borderfloorblack{
+	dir = 1
+	},
+/obj/effect/floor_decal/borderfloorblack{
+	alpha = 255;
+	dir = 4
+	},
+/obj/effect/floor_decal/borderfloorblack{
+	alpha = 255;
+	dir = 5
+	},
+/obj/effect/floor_decal/industrial/warning/dust{
+	dir = 1
+	},
+/obj/effect/floor_decal/industrial/warning/dust{
+	dir = 4
+	},
+/obj/effect/floor_decal/industrial/hatch/yellow,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "po" = (
 /obj/effect/floor_decal/borderfloorblack/corner{
@@ -4268,11 +4301,11 @@
 /turf/simulated/floor/tiled/steel_grid,
 /area/strelka/pilot)
 "rC" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/fire_alarm/west_mount,
 /obj/effect/floor_decal/borderfloorblack{
 	dir = 8
 	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/machinery/fire_alarm/west_mount,
 /turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbaysec)
 "rG" = (
@@ -6187,7 +6220,14 @@
 /obj/machinery/atmospherics/component/unary/vent_scrubber/on{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor,
+/obj/effect/floor_decal/borderfloorblack{
+	dir = 1
+	},
+/obj/effect/floor_decal/industrial/warning/dust{
+	dir = 1
+	},
+/obj/effect/floor_decal/industrial/hatch/yellow,
+/turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "Aa" = (
 /obj/machinery/computer/ship/sensors,
@@ -8420,6 +8460,13 @@
 	dir = 4
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
+/obj/effect/floor_decal/borderfloorblack{
+	alpha = 255;
+	dir = 4
+	},
+/obj/effect/floor_decal/industrial/warning/dust{
+	dir = 4
+	},
 /turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "JG" = (
@@ -8719,6 +8766,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 6
+	},
+/obj/effect/floor_decal/borderfloorblack{
+	dir = 8
 	},
 /turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbaysec)
@@ -9595,6 +9645,17 @@
 	},
 /turf/simulated/floor/reinforced/indoors,
 /area/strelka/fighterbaysec)
+"OA" = (
+/obj/effect/floor_decal/borderfloorblack{
+	alpha = 255;
+	dir = 4
+	},
+/obj/effect/floor_decal/industrial/warning/dust{
+	dir = 4
+	},
+/obj/effect/floor_decal/industrial/hatch/yellow,
+/turf/simulated/floor/reinforced/indoors,
+/area/hallway/strelka/deck1)
 "OC" = (
 /obj/machinery/door/airlock/maintenance,
 /obj/machinery/door/firedoor,
@@ -9843,6 +9904,7 @@
 	dir = 4;
 	pixel_x = -23
 	},
+/obj/effect/floor_decal/industrial/hatch/yellow,
 /turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "PT" = (
@@ -10140,6 +10202,12 @@
 	dir = 8
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
+/obj/effect/floor_decal/borderfloorblack{
+	dir = 8
+	},
+/obj/effect/floor_decal/industrial/warning/dust{
+	dir = 8
+	},
 /turf/simulated/floor/reinforced/indoors,
 /area/hallway/strelka/deck1)
 "Rj" = (
@@ -11322,6 +11390,10 @@
 	},
 /turf/simulated/floor/tiled/techfloor/monogrid,
 /area/security/strelka/armory2)
+"Ww" = (
+/obj/effect/floor_decal/industrial/hatch/yellow,
+/turf/simulated/floor/reinforced/indoors,
+/area/hallway/strelka/deck1)
 "Wx" = (
 /obj/machinery/gateway{
 	dir = 6
@@ -30823,7 +30895,7 @@ Oz
 zv
 LS
 rC
-LS
+hA
 hA
 KL
 eL
@@ -31039,7 +31111,7 @@ ge
 lI
 DV
 dF
-eH
+iu
 du
 lI
 lI
@@ -31234,7 +31306,7 @@ bx
 oy
 Cq
 zY
-oy
+Ww
 oy
 oI
 rk
@@ -31428,7 +31500,7 @@ bx
 oy
 oy
 pm
-oy
+OA
 oy
 oI
 rk
