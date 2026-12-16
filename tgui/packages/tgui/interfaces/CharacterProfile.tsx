@@ -136,7 +136,7 @@ export const CharacterProfile = (props) => {
 const CharacterProfileImageElement = (props) => {
   const { act, data } = useBackend<CharacterProfileContext>();
 
-  if (data.fullref_toggle && data.fullref_url) return (<Section title="Full Reference" pb="12" textAlign="center"><img src={data.fullref_url} style={{ maxWidth: "500px", maxHeight: "900px" }} /></Section>);
+  if (data.fullref_toggle && data.fullref_url) return (<Section title="Full Reference" pb="12" textAlign="center"><img src={data.fullref_url} style={{ maxWidth: "350px", maxHeight: "560px" }} /></Section>);
   if (!data.fullref_toggle && data.headshot_url) return (<Section title="Headshot Reference" pb="12" textAlign="center"><img src={data.headshot_url} height="256px" width="256px" /></Section>);
   return (<Box />);
 };
