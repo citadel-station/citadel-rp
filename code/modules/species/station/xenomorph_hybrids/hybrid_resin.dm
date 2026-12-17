@@ -184,7 +184,7 @@
 /obj/structure/alien/weeds/hybrid
 	name = "hybrid weeds"
 	desc = "A rubbery organic covering, you might know it from a Xenomorph Hybrid friend already."
-	icon_state = "weeds"
+	color = "#969696"
 
 	anchored = 1
 	density = 0
