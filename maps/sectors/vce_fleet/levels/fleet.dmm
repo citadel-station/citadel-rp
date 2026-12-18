@@ -1140,6 +1140,12 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/cyan{
 	dir = 8
 	},
+/obj/machinery/embedded_controller/radio/airlock/docking_port{
+	frequency = 1380;
+	id_tag = "colonial_docker2";
+	pixel_x = -25;
+	req_access = list(156)
+	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/fleet/colonial)
 "aTU" = (
@@ -2130,12 +2136,6 @@
 "bEl" = (
 /obj/machinery/atmospherics/component/unary/vent_pump/high_volume/aux{
 	dir = 1
-	},
-/obj/machinery/embedded_controller/radio/airlock/docking_port{
-	dir = 4;
-	frequency = 1380;
-	id_tag = "securiship_docker";
-	pixel_x = -28
 	},
 /obj/map_helper/airlock/atmos/pump_out_internal,
 /obj/machinery/airlock_sensor{
@@ -4453,7 +4453,7 @@
 	},
 /obj/machinery/airlock_sensor{
 	frequency = 1380;
-	id_tag = "ani_docker1";
+	id_tag = "fleet_ani_docker2";
 	pixel_x = 25
 	},
 /obj/map_helper/airlock/sensor/chamber_sensor,
@@ -5369,7 +5369,7 @@
 /obj/machinery/embedded_controller/radio/airlock/docking_port{
 	pixel_y = 30;
 	pixel_x = 4;
-	id_tag = "tradeport_runabout_docker"
+	id_tag = "fleet_runabout_docker"
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/runabout)
@@ -5514,20 +5514,6 @@
 	},
 /turf/simulated/floor/tiled/monotechmaint,
 /area/shuttle/fleet/trade_ship/cockpit)
-"eqe" = (
-/obj/machinery/embedded_controller/radio/airlock/airlock_controller{
-	frequency = 1380;
-	id_tag = "colonial_docker2";
-	pixel_x = 25
-	},
-/obj/map_helper/airlock/atmos/chamber_pump,
-/obj/machinery/atmospherics/component/unary/vent_pump/high_volume{
-	dir = 1;
-	frequency = 1380;
-	id_tag = "colonial_docker2"
-	},
-/turf/simulated/floor/tiled/techfloor/grid,
-/area/shuttle/fleet/colonial)
 "eqj" = (
 /obj/structure/fans/tiny,
 /obj/machinery/door/blast/regular{
@@ -6411,10 +6397,6 @@
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/sector/fleet/commons)
 "eZN" = (
-/obj/machinery/embedded_controller/radio/airlock/airlock_controller{
-	id_tag = "deneb_docker";
-	pixel_x = -25
-	},
 /obj/machinery/atmospherics/component/unary/vent_pump/high_volume{
 	id_tag = "deneb_docker"
 	},
@@ -8913,6 +8895,12 @@
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
 	},
+/obj/machinery/embedded_controller/radio/airlock/docking_port{
+	frequency = 1380;
+	id_tag = "colonial_docker";
+	pixel_x = -25;
+	req_access = list(156)
+	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/fleet/colonial)
 "hng" = (
@@ -10834,10 +10822,10 @@
 /obj/structure/cable/cyan{
 	icon_state = "1-2"
 	},
-/obj/machinery/embedded_controller/radio/airlock/airlock_controller{
+/obj/machinery/embedded_controller/radio/airlock/docking_port{
 	frequency = 1380;
-	id_tag = "ani_docker2";
-	pixel_x = -25
+	id_tag = "fleet_ani_docker";
+	pixel_x = 25
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/fleet/ani)
@@ -10936,10 +10924,10 @@
 /obj/structure/cable/cyan{
 	icon_state = "1-2"
 	},
-/obj/machinery/embedded_controller/radio/airlock/airlock_controller{
+/obj/machinery/embedded_controller/radio/airlock/docking_port{
 	frequency = 1380;
-	id_tag = "ani_docker1";
-	pixel_x = -25
+	id_tag = "fleet_ani_docker2";
+	pixel_x = 25
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/fleet/ani)
@@ -11432,7 +11420,7 @@
 /obj/map_helper/airlock/door/ext_door,
 /obj/machinery/access_button/airlock_exterior{
 	frequency = 1380;
-	master_tag = "battlestar_docker2";
+	master_tag = "fleet_ani_docker";
 	name = "external access button";
 	pixel_x = 25
 	},
@@ -11777,7 +11765,7 @@
 /obj/map_helper/airlock/door/int_door,
 /obj/machinery/access_button/airlock_interior{
 	frequency = 1380;
-	master_tag = "ani_docker1";
+	master_tag = "fleet_ani_docker2";
 	name = "internal access button";
 	pixel_x = 22
 	},
@@ -12677,7 +12665,7 @@
 /obj/machinery/embedded_controller/radio/airlock/docking_port{
 	pixel_y = -27;
 	pixel_x = 4;
-	id_tag = "fleet_utilitymicro2_docker"
+	id_tag = "fleet_utilitymicro_docker"
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/fleet/utilitymicro)
@@ -13062,11 +13050,6 @@
 /turf/simulated/wall/prepainted,
 /area/shuttle/fleet/tug)
 "kJe" = (
-/obj/machinery/embedded_controller/radio/airlock/airlock_controller{
-	frequency = 1380;
-	id_tag = "colonial_docker";
-	pixel_x = 25
-	},
 /obj/machinery/atmospherics/component/unary/vent_pump/high_volume{
 	dir = 8;
 	frequency = 1380;
@@ -13116,12 +13099,6 @@
 /turf/simulated/floor/tiled/monotechmaint,
 /area/shuttle/fleet/biodancy)
 "kLw" = (
-/obj/machinery/embedded_controller/radio/airlock/airlock_controller{
-	frequency = 1380;
-	id_tag = "battlestar_docker2";
-	pixel_x = -25;
-	req_access = list(156)
-	},
 /obj/machinery/atmospherics/component/unary/vent_pump/high_volume{
 	frequency = 1380;
 	id_tag = "battlestar_docker2"
@@ -13129,6 +13106,12 @@
 /obj/map_helper/airlock/atmos/chamber_pump,
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
+	},
+/obj/machinery/embedded_controller/radio/airlock/docking_port{
+	frequency = 1380;
+	id_tag = "battlestar_docker2";
+	pixel_x = -25;
+	req_access = list(156)
 	},
 /turf/simulated/floor,
 /area/shuttle/fleet/battlestar)
@@ -14366,7 +14349,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden,
 /obj/machinery/atmospherics/component/unary/vent_pump/high_volume{
 	dir = 4;
-	id_tag = "ani_docker2"
+	id_tag = "fleet_ani_docker"
 	},
 /obj/structure/cable/cyan{
 	icon_state = "1-2"
@@ -14872,12 +14855,6 @@
 /turf/simulated/floor/tiled/steel_grid,
 /area/shuttle/fleet/ani)
 "mrt" = (
-/obj/machinery/embedded_controller/radio/airlock/airlock_controller{
-	frequency = 1380;
-	id_tag = "battlestar_docker";
-	pixel_x = -25;
-	req_access = list(156)
-	},
 /obj/machinery/atmospherics/component/unary/vent_pump/high_volume{
 	frequency = 1380;
 	id_tag = "battlestar_docker";
@@ -14890,6 +14867,12 @@
 	},
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
+	},
+/obj/machinery/embedded_controller/radio/airlock/docking_port{
+	frequency = 1380;
+	id_tag = "battlestar_docker";
+	pixel_x = -25;
+	req_access = list(156)
 	},
 /turf/simulated/floor,
 /area/shuttle/fleet/battlestar)
@@ -14920,17 +14903,6 @@
 	},
 /turf/simulated/floor/reinforced,
 /area/shuttle/fleet/battlestar)
-"msu" = (
-/obj/structure/cable/yellow{
-	icon_state = "1-2"
-	},
-/obj/machinery/embedded_controller/radio/airlock/airlock_controller{
-	frequency = 1380;
-	id_tag = "parabelum_docker";
-	pixel_x = -25
-	},
-/turf/simulated/floor/tiled/techfloor,
-/area/shuttle/fleet/parabellum)
 "msx" = (
 /turf/simulated/floor/tiled/kafel_full/white,
 /area/sector/fleet/occupied)
@@ -15280,7 +15252,7 @@
 /obj/map_helper/airlock/door/ext_door,
 /obj/machinery/access_button/airlock_exterior{
 	frequency = 1380;
-	master_tag = "ani_docker1";
+	master_tag = "fleet_ani_docker2";
 	name = "external access button";
 	pixel_x = 25
 	},
@@ -15575,6 +15547,10 @@
 "mRs" = (
 /obj/machinery/atmospherics/pipe/simple/hidden{
 	dir = 5
+	},
+/obj/machinery/embedded_controller/radio/airlock/docking_port{
+	pixel_x = -25;
+	id_tag = "deneb_docker"
 	},
 /turf/simulated/floor,
 /area/shuttle/fleet/deneb)
@@ -16117,6 +16093,15 @@
 /obj/machinery/light,
 /turf/simulated/floor/tiled/steel_dirty/dark,
 /area/sector/fleet/occupied)
+"nsD" = (
+/obj/machinery/embedded_controller/radio/airlock/docking_port{
+	frequency = 1380;
+	id_tag = "parabelum_docker2";
+	pixel_x = -25;
+	req_access = list(156)
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/shuttle/fleet/parabellum)
 "nsJ" = (
 /obj/effect/floor_decal/carpet{
 	dir = 4
@@ -17885,6 +17870,18 @@
 /mob/living/simple_mob/humanoid/vce_people/mechanic,
 /turf/simulated/floor/tiled/monotechmaint,
 /area/sector/fleet/commons)
+"oLO" = (
+/obj/structure/cable/yellow{
+	icon_state = "1-2"
+	},
+/obj/machinery/embedded_controller/radio/airlock/docking_port{
+	frequency = 1380;
+	id_tag = "parabelum_docker";
+	pixel_x = -25;
+	req_access = list(156)
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/shuttle/fleet/parabellum)
 "oMg" = (
 /obj/structure/table/rack/shelf/steel,
 /obj/machinery/light/small{
@@ -18708,14 +18705,6 @@
 /obj/item/reagent_containers/food/condiment/soysauce,
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/fleet/battlestar)
-"pAd" = (
-/obj/machinery/embedded_controller/radio/airlock/airlock_controller{
-	frequency = 1380;
-	id_tag = "parabelum_docker2";
-	pixel_x = -25
-	},
-/turf/simulated/floor/tiled/techfloor,
-/area/shuttle/fleet/parabellum)
 "pAk" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/cyan,
 /obj/machinery/air_alarm/alarms_hidden/north_mount{
@@ -20277,7 +20266,7 @@
 /obj/machinery/embedded_controller/radio/airlock/docking_port{
 	pixel_y = 30;
 	pixel_x = -6;
-	id_tag = "tradeport_caravan_docker"
+	id_tag = "fleet_caravan_docker"
 	},
 /turf/simulated/floor/tiled/old_tile/beige,
 /area/shuttle/fleet/caravan)
@@ -20964,7 +20953,7 @@
 /obj/map_helper/airlock/door/int_door,
 /obj/machinery/access_button/airlock_interior{
 	frequency = 1380;
-	master_tag = "ani_docker2";
+	master_tag = "fleet_ani_docker";
 	name = "internal access button";
 	pixel_x = 22
 	},
@@ -24052,6 +24041,10 @@
 /obj/machinery/light/small{
 	dir = 8
 	},
+/obj/machinery/embedded_controller/radio/airlock/docking_port{
+	pixel_x = -28;
+	id_tag = "fleet_passenger_docker"
+	},
 /turf/simulated/floor/tiled/eris/techmaint_cargo,
 /area/shuttle/fleet/passenger)
 "tUp" = (
@@ -25628,7 +25621,7 @@
 /obj/machinery/embedded_controller/radio/airlock/docking_port{
 	pixel_y = -27;
 	pixel_x = 4;
-	id_tag = "fleet_utilitymicro_docker"
+	id_tag = "fleet_utilitymicro_docker2"
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/shuttle/fleet/utilitymicro2)
@@ -26553,7 +26546,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden,
 /obj/machinery/atmospherics/component/unary/vent_pump/high_volume{
 	dir = 4;
-	id_tag = "ani_docker1"
+	id_tag = "fleet_ani_docker2"
 	},
 /obj/structure/cable/cyan{
 	icon_state = "1-2"
@@ -28610,10 +28603,6 @@
 	},
 /area/shuttle/fleet/battlestar)
 "xQV" = (
-/obj/machinery/embedded_controller/radio/airlock/airlock_controller{
-	id_tag = "fleet_deneb_docker";
-	pixel_x = -25
-	},
 /obj/machinery/atmospherics/component/unary/vent_pump/high_volume{
 	frequency = 1380;
 	id_tag = "battlestar_docker2";
@@ -28623,6 +28612,10 @@
 /obj/machinery/camera/network{
 	network = list("SDF");
 	dir = 4
+	},
+/obj/machinery/embedded_controller/radio/airlock/docking_port{
+	pixel_x = -25;
+	id_tag = "fleet_deneb_docker"
 	},
 /turf/simulated/floor,
 /area/shuttle/fleet/deneb)
@@ -29031,7 +29024,7 @@
 	},
 /obj/machinery/airlock_sensor{
 	frequency = 1380;
-	id_tag = "ani_docker2";
+	id_tag = "fleet_ani_docker";
 	pixel_x = 25
 	},
 /obj/map_helper/airlock/sensor/chamber_sensor,
@@ -37705,15 +37698,15 @@ aeS
 aeS
 aeS
 dsJ
+nsD
 mTC
-pAd
 dsJ
 pkn
 ltL
 hgY
 qGx
+oLO
 rCI
-msu
 iBd
 lcj
 kLw
@@ -37992,7 +37985,7 @@ mQo
 aca
 vtJ
 oYY
-eqe
+gly
 aXm
 aeS
 aeS

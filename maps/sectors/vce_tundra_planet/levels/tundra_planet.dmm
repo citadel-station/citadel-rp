@@ -2514,6 +2514,11 @@
 /obj/machinery/light{
 	dir = 4
 	},
+/obj/machinery/embedded_controller/radio/airlock/docking_port{
+	frequency = 1380;
+	id_tag = "raider_docker";
+	pixel_x = 30
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/maquis/raider)
 "rj" = (
@@ -4090,17 +4095,18 @@
 	pixel_x = 5;
 	pixel_y = -32
 	},
-/obj/machinery/embedded_controller/radio/airlock/airlock_controller{
-	frequency = 1380;
-	id_tag = "interceptor_docker";
-	pixel_x = 30
-	},
 /obj/map_helper/airlock/atmos/chamber_pump,
 /obj/machinery/atmospherics/component/unary/vent_pump/high_volume{
 	dir = 8;
 	frequency = 1380;
 	id_tag = "interceptor_docker";
 	power_rating = 20000
+	},
+/obj/machinery/embedded_controller/radio/airlock/docking_port{
+	frequency = 1380;
+	id_tag = "interceptor_docker";
+	pixel_y = 32;
+	pixel_x = 30
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/maquis/interceptor)
@@ -5192,7 +5198,7 @@
 /turf/simulated/floor/tiled/techfloor/monogrid,
 /area/shuttle/maquis/raider)
 "Jv" = (
-/obj/machinery/embedded_controller/radio/airlock/airlock_controller{
+/obj/machinery/embedded_controller/radio/airlock/docking_port{
 	frequency = 1380;
 	id_tag = "raider2_docker";
 	pixel_x = 30
@@ -6329,11 +6335,6 @@
 "Sb" = (
 /obj/overmap/entity/visitable/ship/landable/maquis/raider,
 /obj/effect/shuttle_landmark/maquis/raider,
-/obj/machinery/embedded_controller/radio/airlock/airlock_controller{
-	frequency = 1380;
-	id_tag = "raider_docker";
-	pixel_x = 30
-	},
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/maquis/raider)
 "Sc" = (
