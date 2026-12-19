@@ -258,6 +258,15 @@
 		H.g_tail3  = dna.GetUIValueRange(DNA_UI_TAIL3_G,  255)
 		H.b_tail3  = dna.GetUIValueRange(DNA_UI_TAIL3_B,  255)
 
+		//! Bark properties
+		var/bark_sound = dna.GetUIValueRange(DNA_UI_BARK_SOUND, GLOB.bark_list.len)
+		if((0 < bark_sound) && (bark_sound <= GLOB.bark_list.len))
+			H.set_bark(GLOB.bark_list[bark_sound])
+
+		H.vocal_pitch = dna.GetUIValueRange(DNA_UI_BARK_PITCH, 48) / 30
+		H.vocal_pitch_range = dna.GetUIValueRange(DNA_UI_BARK_VARY, 48) / 48
+		H.vocal_speed = dna.GetUIValueRange(DNA_UI_BARK_SPEED, 16) / 4
+
 		//! Technically custom_species is not part of the UI, but this place avoids merge problems.
 		H.custom_species = dna.custom_species
 		H.custom_say = dna.custom_say
