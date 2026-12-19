@@ -1,3 +1,34 @@
+/// Image hosts known to not display properly in the character profile.
+/// Matches the domain and all of its subdomains (e.g. "imgur.com" also matches "i.imgur.com").
+GLOBAL_LIST_INIT(problematic_reference_hosts, list(
+	"imgur.com",
+	"discordapp.com",
+	// todo: fill out with other known problematic hosts
+))
+
+/// Returns the matching entry of GLOB.problematic_reference_hosts for the given URL, or null if none match.
+/proc/get_problematic_reference_host(url)
+	if(!url)
+		return null
+	var/host = lowertext(trim(url))
+	var/scheme_end = findtext(host, "://")
+	if(scheme_end)
+		host = copytext(host, scheme_end + 3)
+	var/path_start = findtext(host, "/")
+	if(path_start)
+		host = copytext(host, 1, path_start)
+	var/port_start = findtext(host, ":")
+	if(port_start)
+		host = copytext(host, 1, port_start)
+	for(var/bad_host in GLOB.problematic_reference_hosts)
+		if(host == bad_host)
+			return bad_host
+		var/suffix = ".[bad_host]"
+		var/suffix_start = length(host) - length(suffix) + 1
+		if(suffix_start > 1 && copytext(host, suffix_start) == suffix)
+			return bad_host
+	return null
+
 /client/proc/set_headshot_for_user()
 	set category = "Admin"
 	set name = "Set Headshot / Full Reference For User"
@@ -45,6 +76,12 @@
 	var/input_fullref = input(src, "Enter the URL for the full reference image. (Cancel to skip, empty string to remove)", "Reference Selection") as text|null
 	to_chat(src, SPAN_BOLDNOTICE("Setting references for [their_ckey] slot [chosen_slot] ([chosen_original_name]) to \
 		[isnull(input_headshot)? "UNCHANGED" : (input_headshot || "EMPTY")] and [isnull(input_fullref)? "UNCHANGED" : (input_fullref || "EMPTY")]"))
+	var/bad_headshot_host = get_problematic_reference_host(input_headshot)
+	if(bad_headshot_host)
+		to_chat(src, SPAN_BOLDWARNING("Warning: the headshot URL uses [bad_headshot_host], an image host known to have issues displaying in the character profile.\nThe following Hosts tend to work fine: https://freeimage.host/, https://imgbb.com/, or https://imgchest.com/ \nYou can still set it, but it will likely not show up."))
+	var/bad_fullref_host = get_problematic_reference_host(input_fullref)
+	if(bad_fullref_host)
+		to_chat(src, SPAN_BOLDWARNING("Warning: the full reference URL uses [bad_fullref_host], an image host known to have issues displaying in the character profile.\nThe following Hosts tend to work fine: https://freeimage.host/, https://imgbb.com/, or https://imgchest.com/ \nYou can still set it, but it will likely not show up."))
 	if(alert(src, "Confirm?", "Selection", "Yes", "No") == "No")
 		return
 	if(!isnull(input_headshot))
