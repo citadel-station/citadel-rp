@@ -19,6 +19,8 @@
 
 /obj/structure/ashlander/production/attackby(var/obj/item/I, mob/user)
 	. = ..()
+	if (!(I.type in ore_mapping))
+		return
 	var/msg = insert_msg_override[I.type] || default_message
 	if(istype(I, /obj/item/stack/ore))
 		var/obj/item/stack/ore/O = I
@@ -85,7 +87,9 @@
 	ore_mapping = list(
 		/obj/item/stack/ore/lead = /obj/item/stack/material/lead,
         /obj/item/stack/ore/copper = /obj/item/stack/material/copper,
-		/obj/item/stack/ore/glass = /obj/item/stack/ore/slag
+		/obj/item/stack/ore/glass = /obj/item/stack/ore/slag,
+		/obj/item/stack/ore/gold = /obj/item/stack/material/gold,
+		/obj/item/stack/ore/silver = /obj/item/stack/material/silver
     )
 	insert_msg_override = list(
 		/obj/item/stack/ore/iron = "It slowly feeds through the extruder."
