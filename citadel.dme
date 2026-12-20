@@ -2453,6 +2453,7 @@
 #include "code\modules\admin\admin_modal\modals\load_map_sector.dm"
 #include "code\modules\admin\admin_panel\admin_panel.dm"
 #include "code\modules\admin\admin_panel\panels\gm_pings.dm"
+#include "code\modules\admin\admin_panel\panels\round_timers.dm"
 #include "code\modules\admin\ban\ban_system_legacy.dm"
 #include "code\modules\admin\callproc\callproc.dm"
 #include "code\modules\admin\DB ban\functions.dm"
