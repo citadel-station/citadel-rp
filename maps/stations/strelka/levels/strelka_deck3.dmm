@@ -3354,10 +3354,8 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 1
 	},
-/obj/machinery/disposal/wall{
-	dir = 8;
-	pixel_x = -4
-	},
+/obj/machinery/disposal,
+/obj/effect/floor_decal/industrial/warning/full,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/medical/strelka/main)
 "ln" = (
@@ -3975,20 +3973,6 @@
 	},
 /obj/machinery/light{
 	dir = 1
-	},
-/obj/machinery/button/remote/airlock{
-	pixel_x = 6;
-	pixel_y = 23;
-	id = "medroom";
-	specialfunctions = 4;
-	req_access = list(5)
-	},
-/obj/machinery/button/remote/airlock{
-	pixel_y = 23;
-	pixel_x = -7;
-	id = "medroom2";
-	specialfunctions = 4;
-	req_access = list(5)
 	},
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
 	dir = 1
@@ -11032,13 +11016,11 @@
 /obj/effect/floor_decal/corner/paleblue{
 	dir = 6
 	},
-/obj/machinery/disposal/wall{
-	dir = 8;
-	pixel_x = -4
-	},
 /obj/structure/disposalpipe/trunk{
 	dir = 4
 	},
+/obj/machinery/disposal,
+/obj/effect/floor_decal/industrial/warning/full,
 /turf/simulated/floor/tiled/asteroid_steel,
 /area/medical/strelka/main)
 "Js" = (
@@ -12333,6 +12315,12 @@
 "Nq" = (
 /turf/simulated/floor/fey/forest_grass,
 /area/hallway/strelka/deck3)
+"Nr" = (
+/obj/spawner/window/low_wall/reinforced/electrochromic/firelocks{
+	id = "medic"
+	},
+/turf/simulated/floor/tiled/monowhite,
+/area/medical/strelka/main)
 "Ns" = (
 /obj/structure/closet/walllocker_double/south,
 /turf/simulated/floor/tiled/techfloor/grid,
@@ -14799,6 +14787,10 @@
 	dir = 8
 	},
 /obj/machinery/vending/blood,
+/obj/machinery/button/windowtint{
+	pixel_x = -25;
+	id = "medic"
+	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/medical/strelka/main)
 "Vo" = (
@@ -35275,7 +35267,7 @@ CF
 Pq
 CF
 PF
-nR
+Nr
 mb
 Nq
 Ri
@@ -35469,7 +35461,7 @@ po
 fN
 BY
 XU
-nR
+Nr
 mb
 Nq
 YH
@@ -35857,7 +35849,7 @@ fn
 nD
 fn
 HM
-nR
+Nr
 mb
 Nq
 vG
@@ -36051,7 +36043,7 @@ Pn
 KE
 eh
 mI
-nR
+Nr
 mb
 rs
 jP

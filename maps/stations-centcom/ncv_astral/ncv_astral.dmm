@@ -2757,7 +2757,7 @@
 /turf/unsimulated/floor/steel,
 /area/centcom/security)
 "hQ" = (
-/obj/overmap/entity/visitable/sector/ndv_marksman,
+/obj/overmap/entity/visitable/sector/ncv_astral,
 /turf/space,
 /area/space)
 "hR" = (

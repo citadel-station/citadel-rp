@@ -5427,13 +5427,10 @@
 /turf/simulated/floor/tiled/steel,
 /area/strelka/checkpoint)
 "wR" = (
-/obj/structure/cable{
-	icon_state = "0-4"
-	},
-/obj/structure/cable{
-	icon_state = "0-8"
-	},
 /obj/machinery/fire_alarm/south_mount,
+/obj/structure/cable{
+	icon_state = "4-8"
+	},
 /turf/simulated/floor/tiled/dark,
 /area/bridge/strelka/balista)
 "wS" = (

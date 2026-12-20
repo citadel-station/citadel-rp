@@ -182,8 +182,8 @@
 	icon_state = "nt"
 	starts_with = list(
 		/obj/random/projectile/random = 2,
-		/obj/random/spacecash,
-		/obj/random/single,
+		/obj/random/cash,
+		/obj/item/paper/ntlostpack,
 		/obj/item/gps/nt_lost)
 	req_access = "list(12)"
 

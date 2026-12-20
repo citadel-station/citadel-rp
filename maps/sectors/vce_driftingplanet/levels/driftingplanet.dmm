@@ -43,9 +43,9 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/buildings)
 "az" = (
-/obj/structure/stairs/bottom{
-	dir = 2;
-	color = "#8c6d46"
+/obj/effect/floor_decal/industrial/halfstair{
+	color = "#8c6d46";
+	dir = 1
 	},
 /turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
@@ -279,9 +279,9 @@
 /obj/structure/railing{
 	dir = 1
 	},
-/obj/structure/stairs/bottom{
-	dir = 4;
-	color = "#8c6d46"
+/obj/effect/floor_decal/industrial/halfstair{
+	color = "#8c6d46";
+	dir = 8
 	},
 /turf/simulated/floor/road{
 	icon_state = "horizontalbottomborderbottom2"
@@ -408,8 +408,7 @@
 /turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "dh" = (
-/obj/structure/stairs/bottom{
-	dir = 1;
+/obj/effect/floor_decal/industrial/halfstair{
 	color = "#8c6d46"
 	},
 /turf/simulated/floor/tiled/kafel_full/yellow,
@@ -720,6 +719,10 @@
 /obj/effect/floor_decal/rust,
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/factory)
+"fq" = (
+/obj/random/ntcrate,
+/turf/simulated/floor/plating,
+/area/sector/driftingplanet/field)
 "fs" = (
 /turf/simulated/wall/prepainted/civilian,
 /area/sector/driftingplanet/field)
@@ -1388,9 +1391,9 @@
 /area/sector/driftingplanet/field)
 "lA" = (
 /obj/effect/floor_decal/rust,
-/obj/structure/stairs/bottom{
-	dir = 4;
-	color = "#8c6d46"
+/obj/effect/floor_decal/industrial/halfstair{
+	color = "#8c6d46";
+	dir = 8
 	},
 /obj/structure/railing,
 /turf/simulated/floor/plating,
@@ -1567,8 +1570,7 @@
 	},
 /area/sector/driftingplanet/field)
 "mK" = (
-/obj/structure/stairs/bottom{
-	dir = 1;
+/obj/effect/floor_decal/industrial/halfstair{
 	color = "#8c6d46"
 	},
 /turf/simulated/floor/tiled/kafel_full/yellow,
@@ -1844,9 +1846,9 @@
 /turf/simulated/floor/outdoors/ash_sand/outdoors,
 /area/sector/driftingplanet/factory)
 "oR" = (
-/obj/structure/stairs/bottom{
-	dir = 8;
-	color = "#8c6d46"
+/obj/effect/floor_decal/industrial/halfstair{
+	color = "#8c6d46";
+	dir = 4
 	},
 /obj/structure/railing{
 	dir = 1
@@ -2001,8 +2003,7 @@
 /turf/simulated/floor/outdoors/mud/outdoors,
 /area/sector/driftingplanet/field)
 "pY" = (
-/obj/structure/stairs/bottom{
-	dir = 1;
+/obj/effect/floor_decal/industrial/halfstair{
 	color = "#8c6d46"
 	},
 /obj/effect/floor_decal/rust,
@@ -3634,8 +3635,7 @@
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/factory)
 "Fo" = (
-/obj/structure/stairs/bottom{
-	dir = 1;
+/obj/effect/floor_decal/industrial/halfstair{
 	color = "#8c6d46"
 	},
 /turf/simulated/floor/road{
@@ -3721,6 +3721,10 @@
 	},
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/factory)
+"FW" = (
+/obj/random/multiple/large_corp_crate,
+/turf/simulated/floor/tiled/techfloor,
+/area/sector/driftingplanet/field)
 "Gg" = (
 /obj/effect/floor_decal/ash_edge,
 /turf/simulated/floor/outdoors/mud/outdoors,
@@ -3751,6 +3755,10 @@
 	},
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/factory)
+"GJ" = (
+/obj/random/ntcrate,
+/turf/simulated/floor/tiled/techfloor,
+/area/sector/driftingplanet/field)
 "GL" = (
 /obj/effect/floor_decal/rust,
 /obj/structure/table/rack/shelf/steel{
@@ -4563,15 +4571,13 @@
 	},
 /area/sector/driftingplanet/field)
 "NI" = (
-/obj/structure/stairs/bottom{
-	dir = 1;
+/obj/effect/floor_decal/industrial/halfstair{
 	color = "#8c6d46"
 	},
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/field)
 "NM" = (
-/obj/structure/stairs/bottom{
-	dir = 1;
+/obj/effect/floor_decal/industrial/halfstair{
 	color = "#8c6d46"
 	},
 /turf/simulated/floor/tiled/kafel_full/yellow,
@@ -4918,6 +4924,10 @@
 	},
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/factory)
+"Rf" = (
+/obj/random/multiple/large_corp_crate,
+/turf/simulated/floor/plating,
+/area/sector/driftingplanet/field)
 "Rh" = (
 /obj/structure/loot_pile/vce/building,
 /turf/simulated/floor/road{
@@ -5017,9 +5027,9 @@
 /area/sector/driftingplanet/field)
 "Sy" = (
 /obj/effect/floor_decal/rust,
-/obj/structure/stairs/bottom{
-	dir = 8;
-	color = "#8c6d46"
+/obj/effect/floor_decal/industrial/halfstair{
+	color = "#8c6d46";
+	dir = 4
 	},
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/factory)
@@ -5050,6 +5060,7 @@
 /area/sector/driftingplanet/factory)
 "SQ" = (
 /obj/spawner/corpse/vox/pirate,
+/obj/random/multiple/large_corp_crate,
 /turf/simulated/floor/tiled/techfloor,
 /area/sector/driftingplanet/field)
 "SV" = (
@@ -5253,8 +5264,7 @@
 /area/sector/driftingplanet/factory)
 "UT" = (
 /obj/machinery/deployable/barrier,
-/obj/structure/stairs/bottom{
-	dir = 1;
+/obj/effect/floor_decal/industrial/halfstair{
 	color = "#8c6d46"
 	},
 /turf/simulated/floor/tiled/kafel_full/yellow,
@@ -5474,9 +5484,9 @@
 /area/sector/driftingplanet/field)
 "WE" = (
 /obj/effect/floor_decal/rust,
-/obj/structure/stairs/bottom{
-	dir = 4;
-	color = "#8c6d46"
+/obj/effect/floor_decal/industrial/halfstair{
+	color = "#8c6d46";
+	dir = 8
 	},
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/factory)
@@ -38115,7 +38125,7 @@ Ro
 Ro
 Ro
 Ro
-Ro
+Rf
 ob
 ql
 ql
@@ -38304,7 +38314,7 @@ Ss
 Nm
 Dt
 NY
-Ro
+Rf
 Ro
 Ro
 Ro
@@ -38502,7 +38512,7 @@ Ro
 Ro
 Ro
 Ro
-Ro
+fq
 Ro
 St
 fs
@@ -38694,7 +38704,7 @@ Zo
 Nj
 Fh
 Ro
-Ro
+fq
 Ro
 Ro
 Nv
@@ -39082,9 +39092,9 @@ iw
 Yo
 SQ
 bP
+GJ
 Fh
-Fh
-Fh
+FW
 Nv
 CB
 AO

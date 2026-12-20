@@ -236,3 +236,17 @@
 	<hr>\
 	We wish you luck, <hr>\
 	<i>Acting Centcom NCS Astral Command</i>."
+
+/obj/item/paper/ntlostpack
+	name = "NT EXPEDITION ORDER"
+	desc = "This important document gives command the crew objectives"
+	icon = 'icons/obj/bureaucracy.dmi'
+	icon_state = "paper_words"
+	info = "<center><logo><br>\
+	<center><h1> Nanotrasen Cargo Recovery </h1><br>\
+	<br>\
+	<hr>\
+	<br> </center>\
+	Greetings.<br>\
+	This NT crate's content must be given back to a NT station, failure to do so may result in a arrest. <hr>\
+	<i>Acting Centcom NCS Astral Command</i>."

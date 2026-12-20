@@ -88,12 +88,12 @@
 	},
 /area/engineering/strelka/engine)
 "ak" = (
-/obj/structure/cable/blue{
-	icon_state = "2-4"
-	},
 /obj/effect/floor_decal/spline/fancy/wood,
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
+	},
+/obj/structure/cable/blue{
+	icon_state = "4-8"
 	},
 /turf/simulated/floor/bmarble{
 	color = "#8D8C8C"
@@ -1273,6 +1273,7 @@
 /obj/structure/railing{
 	dir = 8
 	},
+/obj/structure/cable,
 /turf/simulated/open,
 /area/maintenance/strelka/bridge)
 "do" = (
@@ -2508,6 +2509,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 5
 	},
+/obj/structure/cable{
+	icon_state = "1-4"
+	},
 /turf/simulated/floor/plating/indoors,
 /area/maintenance/strelka/bridge)
 "gx" = (
@@ -3134,6 +3138,9 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable/blue{
+	icon_state = "1-2"
+	},
 /turf/simulated/floor/carpet/patterened/blue,
 /area/hallway/strelka/deck2)
 "hV" = (
@@ -3478,6 +3485,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/light{
 	dir = 4
+	},
+/obj/structure/cable{
+	icon_state = "2-9"
 	},
 /turf/simulated/floor/plating/indoors,
 /area/maintenance/strelka/bridge)
@@ -5335,6 +5345,9 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable/blue{
+	icon_state = "2-4"
+	},
 /turf/simulated/floor/bmarble{
 	color = "#8D8C8C"
 	},
@@ -5762,6 +5775,9 @@
 /obj/effect/floor_decal/spline/fancy/wood,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable/blue{
+	icon_state = "1-2"
+	},
 /turf/simulated/floor/wood/indoors,
 /area/hallway/strelka/deck2)
 "oD" = (
@@ -6427,9 +6443,6 @@
 	color = "#CB9E04";
 	name = "bronze cup";
 	desc = "A bronze Cup"
-	},
-/obj/structure/cable/blue{
-	icon_state = "1-2"
 	},
 /obj/machinery/door/window/southright,
 /turf/simulated/floor/carpet/patterened/blue,
@@ -10150,9 +10163,6 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/engineering/strelka/atmos/storage)
 "zC" = (
-/obj/structure/cable/blue{
-	icon_state = "1-2"
-	},
 /obj/structure/sign/kiddieplaque{
 	pixel_y = -12;
 	layer = 2.6;
@@ -10570,11 +10580,11 @@
 /turf/simulated/floor/reinforced,
 /area/engineering/strelka/coms)
 "Ay" = (
-/obj/structure/cable{
-	icon_state = "6-9"
-	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/structure/cable{
+	icon_state = "1-2"
+	},
 /turf/simulated/floor/plating/indoors,
 /area/maintenance/strelka/bridge)
 "Az" = (
@@ -15229,9 +15239,6 @@
 /obj/structure/cable/white{
 	icon_state = "4-8"
 	},
-/obj/structure/cable{
-	icon_state = "6-9"
-	},
 /turf/simulated/floor/plating/indoors,
 /area/maintenance/strelka/bridge)
 "MP" = (
@@ -15607,6 +15614,9 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable/blue{
+	icon_state = "1-2"
+	},
 /turf/simulated/floor/bmarble{
 	color = "#8D8C8C"
 	},
@@ -16033,7 +16043,7 @@
 	dir = 4
 	},
 /obj/structure/cable{
-	icon_state = "2-9"
+	icon_state = "2-8"
 	},
 /turf/simulated/floor/plating/indoors,
 /area/maintenance/strelka/bridge)
@@ -16839,17 +16849,6 @@
 /obj/machinery/holopad,
 /turf/simulated/floor/tiled/dark,
 /area/security/strelka/storage)
-"Qx" = (
-/obj/structure/cable{
-	icon_state = "4-8"
-	},
-/obj/structure/cable/blue{
-	icon_state = "1-2"
-	},
-/turf/simulated/floor/bmarble{
-	color = "#8D8C8C"
-	},
-/area/hallway/strelka/deck2)
 "Qy" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -16959,7 +16958,7 @@
 	dir = 5
 	},
 /obj/structure/cable{
-	icon_state = "1-6"
+	icon_state = "1-4"
 	},
 /turf/simulated/floor/plating/indoors,
 /area/maintenance/strelka/bridge)
@@ -18399,6 +18398,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
+/obj/structure/cable{
+	icon_state = "6-8"
+	},
 /turf/simulated/floor/plating/indoors,
 /area/maintenance/strelka/bridge)
 "UE" = (
@@ -19414,6 +19416,9 @@
 /obj/machinery/light/fairy,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable/blue{
+	icon_state = "1-2"
+	},
 /turf/simulated/floor/carpet/patterened/blue,
 /area/hallway/strelka/deck2)
 "Xe" = (
@@ -42597,8 +42602,8 @@ UX
 ak
 zC
 qs
-ty
-Qx
+fd
+uE
 fb
 pl
 pl
