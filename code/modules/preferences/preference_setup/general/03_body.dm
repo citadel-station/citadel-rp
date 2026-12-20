@@ -974,7 +974,7 @@ var/global/list/valid_bloodtypes = list("A+", "A-", "B+", "B-", "AB+", "AB-", "O
 		if(!user)
 			return
 		COOLDOWN_START(pref, bark_previewing, (5 SECONDS))
-		var/atom/movable/barkbox = new(get_turf(user))
+		var/atom/movable/barkbox = new(user)
 		barkbox.set_bark(pref.bark_id)
 		var/total_delay
 		for(var/i in 1 to (round((32 / pref.bark_speed)) + 1))
