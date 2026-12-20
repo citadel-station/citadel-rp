@@ -401,6 +401,7 @@ var/list/channel_to_radio_key = new
 	if(!isobserver(emitter) || !IsAdminGhost(emitter))
 		emitter.say_overhead(say_emphasis_strip(message), whispering, message_range, speaking)
 
+	var/will_bark = (SEND_SIGNAL(src, COMSIG_ATOM_QUEUE_BARK, listening, args) || vocal_bark || vocal_bark_id)
 
 	//Main 'say' and 'whisper' message delivery
 	var/turf/our_turf = get_turf(src)
@@ -417,7 +418,7 @@ var/list/channel_to_radio_key = new
 						var/image/I1 = listening[M] || speech_bubble
 						images_to_clients[I1] |= M.client
 						SEND_IMAGE(M, I1)
-						if(M.get_preference_toggle(/datum/game_preference_toggle/game/vocal_cues) && get_dist(M, src) <= max_vocal_cue_dist)
+						if(M.get_preference_toggle(/datum/game_preference_toggle/game/vocal_cues) && (!M.get_preference_toggle(/datum/game_preference_toggle/sfx/barks) || !will_bark) && get_dist(M, src) <= max_vocal_cue_dist)
 							M.playsound_local(our_turf, /datum/soundbyte/talksound/goon_say, 75, TRUE)
 					M.hear_say(message, verb, speaking, alt_name, italics, src, speech_sound, sound_vol)
 				else if(whispering) //Don't even bother with these unless whispering
@@ -430,6 +431,17 @@ var/list/channel_to_radio_key = new
 
 					if(dst > w_scramble_range && dst <= world.view) //Inside whisper 'visible' range
 						M.show_message("<span class='game say'><span class='name'>[src.name]</span> [w_not_heard].</span>", 2)
+
+	if(will_bark)
+		var/barks = min(round((LAZYLEN(message) / vocal_speed)) + 1, BARK_MAX_BARKS)
+		var/total_delay
+		vocal_current_bark = world.time
+		var/is_yell = ending == "!"
+		for(var/i in 1 to barks)
+			if(total_delay > BARK_MAX_TIME)
+				break
+			addtimer(CALLBACK(src, TYPE_PROC_REF(/atom, bark), listening, (message_range * (is_yell ? 4 : 1)), (vocal_volume * (is_yell ? 1.5 : 1)), BARK_DO_VARY(vocal_pitch, vocal_pitch_range), vocal_current_bark), total_delay)
+			total_delay += rand(DS2TICKS(vocal_speed / BARK_SPEED_BASELINE), DS2TICKS(vocal_speed / BARK_SPEED_BASELINE) + DS2TICKS((vocal_speed / BARK_SPEED_BASELINE) * (is_yell ? 0.5 : 1))) TICKS
 
 	//Object message delivery
 	for(var/obj/O in listening_obj)
