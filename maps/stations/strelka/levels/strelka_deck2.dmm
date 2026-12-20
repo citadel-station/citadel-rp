@@ -16523,7 +16523,8 @@
 /obj/machinery/hyperpad/centre{
 	map_pad_id = "lavaland_station";
 	map_pad_link_id = "lavaland_away";
-	newcolor = null
+	newcolor = null;
+	color = "#ed973b"
 	},
 /turf/simulated/floor/bmarble{
 	color = "#8D8C8C"
