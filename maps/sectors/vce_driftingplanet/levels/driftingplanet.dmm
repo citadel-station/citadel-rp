@@ -10,7 +10,7 @@
 /obj/structure/flora/tree/dead/dry{
 	icon_state = "deadtree_6"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "ar" = (
 /obj/structure/salvageable/machine_os{
@@ -59,14 +59,6 @@
 /obj/effect/floor_decal/rust,
 /turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
-"aF" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
-/turf/simulated/floor/road{
-	icon_state = "reno_sidewalk2"
-	},
-/area/sector/driftingplanet/field)
 "aG" = (
 /obj/effect/floor_decal/rust,
 /obj/machinery/conveyor{
@@ -92,16 +84,16 @@
 /area/sector/driftingplanet/factory)
 "aT" = (
 /obj/structure/girder/reinforced/rusted,
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "aU" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/outdoors/mud/outdoors,
@@ -114,7 +106,7 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/factory)
 "ba" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -192,14 +184,6 @@
 "bP" = (
 /turf/simulated/floor/tiled/techmaint,
 /area/sector/driftingplanet/field)
-"bQ" = (
-/mob/living/simple_mob/construct/nuclear/charred{
-	iff_factions = "mercenary"
-	},
-/turf/simulated/floor/road{
-	icon_state = "horizontaloutermain1"
-	},
-/area/sector/driftingplanet/field)
 "bR" = (
 /obj/effect/floor_decal/rust,
 /obj/machinery/space_heater{
@@ -233,7 +217,7 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/factory)
 "cc" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 5
 	},
 /turf/simulated/floor/road{
@@ -250,7 +234,7 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/factory)
 "cj" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 6
 	},
 /turf/simulated/floor/outdoors/mud/outdoors,
@@ -302,9 +286,7 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/field)
 "cB" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/outdoors/mud/outdoors,
 /area/sector/driftingplanet/field)
 "cE" = (
@@ -329,15 +311,6 @@
 	icon_state = "2-8"
 	},
 /turf/simulated/floor/tiled/techmaint,
-/area/sector/driftingplanet/field)
-"cK" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 8
-	},
-/obj/effect/floor_decal/ash_edge,
-/turf/simulated/floor/road{
-	icon_state = "horizontaltopbordertop2"
-	},
 /area/sector/driftingplanet/field)
 "cO" = (
 /obj/effect/decal/remains/robot,
@@ -383,7 +356,7 @@
 	},
 /area/sector/driftingplanet/field)
 "cW" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 5
 	},
 /turf/simulated/floor/road{
@@ -440,8 +413,8 @@
 	},
 /area/sector/driftingplanet/field)
 "dw" = (
-/obj/effect/floor_decal/ash_edge,
-/obj/effect/floor_decal/ash_edge,
+/obj/effect/floor_decal/ash_edge/drifting,
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "reno_2"
 	},
@@ -457,7 +430,7 @@
 	},
 /area/sector/driftingplanet/factory)
 "dA" = (
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/buildings)
 "dJ" = (
 /obj/structure/railing{
@@ -481,7 +454,7 @@
 /turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "dP" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 10
 	},
 /turf/simulated/floor/road{
@@ -494,7 +467,7 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/buildings)
 "dV" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 6
 	},
 /turf/simulated/floor/road{
@@ -540,18 +513,12 @@
 	},
 /area/sector/driftingplanet/field)
 "eh" = (
-/obj/effect/floor_decal/ash_edge,
+/obj/effect/floor_decal/ash_edge/drifting,
 /mob/living/simple_mob/mechanical/mecha/combat/titan/sword,
 /turf/simulated/floor/road{
 	icon_state = "reno-middle"
 	},
 /area/sector/driftingplanet/field)
-"ej" = (
-/mob/living/simple_mob/construct/nuclear/charred{
-	iff_factions = "mercenary"
-	},
-/turf/simulated/floor/plating,
-/area/sector/driftingplanet/factory)
 "ek" = (
 /obj/structure/table/steel{
 	color = "#803327"
@@ -593,7 +560,7 @@
 /turf/simulated/floor/tiled/techmaint,
 /area/sector/driftingplanet/field)
 "eG" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 10
 	},
 /turf/simulated/floor/road{
@@ -618,7 +585,7 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/sector/driftingplanet/field)
 "eK" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/road{
@@ -642,10 +609,10 @@
 /area/sector/driftingplanet/factory)
 "eP" = (
 /obj/structure/loot_pile/vce/building,
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "eR" = (
-/obj/effect/floor_decal/ash_edge,
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "horizontaltopbordertop0"
 	},
@@ -671,7 +638,7 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/field)
 "eY" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 6
 	},
 /turf/simulated/floor/road{
@@ -727,19 +694,19 @@
 /turf/simulated/wall/prepainted/civilian,
 /area/sector/driftingplanet/field)
 "fA" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/outdoors/mud/outdoors,
 /area/sector/driftingplanet/field)
 "fF" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
-/obj/effect/floor_decal/ash_edge,
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "horizontaltopbordertop0"
 	},
@@ -758,10 +725,10 @@
 /turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "fP" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/road{
@@ -777,10 +744,8 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/field)
 "fS" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting,
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/outdoors/mud/outdoors,
@@ -795,10 +760,8 @@
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/factory)
 "fZ" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting,
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -813,7 +776,7 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/factory)
 "ge" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 5
 	},
 /turf/simulated/floor/road{
@@ -821,7 +784,7 @@
 	},
 /area/sector/driftingplanet/field)
 "gm" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 5
 	},
 /turf/simulated/floor/road{
@@ -843,10 +806,10 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/buildings)
 "gt" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
-/obj/effect/floor_decal/ash_edge,
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "reno-middle"
 	},
@@ -859,16 +822,16 @@
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/factory)
 "gy" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/outdoors/mud/outdoors,
 /area/sector/driftingplanet/field)
 "gB" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/road{
@@ -893,13 +856,13 @@
 /area/sector/driftingplanet/field)
 "gH" = (
 /obj/structure/flora/tree/dead/dry,
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "gQ" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 6
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/outdoors/mud/outdoors,
@@ -917,7 +880,7 @@
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/buildings)
 "he" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 10
 	},
 /turf/simulated/floor/outdoors/mud/outdoors,
@@ -926,7 +889,7 @@
 /turf/simulated/wall/r_wall/rusted/red,
 /area/sector/driftingplanet/factory)
 "hm" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 10
 	},
 /turf/simulated/floor/road{
@@ -956,15 +919,6 @@
 	},
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/factory)
-"hG" = (
-/obj/effect/floor_decal/ash_edge,
-/obj/effect/floor_decal/ash_edge{
-	dir = 8
-	},
-/turf/simulated/floor/road{
-	icon_state = "reno_2"
-	},
-/area/sector/driftingplanet/field)
 "hO" = (
 /obj/spawner/corpse/shogun,
 /turf/simulated/floor/road{
@@ -972,10 +926,10 @@
 	},
 /area/sector/driftingplanet/field)
 "hP" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -1027,7 +981,7 @@
 /turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "iu" = (
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "iw" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -1054,15 +1008,6 @@
 	},
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/buildings)
-"iB" = (
-/obj/effect/floor_decal/ash_edge,
-/obj/effect/floor_decal/ash_edge{
-	dir = 4
-	},
-/turf/simulated/floor/road{
-	icon_state = "reno_2"
-	},
-/area/sector/driftingplanet/field)
 "iH" = (
 /obj/structure/railing{
 	dir = 8
@@ -1072,20 +1017,9 @@
 	icon_state = "verticaloutermain1"
 	},
 /area/sector/driftingplanet/field)
-"iI" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 8
-	},
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
-/turf/simulated/floor/road{
-	icon_state = "reno_inner_sidewalk"
-	},
-/area/sector/driftingplanet/field)
 "iK" = (
 /obj/effect/floor_decal/asteroid,
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "iL" = (
 /obj/spawner/window/low_wall/nogrille,
@@ -1216,7 +1150,7 @@
 /obj/effect/floor_decal/asteroid{
 	icon_state = "asteroid4"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "jR" = (
 /obj/effect/floor_decal/rust,
@@ -1232,24 +1166,18 @@
 /obj/effect/floor_decal/asteroid{
 	icon_state = "asteroid5"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "ka" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 5
 	},
 /turf/simulated/floor/road{
 	icon_state = "reno_sidewalk2"
 	},
 /area/sector/driftingplanet/field)
-"kh" = (
-/mob/living/simple_mob/construct/nuclear/charred{
-	iff_factions = "mercenary"
-	},
-/turf/simulated/floor/plating,
-/area/sector/driftingplanet/buildings)
 "kl" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -1271,9 +1199,7 @@
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/factory)
 "kp" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "outerborder - W"
 	},
@@ -1306,8 +1232,8 @@
 	},
 /area/sector/driftingplanet/field)
 "kD" = (
-/obj/effect/floor_decal/ash_edge,
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting,
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -1315,7 +1241,7 @@
 	},
 /area/sector/driftingplanet/field)
 "kE" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/road{
@@ -1326,7 +1252,7 @@
 /turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "kR" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/road{
@@ -1364,10 +1290,10 @@
 /obj/structure/salvageable/titan_wreck{
 	dir = 1
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "lt" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /obj/effect/floor_decal/asteroid{
@@ -1387,7 +1313,7 @@
 /obj/structure/flora/tree/dead/dry{
 	icon_state = "deadtree_4"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "lA" = (
 /obj/effect/floor_decal/rust,
@@ -1432,10 +1358,10 @@
 /turf/simulated/wall/r_wall/rusted,
 /area/sector/driftingplanet/factory)
 "lU" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/road{
@@ -1446,7 +1372,7 @@
 /turf/simulated/wall/rust,
 /area/sector/driftingplanet/field)
 "lX" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -1465,7 +1391,7 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/buildings)
 "mg" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 5
 	},
 /turf/simulated/floor/road{
@@ -1512,7 +1438,7 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/factory)
 "mB" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 6
 	},
 /turf/simulated/floor/road{
@@ -1520,7 +1446,7 @@
 	},
 /area/sector/driftingplanet/field)
 "mD" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 9
 	},
 /turf/simulated/floor/road{
@@ -1542,10 +1468,10 @@
 	},
 /area/sector/driftingplanet/factory)
 "mF" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -1553,18 +1479,16 @@
 	},
 /area/sector/driftingplanet/field)
 "mH" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 6
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/outdoors/mud/outdoors,
 /area/sector/driftingplanet/field)
 "mI" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "horizontaltopbordertop1"
 	},
@@ -1607,10 +1531,10 @@
 /obj/structure/flora/tree/dead/dry{
 	icon_state = "tree_stump"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "mT" = (
-/obj/effect/floor_decal/ash_edge,
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "reno_sidewalk2"
 	},
@@ -1622,10 +1546,10 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/field)
 "mX" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/road{
@@ -1633,7 +1557,7 @@
 	},
 /area/sector/driftingplanet/field)
 "nf" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/road{
@@ -1642,7 +1566,7 @@
 /area/sector/driftingplanet/field)
 "nj" = (
 /mob/living/simple_mob/mechanical/mecha/combat/titan/sword,
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "nk" = (
 /obj/machinery/light/small{
@@ -1651,10 +1575,10 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/field)
 "nl" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/road{
@@ -1670,13 +1594,13 @@
 	},
 /area/sector/driftingplanet/field)
 "nn" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 5
 	},
 /turf/simulated/floor/outdoors/mud/outdoors,
 /area/sector/driftingplanet/field)
 "ns" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -1687,10 +1611,10 @@
 /turf/simulated/floor/tiled/techfloor/monogrid,
 /area/sector/driftingplanet/factory)
 "ny" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
-/obj/effect/floor_decal/ash_edge,
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "reno_inner_sidewalk"
 	},
@@ -1707,7 +1631,7 @@
 /obj/structure/flora/tree/dead/dry{
 	icon_state = "deadtree_5"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "nF" = (
 /obj/effect/floor_decal/rust,
@@ -1755,7 +1679,7 @@
 /turf/simulated/wall/rust/bigwall,
 /area/sector/driftingplanet/factory)
 "nT" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -1770,7 +1694,7 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/factory)
 "nY" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /mob/living/simple_mob/mechanical/mecha/combat/titan/sword,
@@ -1843,7 +1767,7 @@
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/factory)
 "oQ" = (
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/factory)
 "oR" = (
 /obj/effect/floor_decal/industrial/halfstair{
@@ -1861,20 +1785,6 @@
 /turf/simulated/floor/road{
 	icon_state = "verticalrightborderright1"
 	},
-/area/sector/driftingplanet/field)
-"oX" = (
-/obj/effect/floor_decal/rust,
-/mob/living/simple_mob/construct/nuclear/charred{
-	iff_factions = "mercenary"
-	},
-/turf/simulated/floor/plating,
-/area/sector/driftingplanet/factory)
-"pc" = (
-/obj/effect/floor_decal/ash_edge,
-/obj/effect/floor_decal/ash_edge{
-	dir = 4
-	},
-/turf/simulated/floor/outdoors/mud/outdoors,
 /area/sector/driftingplanet/field)
 "pd" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -1912,10 +1822,10 @@
 	},
 /area/sector/driftingplanet/field)
 "pu" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -1929,13 +1839,13 @@
 /obj/structure/flora/tree/dead/dry{
 	icon_state = "deadtree_5"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "pz" = (
 /obj/structure/flora/tree/dead/dry{
 	icon_state = "deadtree_2"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "pC" = (
 /obj/structure/salvageable/titan_wreck/gun,
@@ -1962,7 +1872,7 @@
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/arena)
 "pL" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 10
 	},
 /turf/simulated/floor/road{
@@ -1970,10 +1880,10 @@
 	},
 /area/sector/driftingplanet/factory)
 "pP" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
-/obj/effect/floor_decal/ash_edge,
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "reno-middle"
 	},
@@ -1994,12 +1904,10 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/buildings)
 "pX" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/outdoors/mud/outdoors,
 /area/sector/driftingplanet/field)
 "pY" = (
@@ -2034,24 +1942,20 @@
 /turf/simulated/wall/solidrock,
 /area/sector/driftingplanet/arena)
 "qp" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
+/obj/effect/floor_decal/ash_edge/drifting,
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "verticalrightborderright2"
 	},
 /area/sector/driftingplanet/field)
 "qu" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -2059,9 +1963,7 @@
 	},
 /area/sector/driftingplanet/field)
 "qx" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "verticalleftborderleft2"
 	},
@@ -2088,7 +1990,7 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/field)
 "ra" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /obj/structure/flora/tree/dead/dry{
@@ -2103,10 +2005,10 @@
 /turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "rf" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -2133,7 +2035,7 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/factory)
 "ry" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 6
 	},
 /turf/simulated/floor/road{
@@ -2164,7 +2066,7 @@
 /obj/effect/floor_decal/asteroid{
 	icon_state = "asteroid5"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "rE" = (
 /obj/effect/floor_decal/rust,
@@ -2195,10 +2097,10 @@
 /turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "rO" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -2206,10 +2108,10 @@
 	},
 /area/sector/driftingplanet/field)
 "rR" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
-/obj/effect/floor_decal/ash_edge,
+/obj/effect/floor_decal/ash_edge/drifting,
 /obj/structure/flora/tree/dead/dry{
 	icon_state = "tree_stump"
 	},
@@ -2221,15 +2123,13 @@
 	},
 /area/sector/driftingplanet/field)
 "rX" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "reno_2"
 	},
 /area/sector/driftingplanet/field)
 "rZ" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 10
 	},
 /turf/simulated/floor/road{
@@ -2238,7 +2138,7 @@
 /area/sector/driftingplanet/field)
 "sf" = (
 /obj/machinery/deployable/barrier,
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "sg" = (
 /obj/effect/floor_decal/rust,
@@ -2248,21 +2148,12 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/factory)
 "sl" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/road{
 	icon_state = "verticaloutermain2"
 	},
-/area/sector/driftingplanet/field)
-"sm" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 8
-	},
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
-/turf/simulated/floor/outdoors/mud/outdoors,
 /area/sector/driftingplanet/field)
 "sp" = (
 /obj/structure/closet/crate/corporate/heph,
@@ -2286,18 +2177,16 @@
 /turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/factory)
 "sE" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "reno-middle"
 	},
 /area/sector/driftingplanet/field)
 "sJ" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/road{
@@ -2317,10 +2206,10 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/factory)
 "tb" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/road{
@@ -2355,13 +2244,6 @@
 	},
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/factory)
-"tw" = (
-/obj/effect/floor_decal/rust,
-/mob/living/simple_mob/construct/nuclear/charred{
-	iff_factions = "mercenary"
-	},
-/turf/simulated/floor/plating,
-/area/sector/driftingplanet/buildings)
 "tz" = (
 /obj/machinery/atmospherics/pipe/simple/visible/yellow{
 	dir = 10
@@ -2375,28 +2257,18 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/factory)
 "tC" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/road{
 	icon_state = "reno-middle"
 	},
-/area/sector/driftingplanet/field)
-"tD" = (
-/obj/effect/floor_decal/rust,
-/obj/structure/railing{
-	dir = 1
-	},
-/mob/living/simple_mob/construct/nuclear/charred{
-	iff_factions = "mercenary"
-	},
-/turf/simulated/floor/plating,
 /area/sector/driftingplanet/field)
 "tE" = (
 /obj/structure/railing{
@@ -2414,17 +2286,6 @@
 	},
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/factory)
-"tP" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 4
-	},
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
-/turf/simulated/floor/road{
-	icon_state = "verticaloutermain2"
-	},
-/area/sector/driftingplanet/field)
 "tS" = (
 /obj/effect/floor_decal/rust,
 /obj/machinery/power/rtg/fake_gen{
@@ -2454,10 +2315,10 @@
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/factory)
 "uj" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/outdoors/mud/outdoors,
@@ -2489,7 +2350,7 @@
 /obj/structure/flora/tree/dead/dry{
 	icon_state = "deadtree_4"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "uC" = (
 /turf/simulated/wall/solidrock,
@@ -2531,7 +2392,7 @@
 /area/sector/driftingplanet/field)
 "uQ" = (
 /obj/structure/vce/silo/broken,
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "uS" = (
 /obj/structure/flora/tree/dead/dry{
@@ -2540,10 +2401,10 @@
 /obj/structure/flora/tree/dead/dry{
 	icon_state = "deadtree_3"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "uU" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 5
 	},
 /turf/simulated/floor/road{
@@ -2557,10 +2418,10 @@
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/factory)
 "uY" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 9
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 9
 	},
 /turf/simulated/floor/road{
@@ -2568,10 +2429,10 @@
 	},
 /area/sector/driftingplanet/field)
 "vi" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
-/obj/effect/floor_decal/ash_edge,
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/outdoors/mud/outdoors,
 /area/sector/driftingplanet/field)
 "vw" = (
@@ -2582,11 +2443,11 @@
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/factory)
 "vx" = (
-/obj/effect/floor_decal/ash_edge,
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting,
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/outdoors/mud/outdoors,
@@ -2605,20 +2466,20 @@
 /area/sector/driftingplanet/factory)
 "vF" = (
 /obj/structure/girder/reinforced/rusted/red,
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/factory)
 "vI" = (
 /obj/structure/loot_pile/vce/building{
 	icon_state = "hole";
 	layer = 2
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "vQ" = (
 /obj/effect/decal/remains/ribcage{
 	color = "#803327"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "vS" = (
 /obj/effect/floor_decal/asteroid{
@@ -2676,10 +2537,10 @@
 	},
 /area/sector/driftingplanet/field)
 "ww" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -2693,7 +2554,7 @@
 /area/sector/driftingplanet/factory)
 "wE" = (
 /obj/structure/salvageable/titan_wreck/titan,
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "wH" = (
 /obj/effect/floor_decal/rust,
@@ -2707,7 +2568,7 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/buildings)
 "wM" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 10
 	},
 /turf/simulated/floor/road{
@@ -2735,18 +2596,6 @@
 /obj/effect/floor_decal/rust,
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/factory)
-"wT" = (
-/obj/effect/floor_decal/rust,
-/mob/living/simple_mob/construct/nuclear/charred{
-	iff_factions = "mercenary"
-	},
-/obj/structure/bed/chair/bay/chair/padded/red/smallnest{
-	color = "#803327";
-	name = "Strange seat";
-	desc = "A strange seat, use a long time ago."
-	},
-/turf/simulated/floor/plating,
-/area/sector/driftingplanet/buildings)
 "wU" = (
 /obj/item/digestion_remains,
 /turf/simulated/floor/road{
@@ -2754,10 +2603,8 @@
 	},
 /area/sector/driftingplanet/field)
 "wV" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting,
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -2790,7 +2637,7 @@
 	},
 /area/sector/driftingplanet/factory)
 "xm" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 10
 	},
 /obj/structure/girder/reinforced/rusted,
@@ -2802,10 +2649,10 @@
 /turf/simulated/wall/rust/bigwall,
 /area/sector/driftingplanet/field)
 "xq" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "xr" = (
 /obj/structure/shuttle/engine/heater,
@@ -2813,7 +2660,7 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/sector/driftingplanet/field)
 "xu" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -2836,7 +2683,7 @@
 	},
 /area/sector/driftingplanet/field)
 "xD" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/road{
@@ -2848,10 +2695,10 @@
 	icon_state = "hole";
 	layer = 2
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/factory)
 "xH" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 9
 	},
 /turf/simulated/floor/road{
@@ -2859,16 +2706,14 @@
 	},
 /area/sector/driftingplanet/field)
 "xJ" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting,
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/outdoors/mud/outdoors,
 /area/sector/driftingplanet/field)
 "xO" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/road{
@@ -2876,10 +2721,8 @@
 	},
 /area/sector/driftingplanet/field)
 "xQ" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting,
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/road{
@@ -2922,7 +2765,7 @@
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/factory)
 "yh" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -2936,18 +2779,16 @@
 	},
 /area/sector/driftingplanet/field)
 "ym" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "verticaloutermain2"
 	},
 /area/sector/driftingplanet/field)
 "yr" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/road{
@@ -2979,13 +2820,13 @@
 /area/sector/driftingplanet/arena)
 "yE" = (
 /obj/structure/railing,
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/outdoors/mud/outdoors,
 /area/sector/driftingplanet/field)
 "yI" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /obj/structure/flora/tree/dead/dry{
@@ -3006,7 +2847,7 @@
 /turf/simulated/floor/outdoors/mud/indoors,
 /area/sector/driftingplanet/cave/arena)
 "zd" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 5
 	},
 /turf/simulated/floor/road{
@@ -3116,7 +2957,7 @@
 /obj/structure/flora/tree/dead/dry{
 	icon_state = "deadtree_6"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "As" = (
 /obj/machinery/power/rtg/fake_gen{
@@ -3142,7 +2983,7 @@
 /area/sector/driftingplanet/buildings)
 "AI" = (
 /obj/effect/floor_decal/asteroid,
-/obj/effect/floor_decal/ash_edge,
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "reno-middle"
 	},
@@ -3174,10 +3015,8 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/sector/driftingplanet/field)
 "AQ" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting,
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/road{
@@ -3203,7 +3042,7 @@
 /turf/simulated/floor/tiled/techmaint,
 /area/sector/driftingplanet/field)
 "Bl" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 9
 	},
 /turf/simulated/floor/road{
@@ -3211,12 +3050,8 @@
 	},
 /area/sector/driftingplanet/field)
 "Bn" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
+/obj/effect/floor_decal/ash_edge/drifting,
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "verticaloutermain1"
 	},
@@ -3226,24 +3061,16 @@
 /obj/effect/floor_decal/rust,
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/field)
-"Bx" = (
-/mob/living/simple_mob/construct/nuclear/charred{
-	iff_factions = "mercenary"
-	},
-/turf/simulated/floor/road{
-	icon_state = "reno-middle"
-	},
-/area/sector/driftingplanet/factory)
 "By" = (
 /turf/simulated/floor/road{
 	icon_state = "outerborder - W"
 	},
 /area/sector/driftingplanet/factory)
 "Bz" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
-/obj/effect/floor_decal/ash_edge,
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "reno_sidewalk"
 	},
@@ -3277,12 +3104,6 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/sector/driftingplanet/arena)
-"BT" = (
-/mob/living/simple_mob/construct/nuclear/charred{
-	iff_factions = "mercenary"
-	},
-/turf/simulated/floor/tiled/kafel_full/yellow,
-/area/sector/driftingplanet/factory)
 "BU" = (
 /obj/effect/floor_decal/asteroid{
 	icon_state = "asteroid3"
@@ -3296,10 +3117,10 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/field)
 "BZ" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
-/obj/effect/floor_decal/ash_edge,
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "verticaloutermain1"
 	},
@@ -3361,7 +3182,7 @@
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/buildings)
 "CL" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -3369,19 +3190,11 @@
 	},
 /area/sector/driftingplanet/factory)
 "CO" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 6
 	},
 /turf/simulated/floor/road{
 	icon_state = "reno_2"
-	},
-/area/sector/driftingplanet/field)
-"CQ" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
-/turf/simulated/floor/road{
-	icon_state = "reno_sidewalk"
 	},
 /area/sector/driftingplanet/field)
 "CT" = (
@@ -3391,18 +3204,8 @@
 	},
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/factory)
-"CV" = (
-/mob/living/simple_mob/construct/nuclear/charred{
-	iff_factions = "mercenary"
-	},
-/turf/simulated/floor/road{
-	icon_state = "verticaloutermain2"
-	},
-/area/sector/driftingplanet/field)
 "CX" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "verticalrightborderright2"
 	},
@@ -3514,13 +3317,6 @@
 	},
 /turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
-"Ee" = (
-/obj/effect/floor_decal/ash_edge,
-/obj/effect/floor_decal/ash_edge{
-	dir = 8
-	},
-/turf/simulated/floor/outdoors/mud/outdoors,
-/area/sector/driftingplanet/field)
 "Eg" = (
 /obj/effect/floor_decal/rust,
 /obj/structure/table/rack/shelf/steel{
@@ -3536,10 +3332,8 @@
 	},
 /area/sector/driftingplanet/field)
 "Et" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting,
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -3547,7 +3341,7 @@
 	},
 /area/sector/driftingplanet/field)
 "Ey" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -3561,10 +3355,10 @@
 	},
 /area/sector/driftingplanet/field)
 "EE" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
-/obj/effect/floor_decal/ash_edge,
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "verticaloutermain2"
 	},
@@ -3598,20 +3392,14 @@
 	icon_state = "verticaloutermain2"
 	},
 /area/sector/driftingplanet/field)
-"EX" = (
-/obj/effect/floor_decal/ash_edge,
-/turf/simulated/floor/road{
-	icon_state = "reno_2"
-	},
-/area/sector/driftingplanet/field)
 "EZ" = (
 /turf/simulated/wall/solidrock,
 /area/sector/driftingplanet/field)
 "Fa" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -3643,7 +3431,7 @@
 	},
 /area/sector/driftingplanet/field)
 "Fq" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 10
 	},
 /turf/simulated/floor/road{
@@ -3651,7 +3439,7 @@
 	},
 /area/sector/driftingplanet/factory)
 "Fr" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 6
 	},
 /turf/simulated/floor/road{
@@ -3694,7 +3482,7 @@
 /area/sector/driftingplanet/field)
 "FM" = (
 /obj/structure/loot_pile/vce/building,
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/factory)
 "FN" = (
 /obj/structure/salvageable/computer_os{
@@ -3704,7 +3492,7 @@
 /turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "FR" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/road{
@@ -3724,10 +3512,6 @@
 "FW" = (
 /obj/random/multiple/large_corp_crate,
 /turf/simulated/floor/tiled/techfloor,
-/area/sector/driftingplanet/field)
-"Gg" = (
-/obj/effect/floor_decal/ash_edge,
-/turf/simulated/floor/outdoors/mud/outdoors,
 /area/sector/driftingplanet/field)
 "Gj" = (
 /obj/overmap/entity/visitable/sector/driftingplanet,
@@ -3776,7 +3560,7 @@
 /obj/effect/floor_decal/asteroid{
 	icon_state = "asteroid5"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "GQ" = (
 /turf/simulated/floor/outdoors/mud/indoors,
@@ -3789,7 +3573,7 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/buildings)
 "GV" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/outdoors/mud/outdoors,
@@ -3837,13 +3621,13 @@
 /obj/structure/flora/tree/dead/dry{
 	icon_state = "deadtree_5"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "Hm" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/road{
@@ -3864,7 +3648,7 @@
 /obj/effect/floor_decal/asteroid{
 	icon_state = "asteroid7"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "Ht" = (
 /obj/effect/floor_decal/rust,
@@ -3872,7 +3656,7 @@
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/buildings)
 "Hv" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -3900,13 +3684,6 @@
 	},
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/arena)
-"HO" = (
-/obj/effect/floor_decal/rust,
-/mob/living/simple_mob/construct/nuclear/charred{
-	iff_factions = "mercenary"
-	},
-/turf/simulated/floor/tiled/kafel_full/yellow,
-/area/sector/driftingplanet/factory)
 "HR" = (
 /obj/effect/floor_decal/rust,
 /obj/machinery/door/blast/regular/open{
@@ -3935,10 +3712,10 @@
 	},
 /area/sector/driftingplanet/field)
 "HY" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/outdoors/mud/outdoors,
@@ -3966,7 +3743,7 @@
 /obj/effect/floor_decal/asteroid{
 	icon_state = "asteroid4"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "Ic" = (
 /obj/effect/floor_decal/rust,
@@ -4004,15 +3781,8 @@
 /obj/effect/floor_decal/rust,
 /turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
-"Io" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 4
-	},
-/obj/effect/floor_decal/ash_edge,
-/turf/simulated/floor/outdoors/mud/outdoors,
-/area/sector/driftingplanet/field)
 "Ip" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -4048,7 +3818,7 @@
 /obj/effect/floor_decal/asteroid{
 	icon_state = "asteroid7"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "IB" = (
 /obj/structure/railing{
@@ -4067,13 +3837,6 @@
 	},
 /turf/simulated/floor/outdoors/mud/indoors,
 /area/sector/driftingplanet/cave)
-"IK" = (
-/obj/effect/floor_decal/rust,
-/mob/living/simple_mob/construct/nuclear/charred{
-	iff_factions = "mercenary"
-	},
-/turf/simulated/floor/plating/rust,
-/area/sector/driftingplanet/factory)
 "IQ" = (
 /obj/machinery/shipsensors{
 	dir = 1
@@ -4081,9 +3844,7 @@
 /turf/simulated/floor/airless,
 /area/sector/driftingplanet/field)
 "IS" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "outerborder - S"
 	},
@@ -4154,7 +3915,7 @@
 /turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "Js" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 6
 	},
 /turf/simulated/floor/road{
@@ -4165,10 +3926,10 @@
 /obj/structure/flora/tree/dead/dry{
 	icon_state = "deadtree_6"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "JB" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -4176,7 +3937,7 @@
 	},
 /area/sector/driftingplanet/field)
 "JG" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 9
 	},
 /turf/simulated/floor/road{
@@ -4184,10 +3945,8 @@
 	},
 /area/sector/driftingplanet/field)
 "JH" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting,
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -4221,11 +3980,11 @@
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/factory)
 "Km" = (
-/obj/effect/floor_decal/ash_edge,
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting,
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/road{
@@ -4254,7 +4013,7 @@
 /turf/simulated/wall/rshull,
 /area/sector/driftingplanet/field)
 "KJ" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 9
 	},
 /turf/simulated/floor/road{
@@ -4263,7 +4022,7 @@
 /area/sector/driftingplanet/field)
 "KS" = (
 /obj/effect/floor_decal/asteroid,
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/outdoors/mud/outdoors,
@@ -4274,7 +4033,7 @@
 /turf/simulated/floor/tiled/techfloor/monogrid,
 /area/sector/driftingplanet/factory)
 "KU" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/road{
@@ -4282,10 +4041,10 @@
 	},
 /area/sector/driftingplanet/field)
 "KX" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -4313,10 +4072,10 @@
 /turf/simulated/floor/outdoors/mud/outdoors,
 /area/sector/driftingplanet/field)
 "Lo" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/road{
@@ -4355,7 +4114,7 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/sector/driftingplanet/field)
 "LL" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 9
 	},
 /turf/simulated/floor/road{
@@ -4363,7 +4122,7 @@
 	},
 /area/sector/driftingplanet/field)
 "LM" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 6
 	},
 /turf/simulated/floor/road{
@@ -4371,28 +4130,20 @@
 	},
 /area/sector/driftingplanet/field)
 "LN" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 10
 	},
 /turf/simulated/floor/road{
 	icon_state = "verticalrightborderright2"
 	},
 /area/sector/driftingplanet/field)
-"LQ" = (
-/obj/effect/floor_decal/rust,
-/obj/effect/floor_decal/rust,
-/mob/living/simple_mob/construct/nuclear/charred{
-	iff_factions = "mercenary"
-	},
-/turf/simulated/floor/plating,
-/area/sector/driftingplanet/buildings)
 "LU" = (
 /turf/simulated/wall/rust{
 	opacity = 0
 	},
 /area/sector/driftingplanet/field)
 "LV" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/road{
@@ -4444,7 +4195,7 @@
 /obj/structure/flora/tree/dead/dry{
 	icon_state = "deadtree_3"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "MJ" = (
 /obj/effect/floor_decal/rust,
@@ -4458,7 +4209,7 @@
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/buildings)
 "MQ" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/road{
@@ -4482,7 +4233,7 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/sector/driftingplanet/field)
 "Ne" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/road{
@@ -4540,20 +4291,16 @@
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/arena)
 "NB" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "verticaloutermain1"
 	},
 /area/sector/driftingplanet/field)
 "NE" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "horizontaltopbordertop2"
 	},
@@ -4592,7 +4339,7 @@
 /obj/structure/flora/tree/dead/dry{
 	icon_state = "tree_stump"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "NQ" = (
 /obj/structure/event/prop/jarshelf{
@@ -4629,7 +4376,7 @@
 /turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "Oi" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 10
 	},
 /turf/simulated/floor/road{
@@ -4655,10 +4402,10 @@
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/arena)
 "Oz" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/road{
@@ -4700,7 +4447,7 @@
 /area/sector/driftingplanet/field)
 "OH" = (
 /mob/living/simple_mob/mechanical/mecha/combat/titan/gun,
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "OJ" = (
 /obj/structure/railing{
@@ -4728,12 +4475,6 @@
 	icon_state = "horizontaloutermain1"
 	},
 /area/sector/driftingplanet/field)
-"OV" = (
-/obj/effect/floor_decal/ash_edge,
-/turf/simulated/floor/road{
-	icon_state = "verticaloutermain1"
-	},
-/area/sector/driftingplanet/field)
 "OX" = (
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/buildings)
@@ -4750,7 +4491,7 @@
 	},
 /area/sector/driftingplanet/factory)
 "Pg" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 9
 	},
 /turf/simulated/floor/road{
@@ -4758,10 +4499,10 @@
 	},
 /area/sector/driftingplanet/field)
 "Pn" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/road{
@@ -4796,7 +4537,7 @@
 "PC" = (
 /obj/structure/girder/reinforced/rusted,
 /obj/effect/floor_decal/rust,
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/buildings)
 "PJ" = (
 /obj/structure/catwalk,
@@ -4825,7 +4566,7 @@
 /area/sector/driftingplanet/factory)
 "PZ" = (
 /obj/structure/salvageable/titan_wreck/gun,
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/outdoors/mud/outdoors,
@@ -4910,7 +4651,7 @@
 	icon_state = "damaged";
 	layer = 2
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "Rb" = (
 /obj/structure/girder/reinforced/rusted,
@@ -4956,7 +4697,7 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/field)
 "Rq" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/road{
@@ -4968,7 +4709,7 @@
 	color = "#803327";
 	id = "driftingarena2"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/arena)
 "RP" = (
 /turf/simulated/floor/outdoors/mud/indoors,
@@ -4990,7 +4731,7 @@
 	},
 /area/sector/driftingplanet/field)
 "Sb" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 10
 	},
 /turf/simulated/floor/road{
@@ -5003,12 +4744,10 @@
 /turf/simulated/floor/tiled/dark,
 /area/sector/driftingplanet/arena)
 "Sl" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "reno_sidewalk2"
 	},
@@ -5034,7 +4773,7 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/factory)
 "SB" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 9
 	},
 /turf/simulated/floor/road{
@@ -5042,10 +4781,8 @@
 	},
 /area/sector/driftingplanet/field)
 "SH" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting,
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -5101,16 +4838,8 @@
 	},
 /turf/simulated/floor/tiled/techmaint,
 /area/sector/driftingplanet/field)
-"Tf" = (
-/mob/living/simple_mob/construct/nuclear/charred{
-	iff_factions = "mercenary"
-	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
-/area/sector/driftingplanet/field)
 "Ti" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "reno_inner_sidewalk"
 	},
@@ -5124,10 +4853,10 @@
 	},
 /area/sector/driftingplanet/field)
 "To" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/road{
@@ -5143,11 +4872,11 @@
 	icon_state = "damaged_1";
 	layer = 2
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "TI" = (
-/obj/effect/floor_decal/ash_edge,
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting,
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -5199,7 +4928,7 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/buildings)
 "Uj" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/road{
@@ -5212,7 +4941,7 @@
 	},
 /area/sector/driftingplanet/field)
 "Uv" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 10
 	},
 /turf/simulated/floor/road{
@@ -5242,7 +4971,7 @@
 /area/sector/driftingplanet/field)
 "UF" = (
 /obj/structure/vce/silo,
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/factory)
 "UH" = (
 /obj/effect/floor_decal/rust,
@@ -5280,7 +5009,7 @@
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/factory)
 "Vf" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 10
 	},
 /turf/simulated/floor/road{
@@ -5288,7 +5017,7 @@
 	},
 /area/sector/driftingplanet/field)
 "Vg" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/outdoors/mud/outdoors,
@@ -5299,23 +5028,14 @@
 /area/sector/driftingplanet/buildings)
 "Vm" = (
 /obj/structure/girder/reinforced/rusted/red,
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
-/area/sector/driftingplanet/field)
-"Vo" = (
-/obj/effect/floor_decal/ash_edge,
-/mob/living/simple_mob/construct/nuclear/charred{
-	iff_factions = "mercenary"
-	},
-/turf/simulated/floor/road{
-	icon_state = "horizontaltopbordertop0"
-	},
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "Vr" = (
 /obj/effect/floor_decal/asteroid,
 /obj/effect/floor_decal/asteroid{
 	icon_state = "asteroid5"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "Vt" = (
 /obj/structure/salvageable/console_broken_os{
@@ -5325,25 +5045,23 @@
 /area/sector/driftingplanet/factory)
 "Vv" = (
 /obj/structure/vce/silo/broken,
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/factory)
 "VD" = (
-/obj/effect/floor_decal/ash_edge,
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "reno_sidewalk"
 	},
 /area/sector/driftingplanet/field)
 "VH" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "horizontaltopbordertop2"
 	},
 /area/sector/driftingplanet/field)
 "VK" = (
 /obj/structure/railing,
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "VM" = (
 /turf/simulated/floor/outdoors/mud/outdoors,
@@ -5358,7 +5076,7 @@
 /turf/simulated/floor/plating/indoors,
 /area/sector/driftingplanet/factory)
 "VR" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 9
 	},
 /turf/simulated/floor/road{
@@ -5390,7 +5108,7 @@
 /obj/structure/flora/tree/dead/dry{
 	icon_state = "deadtree_3"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "Wa" = (
 /obj/structure/salvageable/server_os,
@@ -5412,7 +5130,7 @@
 /turf/simulated/floor/tiled/techmaint,
 /area/sector/driftingplanet/field)
 "Wk" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/road{
@@ -5420,7 +5138,7 @@
 	},
 /area/sector/driftingplanet/field)
 "Wm" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 6
 	},
 /obj/structure/salvageable/titan_wreck/gun{
@@ -5458,7 +5176,7 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/sector/driftingplanet/field)
 "Wx" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/road{
@@ -5472,10 +5190,10 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/factory)
 "WC" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -5497,7 +5215,7 @@
 	},
 /area/sector/driftingplanet/field)
 "WK" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 9
 	},
 /turf/simulated/floor/outdoors/mud/outdoors,
@@ -5515,7 +5233,7 @@
 	},
 /area/sector/driftingplanet/field)
 "WT" = (
-/obj/effect/floor_decal/ash_edge,
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "horizontaloutermain1"
 	},
@@ -5529,10 +5247,10 @@
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/factory)
 "WV" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/road{
@@ -5548,14 +5266,6 @@
 	},
 /turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
-"WY" = (
-/obj/effect/floor_decal/rust,
-/obj/structure/railing,
-/mob/living/simple_mob/construct/nuclear/charred{
-	iff_factions = "mercenary"
-	},
-/turf/simulated/floor/plating,
-/area/sector/driftingplanet/field)
 "Xb" = (
 /obj/structure/loot_pile/vce/building{
 	icon_state = "damaged";
@@ -5638,10 +5348,10 @@
 	},
 /area/sector/driftingplanet/field)
 "XR" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/road{
@@ -5656,10 +5366,8 @@
 /turf/simulated/floor/plating,
 /area/sector/driftingplanet/buildings)
 "XZ" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting,
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/road{
@@ -5745,7 +5453,7 @@
 /turf/simulated/floor/plating/rust,
 /area/sector/driftingplanet/field)
 "YC" = (
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/arena)
 "YG" = (
 /obj/effect/floor_decal/rust,
@@ -5755,7 +5463,7 @@
 /turf/simulated/floor/plating/indoors,
 /area/sector/driftingplanet/factory)
 "YL" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
 /turf/simulated/floor/road{
@@ -5767,7 +5475,7 @@
 /turf/simulated/floor/tiled/kafel_full/yellow,
 /area/sector/driftingplanet/arena)
 "YN" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/road{
@@ -5775,26 +5483,22 @@
 	},
 /area/sector/driftingplanet/field)
 "YO" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "horizontalbottomborderbottom2"
 	},
 /area/sector/driftingplanet/factory)
 "YW" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 1
 	},
 /turf/simulated/floor/outdoors/mud/outdoors,
 /area/sector/driftingplanet/field)
 "YX" = (
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 8
 	},
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "verticaloutermain2"
 	},
@@ -5845,7 +5549,7 @@
 	icon_state = "asteroid5"
 	},
 /obj/structure/girder/reinforced/rusted,
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "Zo" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -5857,10 +5561,8 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/sector/driftingplanet/field)
 "Zp" = (
-/obj/effect/floor_decal/ash_edge{
-	dir = 2
-	},
-/obj/effect/floor_decal/ash_edge{
+/obj/effect/floor_decal/ash_edge/drifting,
+/obj/effect/floor_decal/ash_edge/drifting{
 	dir = 4
 	},
 /turf/simulated/floor/road{
@@ -5890,12 +5592,6 @@
 	icon_state = "reno-middle"
 	},
 /area/sector/driftingplanet/field)
-"ZA" = (
-/obj/effect/floor_decal/ash_edge,
-/turf/simulated/floor/road{
-	icon_state = "reno-middle"
-	},
-/area/sector/driftingplanet/field)
 "ZC" = (
 /obj/structure/catwalk,
 /obj/structure/railing,
@@ -5912,11 +5608,11 @@
 /area/sector/driftingplanet/field)
 "ZF" = (
 /obj/structure/vce/silo,
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "ZH" = (
-/obj/effect/floor_decal/ash_edge,
-/obj/effect/floor_decal/ash_edge,
+/obj/effect/floor_decal/ash_edge/drifting,
+/obj/effect/floor_decal/ash_edge/drifting,
 /turf/simulated/floor/road{
 	icon_state = "reno-middle"
 	},
@@ -5939,7 +5635,7 @@
 /obj/structure/flora/tree/dead/dry{
 	icon_state = "deadtree_6"
 	},
-/turf/simulated/floor/outdoors/ash_sand/outdoors,
+/turf/simulated/floor/outdoors/ash_drifting,
 /area/sector/driftingplanet/field)
 "ZW" = (
 /obj/structure/table/steel{
@@ -6443,7 +6139,7 @@ lV
 lV
 iu
 iu
-Tf
+iu
 iu
 iu
 Ju
@@ -7211,7 +6907,7 @@ iu
 iu
 Ju
 iu
-Tf
+iu
 iu
 iu
 iu
@@ -7432,7 +7128,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 GV
 GV
 GV
@@ -7579,10 +7275,10 @@ iu
 iu
 iu
 iu
-Tf
 iu
 iu
-Tf
+iu
+iu
 iu
 iu
 iu
@@ -7625,7 +7321,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 cj
 VM
 VM
@@ -7818,7 +7514,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 cj
 VM
 WK
@@ -7988,7 +7684,7 @@ iu
 iu
 iu
 Ju
-Tf
+iu
 iu
 iu
 iu
@@ -8011,7 +7707,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 cj
 VM
 dJ
@@ -8022,7 +7718,7 @@ pt
 pt
 ls
 iu
-Ee
+xJ
 VM
 VM
 YW
@@ -8205,7 +7901,7 @@ iu
 iu
 iu
 iu
-Ee
+xJ
 Vg
 Vg
 AL
@@ -8217,7 +7913,7 @@ LU
 HY
 iu
 iu
-Gg
+cB
 VM
 YW
 iu
@@ -8358,7 +8054,7 @@ iu
 iu
 nD
 iu
-Tf
+iu
 iu
 Ju
 iu
@@ -8411,7 +8107,7 @@ pt
 nn
 HY
 iu
-Gg
+cB
 VM
 YW
 iu
@@ -8605,7 +8301,7 @@ pt
 VM
 nn
 HY
-Gg
+cB
 VM
 nn
 HY
@@ -8799,7 +8495,7 @@ LU
 Vg
 he
 YW
-Ee
+xJ
 he
 VM
 KS
@@ -8991,10 +8687,10 @@ pt
 pt
 pt
 iu
-sm
+vi
 fA
 iu
-Gg
+cB
 VM
 YW
 iu
@@ -9188,7 +8884,7 @@ iu
 iu
 iu
 iu
-Ee
+xJ
 he
 YW
 iu
@@ -9352,7 +9048,7 @@ iu
 gH
 iu
 iu
-Tf
+iu
 iu
 iu
 iu
@@ -9383,7 +9079,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 YW
 iu
 iu
@@ -9576,7 +9272,7 @@ iu
 iu
 iu
 iu
-pc
+fS
 cj
 YW
 iu
@@ -9770,7 +9466,7 @@ iu
 iu
 iu
 iu
-Ee
+xJ
 he
 nn
 HY
@@ -9965,7 +9661,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 YW
 iu
@@ -10159,7 +9855,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 YW
 iu
@@ -10353,7 +10049,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 YW
 iu
@@ -10547,7 +10243,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 YW
 iu
@@ -10741,7 +10437,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 nn
 HY
@@ -10935,7 +10631,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 VM
 YW
@@ -11129,7 +10825,7 @@ iu
 iu
 iu
 iu
-Ee
+xJ
 he
 VM
 YW
@@ -11324,7 +11020,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 YW
 iu
@@ -11518,7 +11214,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 YW
 iu
@@ -11712,7 +11408,7 @@ iu
 IA
 iu
 iu
-Ee
+xJ
 he
 YW
 iu
@@ -11907,7 +11603,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 nn
 HY
 iu
@@ -12061,7 +11757,7 @@ iu
 iu
 iu
 iu
-Tf
+iu
 iu
 iu
 iu
@@ -12101,7 +11797,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 YW
 iu
@@ -12295,7 +11991,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 YW
 iu
@@ -12457,7 +12153,7 @@ iu
 iu
 iu
 iu
-Tf
+iu
 iu
 pz
 iu
@@ -12489,7 +12185,7 @@ iu
 aT
 iu
 iu
-Gg
+cB
 VM
 YW
 iu
@@ -12682,7 +12378,7 @@ iu
 iu
 iu
 iu
-pc
+fS
 cj
 VM
 YW
@@ -12876,7 +12572,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 VM
 YW
@@ -13070,7 +12766,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 VM
 YW
@@ -13264,7 +12960,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 VM
 YW
@@ -13458,7 +13154,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 VM
 YW
@@ -13505,7 +13201,7 @@ kM
 Pv
 ZP
 iu
-Tf
+iu
 eR
 or
 WO
@@ -13652,7 +13348,7 @@ nD
 iu
 iu
 iu
-Gg
+cB
 VM
 WK
 aU
@@ -13845,7 +13541,7 @@ iu
 iu
 iu
 iu
-pc
+fS
 cj
 VM
 YW
@@ -14039,7 +13735,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 WK
 fA
@@ -14093,7 +13789,7 @@ or
 WO
 VM
 gR
-bQ
+qh
 qh
 kE
 iu
@@ -14233,7 +13929,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 YW
 iu
@@ -14426,7 +14122,7 @@ iu
 iu
 iu
 iu
-pc
+fS
 cj
 VM
 YW
@@ -14620,7 +14316,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 VM
 YW
@@ -14814,7 +14510,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 VM
 YW
@@ -15008,7 +14704,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 VM
 YW
@@ -15202,7 +14898,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 VM
 YW
@@ -15396,7 +15092,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 VM
 YW
@@ -15590,7 +15286,7 @@ lz
 iu
 iu
 iu
-Gg
+cB
 VM
 WK
 fA
@@ -15784,7 +15480,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 YW
 iu
@@ -15978,7 +15674,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 nn
 HY
@@ -16028,13 +15724,13 @@ ZP
 ZP
 iu
 iu
-Vo
+eR
 or
 WO
 rK
 gR
 qh
-bQ
+qh
 kE
 iu
 iu
@@ -16172,7 +15868,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 VM
 YW
@@ -16366,7 +16062,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 VM
 YW
@@ -16534,7 +16230,7 @@ iu
 pz
 iu
 iu
-Tf
+iu
 iu
 iu
 iu
@@ -16560,7 +16256,7 @@ iu
 iu
 gH
 iu
-Gg
+cB
 VM
 VM
 YW
@@ -16724,7 +16420,7 @@ iu
 iu
 iu
 iu
-Tf
+iu
 iu
 iu
 Ju
@@ -16754,7 +16450,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 VM
 YW
@@ -16948,7 +16644,7 @@ iu
 iu
 iu
 iu
-Ee
+xJ
 he
 VM
 YW
@@ -17143,7 +16839,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 YW
 iu
@@ -17337,7 +17033,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 YW
 iu
@@ -17531,7 +17227,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 nn
 HY
@@ -17725,7 +17421,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 VM
 YW
@@ -17919,7 +17615,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 VM
 YW
@@ -18113,7 +17809,7 @@ iu
 iu
 aT
 iu
-Gg
+cB
 VM
 VM
 YW
@@ -18307,7 +18003,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 VM
 KS
@@ -18392,7 +18088,7 @@ iu
 iu
 iu
 iu
-tP
+EE
 Wx
 Wx
 nl
@@ -18501,7 +18197,7 @@ iu
 iu
 iu
 iu
-Ee
+xJ
 he
 VM
 nn
@@ -18584,7 +18280,7 @@ iu
 iu
 iu
 iu
-tP
+EE
 Wx
 ry
 DD
@@ -18592,7 +18288,7 @@ DD
 sl
 iu
 iu
-tP
+EE
 Wx
 Wx
 Wx
@@ -18696,7 +18392,7 @@ iK
 iu
 iu
 iu
-Ee
+xJ
 he
 VM
 YW
@@ -18773,7 +18469,7 @@ iu
 iu
 iu
 iu
-tP
+EE
 Wx
 Wx
 Wx
@@ -18891,7 +18587,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 YW
 iu
@@ -18965,7 +18661,7 @@ iu
 iu
 iu
 iu
-tP
+EE
 Wx
 ry
 DD
@@ -19085,7 +18781,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 YW
 iu
@@ -19279,7 +18975,7 @@ iu
 iu
 iu
 iu
-Ee
+xJ
 he
 nn
 HY
@@ -19351,7 +19047,7 @@ iu
 iu
 iu
 iu
-tP
+EE
 Wx
 ry
 DD
@@ -19474,7 +19170,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 YW
 iu
@@ -19543,7 +19239,7 @@ iu
 iu
 iu
 iu
-tP
+EE
 Wx
 ry
 DD
@@ -19668,7 +19364,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 YW
 iu
@@ -19736,7 +19432,7 @@ iu
 iu
 iu
 iu
-tP
+EE
 ry
 DD
 DD
@@ -19929,7 +19625,7 @@ iu
 iu
 iu
 iu
-tP
+EE
 ry
 DD
 DD
@@ -21398,7 +21094,7 @@ iu
 iu
 iu
 iu
-iI
+ny
 rZ
 Kq
 Kq
@@ -21790,7 +21486,7 @@ iu
 iu
 iu
 iu
-CQ
+VD
 pn
 pn
 ZE
@@ -22469,7 +22165,7 @@ Jj
 OX
 OX
 aM
-tw
+aM
 aM
 Jj
 AJ
@@ -22578,7 +22274,7 @@ iu
 iu
 iu
 iu
-EX
+rX
 WO
 WO
 rK
@@ -22772,7 +22468,7 @@ iu
 iu
 iu
 iu
-EX
+rX
 WO
 WO
 rK
@@ -22966,7 +22662,7 @@ iu
 iu
 iu
 iu
-EX
+rX
 WO
 WO
 rK
@@ -23160,7 +22856,7 @@ iu
 iu
 iu
 iu
-EX
+rX
 WO
 WO
 Ne
@@ -23354,7 +23050,7 @@ iu
 iu
 iu
 iu
-EX
+rX
 WO
 WO
 Uj
@@ -23363,7 +23059,7 @@ iu
 PZ
 GV
 iu
-aF
+mT
 Uo
 Uo
 Uo
@@ -23548,7 +23244,7 @@ iu
 iu
 iu
 iu
-EX
+rX
 WO
 WO
 Uj
@@ -23742,7 +23438,7 @@ iu
 iu
 iu
 iu
-EX
+rX
 WO
 WO
 Ne
@@ -23827,7 +23523,7 @@ Jj
 nB
 aM
 aM
-tw
+aM
 bf
 Jj
 AJ
@@ -23904,7 +23600,7 @@ iu
 MH
 iu
 iu
-Tf
+iu
 iu
 iu
 iu
@@ -23936,7 +23632,7 @@ iu
 iu
 eP
 iu
-EX
+rX
 WO
 WO
 Ne
@@ -24287,7 +23983,7 @@ iu
 iu
 iu
 iu
-Tf
+iu
 iu
 iu
 iu
@@ -24518,7 +24214,7 @@ iu
 iu
 iu
 iu
-EX
+rX
 WO
 WO
 Ne
@@ -24601,7 +24297,7 @@ iu
 iu
 Jj
 jt
-kh
+OX
 OX
 aM
 OX
@@ -24659,7 +24355,7 @@ DD
 DD
 DD
 DD
-CV
+DD
 DD
 DD
 DD
@@ -24712,7 +24408,7 @@ iu
 iu
 iu
 iu
-EX
+rX
 WO
 WO
 Ne
@@ -24906,7 +24602,7 @@ iu
 iu
 iu
 iu
-EX
+rX
 WO
 WO
 Uj
@@ -25100,7 +24796,7 @@ gH
 iu
 iu
 iu
-EX
+rX
 WO
 WO
 Uj
@@ -25294,7 +24990,7 @@ iu
 iu
 iu
 iu
-EX
+rX
 WO
 WO
 Ne
@@ -25317,7 +25013,7 @@ iu
 iu
 iu
 iu
-OV
+NB
 hT
 or
 WO
@@ -25488,7 +25184,7 @@ iu
 iu
 TP
 iu
-EX
+rX
 WO
 WO
 Ne
@@ -25511,7 +25207,7 @@ iu
 iu
 iu
 QY
-OV
+NB
 AJ
 or
 WO
@@ -25640,7 +25336,7 @@ iu
 iu
 iu
 iu
-Tf
+iu
 iu
 iu
 iu
@@ -25682,7 +25378,7 @@ iu
 iu
 iu
 iu
-EX
+rX
 WO
 WO
 Ne
@@ -25705,7 +25401,7 @@ iu
 iu
 iu
 iu
-OV
+NB
 AJ
 or
 WO
@@ -25899,7 +25595,7 @@ iu
 iu
 iu
 iu
-OV
+NB
 AJ
 or
 WO
@@ -26008,7 +25704,7 @@ VM
 DD
 DD
 DD
-CV
+DD
 DD
 DD
 DD
@@ -26093,7 +25789,7 @@ iu
 iu
 iu
 iu
-OV
+NB
 AJ
 or
 WO
@@ -26287,7 +25983,7 @@ IA
 iu
 iu
 iu
-OV
+NB
 AJ
 or
 WO
@@ -26459,7 +26155,7 @@ iu
 iu
 iu
 iu
-ZA
+sE
 WO
 Uj
 Uo
@@ -26623,7 +26319,7 @@ iu
 iu
 iu
 iu
-Tf
+iu
 iu
 iu
 iu
@@ -26653,7 +26349,7 @@ pz
 iu
 iu
 iu
-ZA
+sE
 WO
 Uj
 pn
@@ -26847,7 +26543,7 @@ iu
 iu
 iu
 iu
-ZA
+sE
 WO
 Ne
 iu
@@ -26869,7 +26565,7 @@ kR
 iu
 iu
 iu
-OV
+NB
 hT
 or
 WO
@@ -27041,7 +26737,7 @@ iu
 QY
 iu
 iu
-ZA
+sE
 WO
 Ne
 iu
@@ -27063,7 +26759,7 @@ UN
 iu
 iu
 QY
-OV
+NB
 AJ
 or
 WO
@@ -27194,11 +26890,11 @@ iu
 iu
 iu
 iu
-Tf
 iu
 iu
 iu
-Tf
+iu
+iu
 iu
 iu
 iu
@@ -27257,7 +26953,7 @@ UN
 iu
 iu
 iu
-OV
+NB
 AJ
 or
 WO
@@ -27326,7 +27022,7 @@ hj
 dy
 ZN
 ZN
-Bx
+ZN
 cG
 hj
 zj
@@ -27429,7 +27125,7 @@ iu
 iu
 iu
 iu
-ZA
+sE
 WO
 Ne
 iu
@@ -27451,7 +27147,7 @@ iu
 iu
 iu
 iu
-OV
+NB
 AJ
 or
 WO
@@ -27623,7 +27319,7 @@ iu
 iu
 iu
 iu
-ZA
+sE
 WO
 Ne
 iu
@@ -27645,7 +27341,7 @@ iu
 iu
 iu
 iu
-OV
+NB
 AJ
 or
 WO
@@ -27817,7 +27513,7 @@ iu
 iu
 iu
 iu
-ZA
+sE
 WO
 Ne
 iu
@@ -27839,7 +27535,7 @@ iu
 iu
 iu
 iu
-OV
+NB
 Cs
 or
 WO
@@ -28011,7 +27707,7 @@ iu
 jT
 iu
 iu
-ZA
+sE
 WO
 Uj
 iu
@@ -28176,7 +27872,7 @@ iu
 iu
 iu
 iu
-Tf
+iu
 iu
 iu
 nD
@@ -28205,7 +27901,7 @@ iu
 iu
 iu
 iu
-ZA
+sE
 WO
 Uj
 iu
@@ -28421,7 +28117,7 @@ iu
 iu
 iu
 iu
-OV
+NB
 hT
 or
 WO
@@ -28592,7 +28288,7 @@ iu
 iu
 Tz
 iu
-iB
+xQ
 LM
 WO
 Ne
@@ -28615,7 +28311,7 @@ iu
 iu
 iu
 Tz
-OV
+NB
 AJ
 or
 WO
@@ -28786,7 +28482,7 @@ iu
 iu
 iu
 nD
-EX
+rX
 WO
 WO
 Ne
@@ -28809,7 +28505,7 @@ iu
 iu
 iu
 iu
-OV
+NB
 AJ
 or
 WO
@@ -28980,7 +28676,7 @@ iu
 iu
 iu
 iu
-EX
+rX
 WO
 WO
 Ne
@@ -29003,7 +28699,7 @@ iu
 iu
 iu
 iu
-OV
+NB
 AJ
 or
 WO
@@ -29070,7 +28766,7 @@ oQ
 oQ
 oQ
 dy
-Bx
+ZN
 ZN
 ZN
 cG
@@ -29174,7 +28870,7 @@ iu
 iu
 iu
 iu
-hG
+Et
 nT
 nT
 KX
@@ -29197,7 +28893,7 @@ iu
 iu
 iu
 iu
-OV
+NB
 AJ
 or
 WO
@@ -29508,7 +29204,7 @@ OS
 OS
 OS
 OS
-IK
+OS
 OS
 OS
 OS
@@ -29586,7 +29282,7 @@ iu
 iu
 iu
 iu
-cK
+NE
 or
 WO
 WO
@@ -29909,7 +29605,7 @@ vY
 OS
 OS
 vY
-oX
+vY
 vY
 OS
 lT
@@ -30350,7 +30046,7 @@ aM
 aM
 aM
 eB
-LQ
+eB
 aM
 aM
 aM
@@ -30360,7 +30056,7 @@ aM
 aM
 Jj
 iu
-ZA
+sE
 WO
 WO
 WO
@@ -30476,7 +30172,7 @@ hj
 lT
 OS
 my
-IK
+OS
 Wt
 vY
 Zj
@@ -30539,7 +30235,7 @@ aM
 WL
 Zf
 aM
-tw
+aM
 aM
 aM
 aM
@@ -30554,7 +30250,7 @@ GS
 aM
 Jj
 iu
-ZA
+sE
 WO
 WO
 WO
@@ -30676,7 +30372,7 @@ OS
 OS
 OS
 vY
-oX
+vY
 OS
 vY
 lT
@@ -30748,7 +30444,7 @@ ay
 aM
 Jj
 iu
-ZA
+sE
 WO
 WO
 WO
@@ -30878,7 +30574,7 @@ vY
 OS
 vY
 vY
-oX
+vY
 vY
 vY
 OS
@@ -30942,7 +30638,7 @@ GS
 aM
 Jj
 aT
-ZA
+sE
 WO
 WO
 WO
@@ -31136,14 +30832,14 @@ GS
 aM
 Jj
 iu
-ZA
+sE
 WO
 WO
 KJ
 pu
 iu
 iu
-ZA
+sE
 WO
 WO
 WO
@@ -31326,11 +31022,11 @@ WL
 aM
 aM
 Zf
-LQ
+eB
 aM
 Jj
 iu
-ZA
+sE
 KJ
 nT
 pu
@@ -31458,7 +31154,7 @@ vY
 vY
 vY
 vY
-IK
+OS
 OS
 OS
 OS
@@ -31524,10 +31220,10 @@ eB
 aM
 Jj
 iu
-ZA
+sE
 Uj
 iu
-Io
+pX
 GV
 gy
 iu
@@ -31720,13 +31416,13 @@ Jj
 iu
 TI
 lU
-Io
+pX
 cj
 pC
 YW
 iu
 iu
-ZA
+sE
 WO
 WO
 WO
@@ -31898,7 +31594,7 @@ Jj
 GS
 GS
 eB
-wT
+qR
 GS
 Jj
 aM
@@ -31914,7 +31610,7 @@ Jj
 iu
 iu
 iu
-Gg
+cB
 VM
 VM
 nn
@@ -31998,7 +31694,7 @@ hj
 hj
 GL
 bZ
-oX
+vY
 vY
 GL
 hj
@@ -32082,7 +31778,7 @@ iu
 jL
 Jj
 mu
-tw
+aM
 ay
 eB
 GS
@@ -32115,7 +31811,7 @@ VM
 nn
 gy
 iu
-ZA
+sE
 WO
 WO
 WO
@@ -32280,7 +31976,7 @@ aM
 GS
 aM
 GS
-tw
+aM
 aM
 Jj
 aM
@@ -32292,7 +31988,7 @@ Jj
 Zf
 aM
 aM
-tw
+aM
 aM
 aM
 Zf
@@ -32666,7 +32362,7 @@ Jj
 zS
 aM
 aM
-tw
+aM
 aM
 aM
 aM
@@ -33262,7 +32958,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 cj
 VM
 VM
@@ -33351,7 +33047,7 @@ nR
 hj
 vY
 bZ
-HO
+bZ
 vY
 De
 bZ
@@ -33453,7 +33149,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 GV
 GV
 cj
@@ -33549,7 +33245,7 @@ bZ
 vY
 hj
 hW
-HO
+bZ
 bZ
 bZ
 BL
@@ -33642,7 +33338,7 @@ pt
 pt
 iu
 iu
-Io
+pX
 GV
 GV
 GV
@@ -34020,7 +33716,7 @@ LU
 LU
 LU
 iu
-Io
+pX
 GV
 GV
 GV
@@ -34405,7 +34101,7 @@ pt
 pt
 pt
 iu
-Io
+pX
 cj
 VM
 VM
@@ -34607,7 +34303,7 @@ VM
 VM
 VM
 Uz
-WY
+Yb
 pt
 pt
 VM
@@ -34785,7 +34481,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 AL
 Mo
 pt
@@ -35144,7 +34840,7 @@ OS
 vY
 OS
 vY
-oX
+vY
 OS
 vY
 WU
@@ -35171,7 +34867,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 cj
 VM
 AL
@@ -35364,7 +35060,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 cj
 VM
 VM
@@ -35556,7 +35252,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 GV
 cj
 VM
@@ -35748,7 +35444,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 GV
 cj
 VM
@@ -35875,7 +35571,7 @@ bZ
 my
 my
 Xm
-HO
+bZ
 vY
 hj
 bZ
@@ -35940,7 +35636,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 GV
 cj
 VM
@@ -36103,7 +35799,7 @@ lT
 xX
 OS
 OS
-IK
+OS
 OS
 OS
 vY
@@ -36131,7 +35827,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 GV
 GV
 cj
@@ -36462,7 +36158,7 @@ bZ
 hj
 oN
 rE
-HO
+bZ
 hj
 hj
 hj
@@ -36901,7 +36597,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 cj
 VM
 VM
@@ -37093,7 +36789,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 GV
 cj
 VM
@@ -37286,7 +36982,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 cj
 VM
 VM
@@ -37479,7 +37175,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 cj
 VM
 VM
@@ -37516,7 +37212,7 @@ VM
 VM
 VM
 VM
-tD
+Uz
 Yb
 pt
 pt
@@ -37672,7 +37368,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 cj
 VM
 VM
@@ -37813,17 +37509,17 @@ nR
 hj
 IV
 hn
-BT
+IV
 hn
 hn
 hn
-ej
+hn
 hn
 Yk
 hj
 hn
 hn
-BT
+IV
 hn
 hn
 IV
@@ -37866,7 +37562,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 VM
 VM
@@ -38060,7 +37756,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 VM
 VM
@@ -38253,7 +37949,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 cj
 VM
 VM
@@ -38399,7 +38095,7 @@ IV
 hn
 IV
 IV
-BT
+IV
 hn
 sX
 hj
@@ -38410,7 +38106,7 @@ hn
 hn
 aY
 hn
-BT
+IV
 sz
 re
 re
@@ -38447,7 +38143,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 VM
 VM
@@ -38640,7 +38336,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 cj
 VM
 VM
@@ -38682,7 +38378,7 @@ VM
 Uz
 BX
 BX
-WY
+Yb
 LU
 LU
 LU
@@ -38795,7 +38491,7 @@ hn
 hn
 hn
 hn
-ej
+hn
 hn
 IV
 hn
@@ -38833,7 +38529,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 cj
 VM
 VM
@@ -38977,7 +38673,7 @@ nR
 hj
 ax
 hn
-ej
+hn
 hn
 hn
 hn
@@ -39017,7 +38713,7 @@ iu
 iu
 iu
 iu
-tD
+Uz
 Yb
 pt
 pt
@@ -39027,7 +38723,7 @@ iu
 iu
 iu
 iu
-Gg
+cB
 VM
 VM
 VM
@@ -39220,7 +38916,7 @@ iu
 iu
 iu
 iu
-Io
+pX
 cj
 VM
 VM
@@ -39413,7 +39109,7 @@ pt
 iu
 iu
 iu
-Io
+pX
 cj
 VM
 VM
@@ -39606,7 +39302,7 @@ pt
 pt
 iu
 iu
-Io
+pX
 cj
 VM
 VM
@@ -39800,7 +39496,7 @@ LU
 LU
 LU
 LU
-Gg
+cB
 VM
 VM
 VM
@@ -40770,7 +40466,7 @@ LU
 LU
 LU
 LU
-Gg
+cB
 VM
 VM
 VM
@@ -40964,7 +40660,7 @@ pt
 pt
 iu
 iu
-Gg
+cB
 VM
 VM
 VM
@@ -41151,14 +40847,14 @@ iu
 iu
 iu
 iu
-tD
+Uz
 Yb
 pt
 pt
 pt
 iu
 iu
-Gg
+cB
 VM
 VM
 VM
@@ -41352,7 +41048,7 @@ LU
 LU
 iu
 iu
-Gg
+cB
 VM
 VM
 VM
@@ -41546,7 +41242,7 @@ pt
 pt
 iu
 iu
-Gg
+cB
 VM
 VM
 VM
@@ -41740,7 +41436,7 @@ pt
 pt
 iu
 iu
-Gg
+cB
 VM
 VM
 VM
@@ -41934,7 +41630,7 @@ LU
 LU
 LU
 LU
-Gg
+cB
 VM
 VM
 VM
@@ -42904,7 +42600,7 @@ LU
 LU
 LU
 LU
-Gg
+cB
 VM
 VM
 VM

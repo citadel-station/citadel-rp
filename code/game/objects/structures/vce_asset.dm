@@ -133,6 +133,26 @@
 	icon = 'icons/turf/walls/vce_asset_walls/vce_walls.dmi'
 	icon_state = "rust_wall_2"
 
+/turf/simulated/floor/outdoors/ash_drifting
+	name = "old ash sand"
+	desc = "Soft and ominous."
+	icon = 'icons/turf/flooring/asteroid.dmi'
+	icon_state = "asteroid"
+	outdoors = 1
+	edge_blending_priority = 2
+	base_icon_state = "asteroid"
+	baseturfs = /turf/simulated/mineral/floor
+	var/object_spawn_chance = 3
+	color = "#afafaf"
+
+// This is a special subtype of the thing that generates ores on a map
+// It will generate more rich ores because of the lower numbers than the normal one
+
+/turf/simulated/floor/outdoors/ash_drifting/Initialize(mapload)
+	if(object_spawn_chance && prob(object_spawn_chance) && !check_density())
+		new /obj/random/humanoidremains (src)
+	. = ..()
+
 
 /obj/structure/loot_pile/vce/building
 	name = "ruined building"
