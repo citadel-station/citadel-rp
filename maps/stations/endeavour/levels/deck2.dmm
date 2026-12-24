@@ -2445,7 +2445,7 @@
 /obj/machinery/camera/network/research{
 	dir = 1
 	},
-/obj/structure/anomaly_container,
+/obj/structure/closet/excavation,
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
 "bHB" = (
@@ -9636,6 +9636,10 @@
 /obj/structure/closet/crate/biohazard,
 /turf/simulated/floor/plating,
 /area/hallway/d2aftmaint/endeavour)
+"gAw" = (
+/obj/structure/filingcabinet/chestdrawer,
+/turf/simulated/floor/tiled,
+/area/rnd/anomaly_lab)
 "gBe" = (
 /turf/simulated/floor/tiled,
 /area/medical/resleeving)
@@ -12270,7 +12274,7 @@
 /obj/machinery/atmospherics/component/unary/vent_scrubber/on{
 	dir = 1
 	},
-/obj/structure/closet/excavation,
+/obj/structure/anomaly_container,
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
 "iym" = (
@@ -45412,7 +45416,7 @@ cdE
 wLF
 wAn
 try
-ntQ
+gAw
 pKn
 dAF
 ntQ
