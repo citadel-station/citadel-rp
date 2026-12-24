@@ -2445,6 +2445,7 @@
 /obj/machinery/camera/network/research{
 	dir = 1
 	},
+/obj/structure/anomaly_container,
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
 "bHB" = (
@@ -32661,6 +32662,10 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/medical/medbay4)
+"xai" = (
+/obj/structure/anomaly_container,
+/turf/simulated/floor/tiled,
+/area/rnd/anomaly_lab)
 "xav" = (
 /obj/structure/table/standard,
 /obj/item/folder/blue{
@@ -33739,6 +33744,7 @@
 /area/hallway/d2afthall/endeavour)
 "xJI" = (
 /obj/machinery/light,
+/obj/structure/anomaly_container,
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
 "xJN" = (
@@ -44441,7 +44447,7 @@ pkp
 dpx
 try
 eAh
-try
+xai
 xFB
 aZa
 puN
