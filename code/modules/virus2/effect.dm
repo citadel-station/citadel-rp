@@ -592,7 +592,7 @@
 	if(c_data)
 		data = c_data
 	else
-		data = "protein"
+		data = "glucose"
 	var/datum/reagent/R = data
 	name = "[initial(name)] ([initial(R.name)])"
 
