@@ -833,7 +833,7 @@
 
 /datum/crafting_recipe/ritual_chalk
 	name = "Chalk"
-	result = /obj/item/pen/crayon/chalk
+	result = /obj/item/pen/crayon/chalk/white
 	time = 10
 	reqs = list(/datum/reagent/nutriment/triglyceride/oil/tallow = 1, /datum/reagent/alchemybase = 1, /datum/reagent/calcium = 1)
 	category = CAT_ALCHEMY
