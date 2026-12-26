@@ -6385,7 +6385,7 @@
 /area/medical/psych_ward)
 "ekA" = (
 /obj/machinery/atmospherics/component/unary/vent_pump/on,
-/obj/structure/closet/secure_closet/xenoarchaeologist,
+/obj/structure/closet/excavation,
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
 "ekI" = (
@@ -12567,7 +12567,7 @@
 /obj/machinery/light{
 	dir = 1
 	},
-/obj/structure/dispenser/oxygen,
+/obj/structure/closet/excavation,
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
 "iFF" = (
@@ -30017,7 +30017,7 @@
 /turf/simulated/floor/tiled,
 /area/rnd/research/researchdivision)
 "vnZ" = (
-/obj/structure/closet/secure_closet/xenoarchaeologist,
+/obj/structure/dispenser/oxygen,
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
 "voG" = (
@@ -45605,7 +45605,7 @@ hEw
 kxG
 tQr
 ntQ
-frS
+vnZ
 cuL
 uTs
 try
@@ -45993,7 +45993,7 @@ hEw
 kxG
 dZX
 bAe
-vnZ
+frS
 cuL
 uTs
 try
