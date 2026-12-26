@@ -10839,8 +10839,7 @@
 	monitored_alarm_ids = list("isolation_one","isolation_two");
 	pixel_y = 30;
 	req_one_access = list(47);
-	req_access = list(47);
-	pixel_x = 9
+	req_access = list(47)
 	},
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
@@ -14867,6 +14866,7 @@
 	amount = 30
 	},
 /obj/item/storage/briefcase/inflatable,
+/obj/item/reagent_containers/glass/beaker/large,
 /turf/simulated/floor/tiled/monotile,
 /area/rnd/anomaly_lab)
 "kss" = (
