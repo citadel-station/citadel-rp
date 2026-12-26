@@ -14561,11 +14561,11 @@
 /obj/effect/floor_decal/corner/mauve/border{
 	dir = 6
 	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 1
 	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 1
 	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -23275,20 +23275,12 @@
 /turf/simulated/floor/wood,
 /area/crew_quarters/medbreak)
 "qls" = (
-/obj/structure/table/rack,
-/obj/item/storage/belt/archaeology,
-/obj/item/clothing/suit/space/anomaly,
-/obj/item/clothing/head/helmet/space/anomaly,
-/obj/item/clothing/mask/breath,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 10
+	dir = 5
 	},
-/obj/item/storage/belt/archaeology,
-/obj/item/clothing/mask/breath,
-/obj/item/clothing/suit/bio_suit/anomaly,
-/obj/item/clothing/head/bio_hood/anomaly,
-/turf/simulated/floor/tiled,
-/area/hallway/d2amidportmaint/endeavour)
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/turf/simulated/floor/tiled/techmaint,
+/area/rnd/research/researchdivision)
 "qlw" = (
 /obj/effect/floor_decal/industrial/warning/full,
 /obj/structure/cable{
@@ -23466,21 +23458,10 @@
 /turf/simulated/floor/tiled/white,
 /area/medical/virology)
 "qsq" = (
-/obj/structure/table/rack,
-/obj/item/clothing/mask/gas,
-/obj/item/clothing/suit/storage/hooded/wintercoat/science,
-/obj/item/tank/emergency/oxygen/engi,
-/obj/item/clothing/mask/gas,
-/obj/item/clothing/suit/storage/hooded/wintercoat/science,
-/obj/item/tank/emergency/oxygen/engi,
-/obj/structure/window/reinforced{
-	dir = 1
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 5
 	},
-/obj/item/clothing/suit/space/anomaly,
-/obj/item/clothing/suit/space/anomaly,
-/obj/item/clothing/head/helmet/space/anomaly,
-/obj/item/clothing/head/helmet/space/anomaly,
-/turf/simulated/floor/tiled,
+/turf/simulated/floor/tiled/techmaint,
 /area/rnd/research/researchdivision)
 "qsG" = (
 /obj/effect/floor_decal/corner/paleblue/diagonal,
@@ -24820,6 +24801,8 @@
 	req_one_access = null
 	},
 /obj/map_helper/access_helper/airlock/station/science/department,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/simulated/floor/tiled,
 /area/rnd/research/researchdivision)
 "rrO" = (
@@ -30021,23 +30004,9 @@
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
 "voG" = (
-/obj/structure/table/rack,
-/obj/item/storage/belt/archaeology,
-/obj/item/clothing/suit/space/anomaly,
-/obj/item/clothing/head/helmet/space/anomaly,
-/obj/item/clothing/mask/breath,
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 10
-	},
-/obj/item/storage/belt/archaeology,
-/obj/item/clothing/mask/breath,
-/obj/structure/window/reinforced{
-	dir = 1
-	},
-/obj/item/clothing/suit/bio_suit/anomaly,
-/obj/item/clothing/head/bio_hood/anomaly,
-/turf/simulated/floor/tiled,
-/area/hallway/d2amidportmaint/endeavour)
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/turf/simulated/floor/tiled/techmaint,
+/area/rnd/research/researchdivision)
 "voH" = (
 /obj/effect/floor_decal/corner/paleblue/diagonal,
 /turf/simulated/floor/tiled/white,
@@ -46003,8 +45972,8 @@ ntQ
 njp
 hEw
 hEw
-voG
-qls
+hEw
+hEw
 hEw
 hEw
 sVW
@@ -46197,8 +46166,8 @@ uMH
 rYv
 gRw
 bIl
-qsq
-gly
+kBc
+kBc
 kBc
 fZg
 sVW
@@ -46391,10 +46360,10 @@ aFN
 gzA
 khL
 rrG
-xhH
-xhH
-xhH
-xhH
+qls
+voG
+voG
+qsq
 sVW
 lXO
 pve
