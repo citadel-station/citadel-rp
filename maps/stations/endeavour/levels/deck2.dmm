@@ -683,6 +683,9 @@
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/medical/morgue)
+"axM" = (
+/turf/simulated/wall/r_wall/prepainted/science,
+/area/rnd/anomaly_lab/containment_two)
 "axP" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/cable/green{
@@ -1005,9 +1008,6 @@
 /turf/simulated/floor/plating,
 /area/medical/virology)
 "aIM" = (
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
 /obj/machinery/door/blast/regular{
 	density = 0;
 	icon_state = "pdoor0";
@@ -1027,8 +1027,20 @@
 	},
 /obj/structure/grille,
 /obj/structure/window/phoronreinforced/full,
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
 /turf/simulated/floor/reinforced,
 /area/rnd/xenobiology)
+"aJL" = (
+/obj/structure/table/standard,
+/obj/item/flashlight/lamp,
+/obj/machinery/power/apc/north_mount,
+/obj/structure/cable/green{
+	icon_state = "0-2"
+	},
+/turf/simulated/floor/tiled/dark,
+/area/rnd/anomaly_lab/containment_two)
 "aKR" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -1979,21 +1991,20 @@
 /turf/simulated/floor/plating,
 /area/hallway/d2aftmaint/endeavour)
 "bxZ" = (
-/obj/effect/floor_decal/steeldecal/steel_decals10{
-	dir = 4
-	},
-/obj/effect/floor_decal/steeldecal/steel_decals10,
-/obj/effect/floor_decal/borderfloor{
-	dir = 8
-	},
-/obj/effect/floor_decal/corner/purple/border{
-	dir = 8
-	},
-/obj/machinery/shower{
-	dir = 4
-	},
-/turf/simulated/floor/tiled/techmaint,
-/area/rnd/research/researchdivision)
+/obj/machinery/atmospherics/component/unary/vent_scrubber/on,
+/obj/structure/table/rack,
+/obj/item/clothing/mask/gas,
+/obj/item/clothing/suit/storage/hooded/wintercoat/science,
+/obj/item/tank/emergency/oxygen/engi,
+/obj/item/clothing/mask/gas,
+/obj/item/clothing/suit/storage/hooded/wintercoat/science,
+/obj/item/tank/emergency/oxygen/engi,
+/obj/item/clothing/suit/space/anomaly,
+/obj/item/clothing/head/helmet/space/anomaly,
+/obj/item/clothing/head/helmet/space/anomaly,
+/obj/item/clothing/suit/space/anomaly,
+/turf/simulated/floor/tiled,
+/area/rnd/anomaly_lab)
 "byq" = (
 /obj/structure/closet,
 /obj/random/maintenance/clean,
@@ -2433,6 +2444,7 @@
 /obj/machinery/camera/network/research{
 	dir = 1
 	},
+/obj/structure/anomaly_container,
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
 "bHB" = (
@@ -3569,6 +3581,10 @@
 	},
 /turf/simulated/floor/plating,
 /area/hallway/d2amidportmaint/endeavour)
+"csa" = (
+/obj/machinery/artifact_scanpad,
+/turf/simulated/floor/tiled/dark,
+/area/rnd/anomaly_lab/containment_two)
 "cse" = (
 /obj/machinery/camera/network/research{
 	dir = 1
@@ -3945,7 +3961,7 @@
 /obj/machinery/door/firedoor/glass,
 /obj/map_helper/access_helper/airlock/station/science/xenoarcheology,
 /turf/simulated/floor/tiled,
-/area/rnd/anomaly_lab/containment_one)
+/area/rnd/anomaly_lab/containment_two)
 "cEz" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 8
@@ -4686,6 +4702,17 @@
 	},
 /turf/simulated/floor/tiled,
 /area/rnd/research/researchdivision)
+"dfQ" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/purple{
+	dir = 4
+	},
+/obj/machinery/conveyor{
+	dir = 1;
+	id = "xenobiocoldroom"
+	},
+/obj/structure/plasticflaps/mining,
+/turf/simulated/floor/reinforced,
+/area/rnd/xenobiology)
 "dgC" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
@@ -5934,10 +5961,10 @@
 /turf/simulated/floor/tiled/white,
 /area/holodeck_control)
 "dUn" = (
-/obj/structure/anomaly_container,
 /obj/structure/window/reinforced{
 	dir = 1
 	},
+/obj/structure/filingcabinet/chestdrawer,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/rnd/anomaly_lab)
 "dUW" = (
@@ -5974,7 +6001,9 @@
 /turf/simulated/floor/tiled/white,
 /area/medical/reception)
 "dWm" = (
-/obj/structure/dispenser/oxygen,
+/obj/structure/window/reinforced{
+	dir = 1
+	},
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
 "dWK" = (
@@ -5994,6 +6023,7 @@
 	pixel_y = 3
 	},
 /obj/item/tool/crowbar,
+/obj/machinery/light,
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
 "dYE" = (
@@ -6013,7 +6043,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/dark,
-/area/rnd/anomaly_lab/containment_one)
+/area/rnd/anomaly_lab/containment_two)
 "dYX" = (
 /obj/spawner/window/low_wall/reinforced/firelocks,
 /obj/map_helper/paint/babyblue,
@@ -6354,13 +6384,8 @@
 /turf/simulated/floor/tiled/white,
 /area/medical/psych_ward)
 "ekA" = (
-/obj/item/storage/excavation,
-/obj/item/pickaxe,
-/obj/item/tool/wrench,
-/obj/item/measuring_tape,
-/obj/item/stack/flag/yellow,
-/obj/structure/table/steel,
-/obj/machinery/atmospherics/component/unary/vent_scrubber/on,
+/obj/machinery/atmospherics/component/unary/vent_pump/on,
+/obj/structure/closet/excavation,
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
 "ekI" = (
@@ -6778,6 +6803,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
+/obj/effect/floor_decal/industrial/danger,
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
 "eAO" = (
@@ -9607,6 +9633,21 @@
 /obj/structure/closet/crate/biohazard,
 /turf/simulated/floor/plating,
 /area/hallway/d2aftmaint/endeavour)
+"gAw" = (
+/obj/structure/table/rack,
+/obj/item/storage/belt/archaeology,
+/obj/item/clothing/suit/space/anomaly,
+/obj/item/clothing/head/helmet/space/anomaly,
+/obj/item/clothing/mask/breath,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/obj/item/storage/belt/archaeology,
+/obj/item/clothing/mask/breath,
+/obj/item/clothing/head/bio_hood/anomaly,
+/obj/item/clothing/suit/bio_suit/anomaly,
+/turf/simulated/floor/tiled,
+/area/rnd/anomaly_lab)
 "gBe" = (
 /turf/simulated/floor/tiled,
 /area/medical/resleeving)
@@ -9819,6 +9860,12 @@
 	frequency = 2347;
 	id = "killroom_in";
 	power_rating = 5000
+	},
+/obj/structure/disposalpipe/trunk{
+	dir = 4
+	},
+/obj/structure/disposaloutlet{
+	dir = 1
 	},
 /turf/simulated/floor/bluegrid,
 /area/rnd/xenobiology)
@@ -11183,7 +11230,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled,
-/area/rnd/anomaly_lab/containment_one)
+/area/rnd/anomaly_lab/containment_two)
 "hGi" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
@@ -12234,7 +12281,7 @@
 /obj/machinery/atmospherics/component/unary/vent_scrubber/on{
 	dir = 1
 	},
-/obj/structure/closet/excavation,
+/obj/structure/anomaly_container,
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
 "iym" = (
@@ -12516,10 +12563,10 @@
 /turf/simulated/floor/tiled/white,
 /area/medical/chemistry)
 "iFB" = (
-/obj/machinery/suspension_gen,
 /obj/machinery/light{
 	dir = 1
 	},
+/obj/structure/closet/excavation,
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
 "iFF" = (
@@ -12772,7 +12819,7 @@
 	icon_state = "4-8"
 	},
 /turf/simulated/floor/tiled/dark,
-/area/rnd/anomaly_lab/containment_one)
+/area/rnd/anomaly_lab/containment_two)
 "iQA" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 9
@@ -12922,7 +12969,7 @@
 /obj/spawner/window/low_wall/reinforced,
 /obj/map_helper/paint/purplegray,
 /turf/simulated/floor/plating,
-/area/rnd/anomaly_lab/containment_one)
+/area/rnd/anomaly_lab/containment_two)
 "iXg" = (
 /obj/effect/floor_decal/rust,
 /obj/machinery/fire_alarm/north_mount,
@@ -14406,7 +14453,7 @@
 /obj/spawner/window/low_wall/reinforced,
 /obj/map_helper/paint/purplegray,
 /turf/simulated/floor/plating,
-/area/rnd/anomaly_lab/containment_one)
+/area/rnd/anomaly_lab/containment_two)
 "keN" = (
 /obj/spawner/window/low_wall/firelocks,
 /obj/map_helper/paint/babyblue,
@@ -14513,11 +14560,11 @@
 /obj/effect/floor_decal/corner/mauve/border{
 	dir = 6
 	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 1
 	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
+	dir = 1
 	},
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -14802,7 +14849,6 @@
 /turf/simulated/floor/plating,
 /area/hallway/d2fwdstrbdmaint/endeavour)
 "krA" = (
-/obj/machinery/radiocarbon_spectrometer,
 /obj/effect/floor_decal/steeldecal/steel_decals9{
 	dir = 4
 	},
@@ -14812,6 +14858,15 @@
 /obj/effect/floor_decal/steeldecal/steel_decals9{
 	dir = 8
 	},
+/obj/structure/reagent_dispensers/acid{
+	pixel_x = -30
+	},
+/obj/structure/table/rack,
+/obj/item/stack/nanopaste{
+	amount = 30
+	},
+/obj/item/storage/briefcase/inflatable,
+/obj/item/reagent_containers/glass/beaker/large,
 /turf/simulated/floor/tiled/monotile,
 /area/rnd/anomaly_lab)
 "kss" = (
@@ -15743,6 +15798,15 @@
 	},
 /turf/simulated/floor/plating,
 /area/hallway/d2fwdstrbdmaint/endeavour)
+"lcp" = (
+/obj/effect/floor_decal/industrial/warning{
+	dir = 1
+	},
+/obj/machinery/atmospherics/pipe/manifold/visible/yellow{
+	dir = 1
+	},
+/turf/simulated/floor/tiled,
+/area/rnd/anomaly_lab/containment_two)
 "lcu" = (
 /obj/structure/sink{
 	pixel_y = 19
@@ -15977,7 +16041,7 @@
 /turf/simulated/floor/plating,
 /area/hallway/d2amidportmaint/endeavour)
 "lnu" = (
-/obj/machinery/power/apc/west_mount,
+/obj/machinery/power/apc/north_mount,
 /obj/structure/cable/green{
 	icon_state = "0-2"
 	},
@@ -16124,7 +16188,6 @@
 /area/hallway/d2afthall/endeavour)
 "lsM" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/radiocarbon_spectrometer,
 /obj/effect/floor_decal/steeldecal/steel_decals9{
 	dir = 4
 	},
@@ -16233,7 +16296,7 @@
 	icon_state = "1-2"
 	},
 /turf/simulated/floor/tiled,
-/area/rnd/anomaly_lab/containment_one)
+/area/rnd/anomaly_lab/containment_two)
 "lwO" = (
 /obj/effect/floor_decal/spline/fancy/wood,
 /obj/structure/table/glass,
@@ -16732,7 +16795,7 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/assembly/robotics)
 "lOB" = (
-/obj/machinery/power/apc/west_mount,
+/obj/machinery/power/apc/east_mount,
 /obj/structure/cable/green{
 	icon_state = "0-2"
 	},
@@ -17906,6 +17969,9 @@
 	pixel_y = 26
 	},
 /obj/machinery/atmospherics/component/unary/vent_scrubber/on,
+/obj/machinery/chemical_dispenser/full{
+	dir = 8
+	},
 /turf/simulated/floor/tiled/monotile,
 /area/rnd/anomaly_lab)
 "mAj" = (
@@ -21784,18 +21850,10 @@
 /turf/simulated/floor/tiled/dark,
 /area/crew_quarters/heads/cmo)
 "pst" = (
-/obj/structure/table/rack,
-/obj/item/storage/belt/archaeology,
-/obj/item/clothing/suit/space/anomaly,
-/obj/item/clothing/head/helmet/space/anomaly,
-/obj/item/clothing/mask/breath,
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 10
+/obj/machinery/radiocarbon_spectrometer,
+/obj/structure/window/reinforced{
+	dir = 1
 	},
-/obj/item/storage/belt/archaeology,
-/obj/item/clothing/mask/breath,
-/obj/item/clothing/suit/bio_suit/anomaly,
-/obj/item/clothing/head/bio_hood/anomaly,
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
 "psO" = (
@@ -22178,6 +22236,10 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/medical/medbay3)
+"pED" = (
+/obj/machinery/vending/nifsoft_shop,
+/turf/simulated/floor/holofloor/tiled/dark,
+/area/hallway/d2afthall/endeavour)
 "pEG" = (
 /obj/structure/catwalk,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -23213,9 +23275,12 @@
 /turf/simulated/floor/wood,
 /area/crew_quarters/medbreak)
 "qls" = (
-/obj/machinery/suspension_gen,
-/turf/simulated/floor/tiled,
-/area/rnd/anomaly_lab)
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 5
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/turf/simulated/floor/tiled/techmaint,
+/area/rnd/research/researchdivision)
 "qlw" = (
 /obj/effect/floor_decal/industrial/warning/full,
 /obj/structure/cable{
@@ -23243,7 +23308,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
 	dir = 1
 	},
-/obj/machinery/power/apc/west_mount,
+/obj/machinery/power/apc/north_mount,
 /obj/structure/cable/green{
 	icon_state = "2-4"
 	},
@@ -23393,24 +23458,9 @@
 /turf/simulated/floor/tiled/white,
 /area/medical/virology)
 "qsq" = (
-/obj/structure/extinguisher_cabinet{
-	pixel_x = -27
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 5
 	},
-/obj/effect/floor_decal/steeldecal/steel_decals10,
-/obj/effect/floor_decal/steeldecal/steel_decals10{
-	dir = 4
-	},
-/obj/effect/floor_decal/borderfloor{
-	dir = 8
-	},
-/obj/effect/floor_decal/corner/purple/border{
-	dir = 8
-	},
-/obj/machinery/light{
-	dir = 1
-	},
-/obj/structure/table/reinforced,
-/obj/structure/window/reinforced/tinted/frosted,
 /turf/simulated/floor/tiled/techmaint,
 /area/rnd/research/researchdivision)
 "qsG" = (
@@ -24676,6 +24726,7 @@
 /obj/effect/floor_decal/steeldecal/steel_decals_central6{
 	dir = 8
 	},
+/obj/effect/floor_decal/industrial/danger,
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
 "rpD" = (
@@ -24750,6 +24801,8 @@
 	req_one_access = null
 	},
 /obj/map_helper/access_helper/airlock/station/science/department,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/simulated/floor/tiled,
 /area/rnd/research/researchdivision)
 "rrO" = (
@@ -26295,6 +26348,11 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/assembly/robotics/surgery)
+"sGW" = (
+/obj/structure/reagent_dispensers/coolanttank,
+/obj/effect/floor_decal/industrial/warning/full,
+/turf/simulated/floor/tiled,
+/area/rnd/anomaly_lab)
 "sHp" = (
 /obj/structure/sign/deck/second,
 /turf/simulated/wall/r_wall/prepainted,
@@ -27817,6 +27875,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 5
 	},
+/obj/effect/floor_decal/industrial/danger,
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
 "tFQ" = (
@@ -28450,6 +28509,10 @@
 "uck" = (
 /turf/simulated/floor/tiled/dark,
 /area/medical/surgeryobs)
+"ucx" = (
+/obj/machinery/artifact_analyser,
+/turf/simulated/floor/tiled/dark,
+/area/rnd/anomaly_lab/containment_two)
 "ucG" = (
 /obj/machinery/portable_atmospherics/hydroponics,
 /obj/effect/floor_decal/corner/green{
@@ -28632,7 +28695,7 @@
 	icon_state = "2-8"
 	},
 /turf/simulated/floor/tiled/dark,
-/area/rnd/anomaly_lab/containment_one)
+/area/rnd/anomaly_lab/containment_two)
 "ujP" = (
 /obj/machinery/lathe/r_n_d/protolathe,
 /turf/simulated/floor/tiled,
@@ -29107,10 +29170,11 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/rnd/workshop)
 "uEv" = (
-/obj/structure/disposaloutlet{
-	dir = 8
+/obj/machinery/conveyor{
+	dir = 1;
+	id = "xenobiocoldroom"
 	},
-/obj/structure/disposalpipe/trunk{
+/obj/structure/disposalpipe/segment{
 	dir = 4
 	},
 /turf/simulated/floor/bluegrid,
@@ -29428,6 +29492,7 @@
 "uRy" = (
 /obj/structure/table/standard,
 /obj/item/multitool,
+/obj/item/reagent_containers/glass/bucket,
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
 "uRJ" = (
@@ -29786,7 +29851,6 @@
 /area/rnd/xenobiology/xenoflora)
 "vfA" = (
 /obj/machinery/atmospherics/component/unary/vent_scrubber/on,
-/obj/structure/reagent_dispensers/coolanttank,
 /obj/effect/floor_decal/steeldecal/steel_decals9{
 	dir = 4
 	},
@@ -29798,6 +29862,10 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 6
+	},
+/obj/structure/sink{
+	dir = 8;
+	pixel_x = -12
 	},
 /turf/simulated/floor/tiled/monotile,
 /area/rnd/anomaly_lab)
@@ -29932,32 +30000,13 @@
 /turf/simulated/floor/tiled,
 /area/rnd/research/researchdivision)
 "vnZ" = (
-/obj/item/storage/excavation,
-/obj/item/pickaxe,
-/obj/item/tool/wrench,
-/obj/item/measuring_tape,
-/obj/item/stack/flag/yellow,
-/obj/structure/table/steel,
-/obj/machinery/atmospherics/component/unary/vent_pump/on,
+/obj/structure/dispenser/oxygen,
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
 "voG" = (
-/obj/structure/table/rack,
-/obj/item/clothing/mask/gas,
-/obj/item/clothing/suit/storage/hooded/wintercoat/science,
-/obj/item/tank/emergency/oxygen/engi,
-/obj/item/clothing/mask/gas,
-/obj/item/clothing/suit/storage/hooded/wintercoat/science,
-/obj/item/tank/emergency/oxygen/engi,
-/obj/structure/window/reinforced{
-	dir = 1
-	},
-/obj/item/clothing/suit/space/anomaly,
-/obj/item/clothing/suit/space/anomaly,
-/obj/item/clothing/head/helmet/space/anomaly,
-/obj/item/clothing/head/helmet/space/anomaly,
-/turf/simulated/floor/tiled,
-/area/rnd/anomaly_lab)
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/turf/simulated/floor/tiled/techmaint,
+/area/rnd/research/researchdivision)
 "voH" = (
 /obj/effect/floor_decal/corner/paleblue/diagonal,
 /turf/simulated/floor/tiled/white,
@@ -29977,6 +30026,17 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/crew_quarters/heads/cmo)
+"vpI" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/purple{
+	dir = 4
+	},
+/obj/structure/plasticflaps/mining,
+/obj/machinery/conveyor{
+	dir = 1;
+	id = "xenobiocoldroom"
+	},
+/turf/simulated/floor/reinforced,
+/area/rnd/xenobiology)
 "vpS" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 10
@@ -30493,6 +30553,10 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/medical/surgery2)
+"vIZ" = (
+/obj/machinery/radiocarbon_spectrometer,
+/turf/simulated/floor/tiled,
+/area/rnd/anomaly_lab)
 "vJb" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 5
@@ -32128,21 +32192,8 @@
 /turf/simulated/floor/tiled,
 /area/hallway/d2afthall/endeavour)
 "wKq" = (
-/obj/structure/table/rack,
-/obj/item/storage/belt/archaeology,
-/obj/item/clothing/suit/space/anomaly,
-/obj/item/clothing/head/helmet/space/anomaly,
-/obj/item/clothing/mask/breath,
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 10
-	},
-/obj/item/storage/belt/archaeology,
-/obj/item/clothing/mask/breath,
-/obj/structure/window/reinforced{
-	dir = 1
-	},
-/obj/item/clothing/suit/bio_suit/anomaly,
-/obj/item/clothing/head/bio_hood/anomaly,
+/obj/machinery/suspension_gen,
+/obj/effect/floor_decal/industrial/warning/full,
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
 "wKr" = (
@@ -32583,6 +32634,10 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/medical/medbay4)
+"xai" = (
+/obj/structure/anomaly_container,
+/turf/simulated/floor/tiled,
+/area/rnd/anomaly_lab)
 "xav" = (
 /obj/structure/table/standard,
 /obj/item/folder/blue{
@@ -33659,6 +33714,11 @@
 /obj/effect/floor_decal/corner/navgold/border,
 /turf/simulated/floor/tiled,
 /area/hallway/d2afthall/endeavour)
+"xJI" = (
+/obj/machinery/light,
+/obj/structure/anomaly_container,
+/turf/simulated/floor/tiled,
+/area/rnd/anomaly_lab)
 "xJN" = (
 /obj/structure/table/woodentable,
 /obj/item/flashlight/lamp{
@@ -38928,8 +38988,8 @@ mDp
 oNw
 skr
 eLj
-eLj
-vLZ
+uEv
+vpI
 vLZ
 pFL
 wwD
@@ -39122,8 +39182,8 @@ mDp
 oNw
 skr
 eLj
-eLj
-vLZ
+uEv
+dfQ
 vLZ
 dsi
 ilx
@@ -39317,7 +39377,7 @@ oNw
 skr
 jpQ
 uEv
-vLZ
+vpI
 vLZ
 dsi
 ilx
@@ -43185,11 +43245,11 @@ fik
 jib
 sSj
 kWG
-rtv
-rtv
-rtv
-rtv
-rtv
+axM
+axM
+axM
+axM
+axM
 ntQ
 ntQ
 ntQ
@@ -43379,17 +43439,17 @@ fik
 jib
 gKV
 eEs
-rtv
-fwL
+axM
+aJL
 dYN
 hGf
 iWZ
 ivK
 rMu
-wKq
+try
 pst
-try
-try
+sGW
+vIZ
 ntQ
 dIf
 tws
@@ -43573,15 +43633,15 @@ fik
 jib
 jYp
 xSo
-rtv
-pal
+axM
+csa
 iQp
-pXL
+lcp
 keM
 hRI
 dGL
-voG
 try
+dWm
 pRH
 tqc
 ntQ
@@ -43767,8 +43827,8 @@ fik
 jib
 hzl
 xSo
-rtv
-tut
+axM
+ucx
 ujy
 lwJ
 cEy
@@ -44165,7 +44225,7 @@ mMY
 dpx
 jzn
 eAh
-try
+xJI
 xFB
 wnU
 wnU
@@ -44359,7 +44419,7 @@ pkp
 dpx
 try
 eAh
-try
+xai
 xFB
 aZa
 puN
@@ -45324,7 +45384,7 @@ cdE
 wLF
 wAn
 try
-ntQ
+gAw
 pKn
 dAF
 ntQ
@@ -45514,11 +45574,11 @@ hEw
 kxG
 tQr
 ntQ
-qls
+vnZ
 cuL
 uTs
-dWm
-ntQ
+try
+gAw
 ntQ
 ntQ
 hEw
@@ -45711,9 +45771,9 @@ bAe
 iFB
 cuL
 uTs
-frS
-ntQ
-ntQ
+try
+wKq
+wKq
 ntQ
 dwZ
 fbF
@@ -45902,7 +45962,7 @@ hEw
 kxG
 dZX
 bAe
-vnZ
+frS
 cuL
 uTs
 try
@@ -46106,8 +46166,8 @@ uMH
 rYv
 gRw
 bIl
-qsq
-bxZ
+kBc
+kBc
 kBc
 fZg
 sVW
@@ -46290,7 +46350,7 @@ hEw
 kxG
 tQr
 ntQ
-try
+bxZ
 dAG
 ukx
 eqi
@@ -46300,10 +46360,10 @@ aFN
 gzA
 khL
 rrG
-xhH
-xhH
-xhH
-xhH
+qls
+voG
+voG
+qsq
 sVW
 lXO
 pve
@@ -46705,7 +46765,7 @@ dyQ
 lDm
 lDm
 dyQ
-sdA
+pED
 sdA
 sdA
 sdA
