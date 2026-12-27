@@ -2342,7 +2342,7 @@
 /area/gateway/prep_room)
 "bNz" = (
 /obj/machinery/door/firedoor,
-/obj/map_helper/access_helper/airlock/station/exploration/department,
+/obj/map_helper/access_helper/airlock/station/science/department,
 /obj/effect/floor_decal/borderfloor{
 	dir = 8
 	},
@@ -6610,7 +6610,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/door/firedoor,
-/obj/map_helper/access_helper/airlock/station/exploration/department,
+/obj/map_helper/access_helper/airlock/station/science/department,
 /obj/machinery/door/airlock/glass_external{
 	name = "Courser Hangar";
 	req_one_access = null
@@ -14005,7 +14005,7 @@
 /area/library)
 "khe" = (
 /obj/machinery/door/airlock/maintenance/common,
-/obj/map_helper/access_helper/airlock/station/exploration/department,
+/obj/map_helper/access_helper/airlock/station/science/department,
 /turf/simulated/floor/tiled,
 /area/station/exploration/hallway_fore/endeavour)
 "khl" = (
@@ -15531,7 +15531,7 @@
 /area/hallway/d1starboardamidhall/endeavour)
 "llY" = (
 /obj/machinery/door/firedoor,
-/obj/map_helper/access_helper/airlock/station/exploration/department,
+/obj/map_helper/access_helper/airlock/station/science/department,
 /obj/machinery/door/airlock/multi_tile/glass{
 	dir = 8;
 	name = "Exploration Auxilliary";
@@ -26546,7 +26546,7 @@
 	name = "Courser Hangar";
 	req_one_access = null
 	},
-/obj/map_helper/access_helper/airlock/station/exploration/department,
+/obj/map_helper/access_helper/airlock/station/science/department,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/station/exploration/hallway_fore/endeavour)
 "tgQ" = (
@@ -29560,7 +29560,7 @@
 	name = "Courser Hangar";
 	req_one_access = null
 	},
-/obj/map_helper/access_helper/airlock/station/exploration/department,
+/obj/map_helper/access_helper/airlock/station/science/department,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 8
 	},
