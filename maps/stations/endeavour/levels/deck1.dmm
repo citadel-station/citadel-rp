@@ -26280,6 +26280,7 @@
 /obj/effect/floor_decal/corner/navblue/bordercorner2{
 	dir = 6
 	},
+/obj/machinery/computer/timeclock/premade/east,
 /turf/simulated/floor/tiled,
 /area/hallway/d1fwdhall/endeavour)
 "sTf" = (
