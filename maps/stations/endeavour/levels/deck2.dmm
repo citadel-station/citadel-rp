@@ -12099,10 +12099,6 @@
 "ilx" = (
 /turf/simulated/floor/reinforced,
 /area/rnd/xenobiology)
-"imV" = (
-/obj/machinery/power/apc/west_mount,
-/turf/space,
-/area/space)
 "inF" = (
 /obj/item/radio/intercom{
 	dir = 1;
@@ -37992,7 +37988,7 @@ mDp
 mDp
 mDp
 mDp
-imV
+mDp
 mDp
 mDp
 mDp
