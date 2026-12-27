@@ -3351,6 +3351,14 @@
 /obj/effect/floor_decal/industrial/danger{
 	dir = 8
 	},
+/obj/machinery/button/remote/blast_door{
+	dir = 4;
+	id = "xenobiocrdiv";
+	name = "Containment Blast Doors";
+	pixel_x = -25;
+	req_access = list(55);
+	pixel_y = 11
+	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/rnd/xenobiology)
 "ckP" = (
@@ -9025,6 +9033,21 @@
 /obj/effect/floor_decal/corner/navgold/border,
 /turf/simulated/floor/tiled,
 /area/hallway/d2fwdhall/endeavour)
+"gbh" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/purple{
+	dir = 4
+	},
+/obj/machinery/conveyor{
+	dir = 1;
+	id = "xenobiocoldroom"
+	},
+/obj/machinery/door/blast/regular{
+	id = "xenobiocrdiv";
+	layer = 8;
+	name = "Divider Blast Door"
+	},
+/turf/simulated/floor/reinforced,
+/area/rnd/xenobiology)
 "gbx" = (
 /obj/structure/table/rack/shelf/steel,
 /obj/item/storage/toolbox/emergency,
@@ -39012,7 +39035,7 @@ skr
 eLj
 uEv
 vpI
-vLZ
+gbh
 pFL
 wwD
 huR
@@ -39206,7 +39229,7 @@ skr
 eLj
 uEv
 dfQ
-vLZ
+gbh
 dsi
 ilx
 ilx
@@ -39400,7 +39423,7 @@ skr
 jpQ
 uEv
 vpI
-vLZ
+gbh
 dsi
 ilx
 ilx
