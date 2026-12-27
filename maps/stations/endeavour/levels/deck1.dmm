@@ -623,6 +623,12 @@
 	},
 /turf/simulated/floor/tiled/steel,
 /area/hallway/d1starboardamidhall/endeavour)
+"asI" = (
+/obj/machinery/atmospherics/component/unary/vent_scrubber/on{
+	dir = 1
+	},
+/turf/simulated/floor/plating,
+/area/station/exploration/aux_hanger/endeavour)
 "asR" = (
 /turf/simulated/wall/prepainted,
 /area/hallway/d1amidportmaint/endeavour)
@@ -1687,6 +1693,17 @@
 "blm" = (
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/docking_hallway2)
+"blp" = (
+/obj/effect/floor_decal/borderfloorblack,
+/obj/effect/floor_decal/corner/navgold/border,
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/obj/machinery/status_display{
+	pixel_y = -32
+	},
+/turf/simulated/floor/tiled,
+/area/hallway/d1fwdhall/endeavour)
 "blv" = (
 /obj/effect/floor_decal/borderfloorblack{
 	dir = 8
@@ -4426,6 +4443,12 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/bridge/hallway)
+"dkj" = (
+/obj/machinery/atmospherics/component/unary/vent_pump/on{
+	dir = 1
+	},
+/turf/simulated/floor/plating,
+/area/station/exploration/aux_hanger/endeavour)
 "dkl" = (
 /obj/machinery/air_alarm/north_mount,
 /turf/simulated/floor/tiled/dark,
@@ -6612,7 +6635,7 @@
 /obj/machinery/door/firedoor,
 /obj/map_helper/access_helper/airlock/station/science/department,
 /obj/machinery/door/airlock/glass_external{
-	name = "Courser Hangar";
+	name = "Exploration Auxilliary Hangar";
 	req_one_access = null
 	},
 /obj/structure/cable/green{
@@ -9622,9 +9645,7 @@
 /turf/simulated/floor/tiled/white,
 /area/crew_quarters/lounge/kitchen_freezer)
 "gVE" = (
-/obj/machinery/light{
-	dir = 4
-	},
+/obj/machinery/light,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/station/exploration/hallway_fore/endeavour)
 "gVL" = (
@@ -12144,6 +12165,14 @@
 	},
 /turf/simulated/floor/wood,
 /area/exploration/pilot_Office)
+"iVq" = (
+/obj/structure/table/bench/wooden,
+/obj/effect/mist,
+/obj/machinery/status_display{
+	pixel_y = 32
+	},
+/turf/simulated/floor/wood,
+/area/hallway/sauna/endeavour)
 "iVV" = (
 /obj/effect/floor_decal/spline/fancy/wood,
 /obj/machinery/light/spot/no_nightshift,
@@ -16097,6 +16126,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
+/obj/machinery/status_display{
+	pixel_y = 32
+	},
 /turf/simulated/floor/tiled,
 /area/hallway/d1fwdhall/endeavour)
 "lDt" = (
@@ -17741,6 +17773,14 @@
 	},
 /turf/simulated/floor/tiled/steel,
 /area/hallway/d1afthall/endeavour)
+"mNT" = (
+/obj/effect/floor_decal/borderfloorblack,
+/obj/effect/floor_decal/corner/navgold/border,
+/obj/machinery/status_display{
+	pixel_y = -32
+	},
+/turf/simulated/floor/tiled/steel,
+/area/hallway/d1starboardamidhall/endeavour)
 "mOK" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -18925,6 +18965,15 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/bridge/hallway)
+"nGn" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 10
+	},
+/turf/simulated/floor/plating,
+/area/station/exploration/aux_hanger/endeavour)
 "nGE" = (
 /obj/machinery/light{
 	dir = 8
@@ -20915,6 +20964,12 @@
 	},
 /turf/simulated/floor/tiled,
 /area/hallway/secondary/docking_hallway2)
+"pdS" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 10
+	},
+/turf/simulated/floor/plating,
+/area/station/exploration/aux_hanger/endeavour)
 "pdZ" = (
 /obj/effect/floor_decal/borderfloorblack,
 /obj/effect/floor_decal/corner/navgold/border,
@@ -21117,6 +21172,15 @@
 /obj/effect/floor_decal/rust,
 /turf/simulated/floor/plating,
 /area/hallway/d1portfwdmaint/endeavour)
+"pjK" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/station/exploration/hallway_fore/endeavour)
 "pkd" = (
 /obj/spawner/window/low_wall/reinforced/firelocks,
 /turf/simulated/floor/plating,
@@ -21765,6 +21829,15 @@
 	},
 /turf/simulated/floor/tiled/techmaint,
 /area/shuttle/excursion/endeavour/general)
+"pMd" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/station/exploration/aux_hanger/endeavour)
 "pMo" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
@@ -22297,6 +22370,14 @@
 /obj/item/storage/pill_bottle/dice,
 /turf/simulated/floor/wood,
 /area/hallway/d1strfwdmaint/endeavour)
+"qhk" = (
+/obj/effect/floor_decal/borderfloorblack,
+/obj/effect/floor_decal/corner/navgold/border,
+/obj/machinery/ai_status_display{
+	pixel_y = -32
+	},
+/turf/simulated/floor/tiled/steel,
+/area/hallway/d1starboardamidhall/endeavour)
 "qhn" = (
 /obj/structure/table/standard,
 /obj/item/hand_tele,
@@ -22972,6 +23053,14 @@
 	},
 /turf/simulated/floor/carpet,
 /area/hallway/d1strfwdmaint/endeavour)
+"qDK" = (
+/obj/machinery/door/airlock/glass_external{
+	name = "Auxilliary Storage";
+	req_one_access = null
+	},
+/obj/map_helper/access_helper/airlock/station/science/department,
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/station/exploration/aux_hanger/endeavour)
 "qDU" = (
 /obj/machinery/power/apc/south_mount,
 /obj/effect/floor_decal/borderfloorwhite,
@@ -24747,6 +24836,9 @@
 	},
 /obj/effect/floor_decal/corner/navgold/border{
 	dir = 1
+	},
+/obj/machinery/status_display{
+	pixel_y = 32
 	},
 /turf/simulated/floor/tiled/steel,
 /area/hallway/d1portforhall/endeavour)
@@ -26543,7 +26635,7 @@
 /area/hallway/d1portfwdmaint/endeavour)
 "tgG" = (
 /obj/machinery/door/airlock/glass_external{
-	name = "Courser Hangar";
+	name = "Exploration Auxilliary Hangar";
 	req_one_access = null
 	},
 /obj/map_helper/access_helper/airlock/station/science/department,
@@ -26686,6 +26778,10 @@
 /obj/map_helper/access_helper/airlock/station/exploration/pilot,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/exploration/courser_dock)
+"tmB" = (
+/obj/machinery/status_display,
+/turf/simulated/wall/prepainted,
+/area/hallway/d1portforhall/endeavour)
 "tnB" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
@@ -26958,6 +27054,20 @@
 	},
 /turf/simulated/floor/carpet/blucarpet,
 /area/lawoffice)
+"txk" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/door/airlock/glass_external{
+	name = "Auxilliary Storage";
+	req_one_access = null
+	},
+/obj/map_helper/access_helper/airlock/station/science/department,
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/station/exploration/aux_hanger/endeavour)
 "txH" = (
 /obj/item/radio/beacon,
 /turf/simulated/floor/tiled/steel,
@@ -27317,6 +27427,15 @@
 	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/bridge)
+"tIo" = (
+/obj/effect/floor_decal/techfloor/orange{
+	dir = 1
+	},
+/obj/machinery/status_display{
+	pixel_y = 32
+	},
+/turf/simulated/floor/tiled/dark,
+/area/hallway/secondary/docking_hallway2)
 "tIH" = (
 /obj/machinery/light{
 	dir = 4
@@ -29066,9 +29185,11 @@
 /turf/simulated/floor/outdoors/grass/heavy/indoors,
 /area/hallway/d1strfwdmaint/endeavour)
 "uOw" = (
-/obj/machinery/status_display,
-/turf/simulated/wall/prepainted/command,
-/area/hallway/d1fwdhall/endeavour)
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/station/exploration/aux_hanger/endeavour)
 "uOR" = (
 /obj/effect/floor_decal/steeldecal/steel_decals9,
 /obj/effect/floor_decal/borderfloor{
@@ -29557,7 +29678,7 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/door/airlock/glass_external{
-	name = "Courser Hangar";
+	name = "Exploration Auxilliary Hangar";
 	req_one_access = null
 	},
 /obj/map_helper/access_helper/airlock/station/science/department,
@@ -31588,6 +31709,10 @@
 /obj/machinery/light/small,
 /turf/simulated/floor/tiled/monowhite,
 /area/hallway/d1amidportmaint/endeavour)
+"wDt" = (
+/obj/structure/anomaly_container,
+/turf/simulated/floor/plating,
+/area/station/exploration/aux_hanger/endeavour)
 "wDz" = (
 /obj/structure/dogbed,
 /mob/living/simple_mob/animal/passive/fox/renault,
@@ -33089,12 +33214,8 @@
 /obj/structure/cable/green{
 	icon_state = "1-8"
 	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 9
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 9
-	},
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply,
+/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/station/exploration/hallway_fore/endeavour)
 "xHd" = (
@@ -44976,7 +45097,7 @@ iaL
 hSU
 kvI
 etm
-xHD
+tIo
 gQc
 sho
 hPu
@@ -45318,7 +45439,7 @@ lBV
 qTj
 wvv
 wvv
-wvv
+tmB
 doM
 hpD
 xGr
@@ -47656,7 +47777,7 @@ cCy
 mEr
 mYI
 lpF
-ntG
+qhk
 vso
 kKK
 pMy
@@ -48404,7 +48525,7 @@ eGV
 eGV
 aqg
 tgG
-rmZ
+pjK
 gVE
 vDR
 wQR
@@ -48598,8 +48719,8 @@ eGV
 eGV
 deU
 lyR
-lyR
-lyR
+txk
+qDK
 lyR
 okP
 okP
@@ -48792,9 +48913,9 @@ eGV
 eGV
 fIt
 lyR
+pMd
 wuq
 wuq
-lyR
 okP
 xoh
 alU
@@ -48820,7 +48941,7 @@ wqg
 idW
 lsc
 wpv
-ntG
+mNT
 vso
 kKK
 kKK
@@ -48986,9 +49107,9 @@ eGV
 eGV
 aqg
 lyR
+nGn
+asI
 wuq
-wuq
-lyR
 okP
 eIv
 pWq
@@ -49180,9 +49301,9 @@ eGV
 eGV
 aqg
 lyR
+uOw
 wuq
-wuq
-lyR
+wDt
 okP
 cHj
 fmm
@@ -49374,9 +49495,9 @@ eGV
 eGV
 aqg
 lyR
+uOw
 wuq
-wuq
-lyR
+wDt
 okP
 okP
 okP
@@ -49568,8 +49689,8 @@ eGV
 eGV
 aqg
 lyR
-wuq
-wuq
+pdS
+dkj
 mmC
 ffi
 ffi
@@ -49762,8 +49883,8 @@ eGV
 eGV
 aqg
 lyR
-wuq
-wuq
+lyR
+lyR
 mmC
 vmX
 ffi
@@ -51730,7 +51851,7 @@ jZp
 kNK
 nsU
 hZF
-ntG
+mNT
 gAi
 rRJ
 lJC
@@ -58316,7 +58437,7 @@ etv
 etv
 etv
 pvq
-pGO
+iVq
 ePN
 ePN
 tGK
@@ -59102,8 +59223,8 @@ wCh
 svt
 qdt
 vqA
-vEe
-uOw
+blp
+jOr
 gDf
 aGj
 dam
