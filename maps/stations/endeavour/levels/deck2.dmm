@@ -12070,6 +12070,18 @@
 	},
 /turf/simulated/floor/carpet/sblucarpet,
 /area/medical/psych/psych_1)
+"ioY" = (
+/obj/effect/floor_decal/borderfloor,
+/obj/effect/floor_decal/corner/mauve/border,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/light,
+/turf/simulated/floor/tiled,
+/area/rnd/research_foyer)
 "ipa" = (
 /obj/structure/bed/chair/sofa/black/left,
 /obj/machinery/air_alarm{
@@ -14015,6 +14027,10 @@
 	},
 /turf/simulated/floor/tiled,
 /area/rnd/research_foyer_auxiliary)
+"jLe" = (
+/obj/machinery/light/small,
+/turf/simulated/floor/plating,
+/area/hallway/d2amidportmaint/endeavour)
 "jLg" = (
 /obj/machinery/atmospherics/pipe/simple/visible/yellow{
 	dir = 5
@@ -16256,7 +16272,7 @@
 /turf/simulated/floor/tiled/white,
 /area/medical/patient_wing)
 "luU" = (
-/obj/machinery/power/apc/west_mount,
+/obj/machinery/power/apc/north_mount,
 /obj/structure/cable/green{
 	icon_state = "0-4"
 	},
@@ -21815,6 +21831,7 @@
 /area/medical/psych/psych_2)
 "pqy" = (
 /obj/structure/table/glass,
+/obj/item/clothing/gloves/yellow,
 /turf/simulated/floor/plating,
 /area/hallway/d2amidportmaint/endeavour)
 "pqI" = (
@@ -23461,6 +23478,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 5
 	},
+/obj/machinery/light,
 /turf/simulated/floor/tiled/techmaint,
 /area/rnd/research/researchdivision)
 "qsG" = (
@@ -24680,7 +24698,7 @@
 /obj/structure/cable/green{
 	icon_state = "0-8"
 	},
-/obj/machinery/power/apc/west_mount,
+/obj/machinery/power/apc/north_mount,
 /turf/simulated/floor/plating,
 /area/hallway/d2fwdmaint/endeavour)
 "rnt" = (
@@ -28338,6 +28356,9 @@
 /area/space)
 "tUs" = (
 /obj/machinery/air_alarm/north_mount,
+/obj/machinery/light{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/techmaint,
 /area/rnd/research/researchdivision)
 "tUw" = (
@@ -33011,6 +33032,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-8"
 	},
+/obj/machinery/light/small,
 /turf/simulated/floor/plating,
 /area/hallway/d2amidportmaint/endeavour)
 "xkX" = (
@@ -46542,7 +46564,7 @@ mDp
 fik
 hEw
 kxG
-tQr
+jLe
 ntQ
 etH
 etH
@@ -48871,7 +48893,7 @@ fik
 hEw
 fBh
 mNb
-tQr
+jLe
 hEw
 kRI
 kRI
@@ -52578,7 +52600,7 @@ pEJ
 pEJ
 hZx
 kBG
-rdw
+ioY
 eWd
 jsJ
 gKZ
