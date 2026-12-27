@@ -2707,6 +2707,9 @@
 	},
 /obj/effect/floor_decal/borderfloorblack,
 /obj/effect/floor_decal/corner/navgold/border,
+/obj/machinery/status_display{
+	pixel_y = -32
+	},
 /turf/simulated/floor/tiled,
 /area/hallway/d2fwdhall/endeavour)
 "bSe" = (
@@ -2731,7 +2734,7 @@
 	dir = 1
 	},
 /obj/machinery/status_display{
-	pixel_y = 30
+	pixel_y = 32
 	},
 /obj/machinery/botany/editor,
 /turf/simulated/floor/tiled,
@@ -6237,6 +6240,18 @@
 /obj/map_helper/access_helper/airlock/station/engineering/department,
 /turf/simulated/floor/plating,
 /area/station/engineering/substation/deck2aft/endeavour)
+"efI" = (
+/obj/effect/floor_decal/borderfloor{
+	dir = 9
+	},
+/obj/effect/floor_decal/corner/mauve/border{
+	dir = 9
+	},
+/obj/machinery/status_display{
+	pixel_x = -32
+	},
+/turf/simulated/floor/tiled,
+/area/rnd/research/researchdivision)
 "efL" = (
 /obj/machinery/camera/network/research{
 	dir = 5
@@ -6984,6 +6999,12 @@
 	},
 /turf/simulated/floor/tiled,
 /area/hallway/d2fwdhall/endeavour)
+"eFF" = (
+/obj/machinery/status_display{
+	pixel_x = -32
+	},
+/turf/simulated/floor/tiled,
+/area/rnd/anomaly_lab)
 "eFX" = (
 /obj/machinery/atmospherics/component/unary/vent_scrubber/on{
 	dir = 4
@@ -9274,7 +9295,7 @@
 	dir = 5
 	},
 /obj/machinery/status_display{
-	pixel_y = 30
+	pixel_y = 32
 	},
 /turf/simulated/floor/tiled,
 /area/rnd/research_foyer)
@@ -9568,6 +9589,12 @@
 	},
 /obj/effect/floor_decal/corner/mauve/border{
 	dir = 9
+	},
+/turf/simulated/floor/tiled,
+/area/rnd/research/researchdivision)
+"guU" = (
+/obj/machinery/status_display{
+	pixel_x = 32
 	},
 /turf/simulated/floor/tiled,
 /area/rnd/research/researchdivision)
@@ -11756,6 +11783,9 @@
 	},
 /obj/effect/floor_decal/borderfloorblack,
 /obj/effect/floor_decal/corner/navgold/border,
+/obj/machinery/status_display{
+	pixel_y = -32
+	},
 /turf/simulated/floor/tiled,
 /area/hallway/d2fwdhall/endeavour)
 "idL" = (
@@ -12069,6 +12099,10 @@
 "ilx" = (
 /turf/simulated/floor/reinforced,
 /area/rnd/xenobiology)
+"imV" = (
+/obj/machinery/power/apc/west_mount,
+/turf/space,
+/area/space)
 "inF" = (
 /obj/item/radio/intercom{
 	dir = 1;
@@ -12404,7 +12438,7 @@
 /obj/effect/floor_decal/corner/beige/bordercorner2{
 	dir = 1
 	},
-/obj/machinery/power/apc/west_mount,
+/obj/machinery/power/apc/north_mount,
 /obj/structure/cable/green{
 	icon_state = "0-4"
 	},
@@ -13772,6 +13806,13 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/medical/medbay3)
+"jAA" = (
+/obj/structure/table/bench/steel,
+/obj/machinery/status_display{
+	pixel_x = -32
+	},
+/turf/simulated/floor/holofloor/tiled/dark,
+/area/hallway/d2afthall/endeavour)
 "jAX" = (
 /obj/effect/floor_decal/borderfloorwhite{
 	dir = 1
@@ -16366,7 +16407,7 @@
 	dir = 1
 	},
 /obj/machinery/status_display{
-	pixel_y = 30
+	pixel_y = 32
 	},
 /turf/simulated/floor/tiled,
 /area/rnd/research_foyer)
@@ -18552,7 +18593,7 @@
 	dir = 1
 	},
 /obj/machinery/status_display{
-	pixel_y = 30
+	pixel_y = 32
 	},
 /turf/simulated/floor/tiled,
 /area/hallway/d2fwdhall/endeavour)
@@ -22202,6 +22243,9 @@
 /obj/machinery/camera/network/research{
 	dir = 4
 	},
+/obj/machinery/status_display{
+	pixel_x = -32
+	},
 /turf/simulated/floor/tiled,
 /area/rnd/research/researchdivision)
 "pCH" = (
@@ -24524,6 +24568,9 @@
 /obj/item/paicard,
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
+	},
+/obj/machinery/status_display{
+	pixel_y = 32
 	},
 /turf/simulated/floor/wood,
 /area/hallway/public_meeting_room/endeavour)
@@ -30842,6 +30889,12 @@
 	},
 /turf/simulated/floor/carpet/tealcarpet,
 /area/medical/patient_b)
+"vSq" = (
+/obj/machinery/status_display{
+	pixel_y = 32
+	},
+/turf/simulated/floor/tiled,
+/area/holodeck_control)
 "vSY" = (
 /obj/machinery/computer/ship/navigation/telescreen{
 	pixel_y = 28
@@ -30897,6 +30950,9 @@
 /obj/effect/floor_decal/spline/fancy/wood,
 /obj/structure/disposalpipe/segment{
 	dir = 8
+	},
+/obj/machinery/status_display{
+	pixel_y = -32
 	},
 /turf/simulated/floor/wood,
 /area/hallway/public_meeting_room/endeavour)
@@ -31908,6 +31964,30 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/black,
 /turf/simulated/floor/tiled/white,
 /area/medical/virology)
+"wzO" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/effect/floor_decal/borderfloorblack{
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/navgold/border{
+	dir = 8
+	},
+/obj/effect/floor_decal/borderfloorblack/corner2{
+	alpha = 255;
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/navgold/bordercorner2{
+	dir = 8
+	},
+/obj/machinery/status_display{
+	pixel_x = -32
+	},
+/turf/simulated/floor/tiled,
+/area/hallway/d2afthall/endeavour)
 "wzP" = (
 /turf/simulated/floor/wood,
 /area/crew_quarters/medbreak)
@@ -32268,6 +32348,20 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/tiled,
 /area/rnd/anomaly_lab)
+"wLN" = (
+/obj/effect/floor_decal/borderfloor,
+/obj/effect/floor_decal/corner/mauve/border,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/status_display{
+	pixel_y = -32
+	},
+/turf/simulated/floor/tiled,
+/area/rnd/research_foyer)
 "wMn" = (
 /obj/item/stool/padded,
 /turf/simulated/floor/carpet/bcarpet,
@@ -37898,7 +37992,7 @@ mDp
 mDp
 mDp
 mDp
-mDp
+imV
 mDp
 mDp
 mDp
@@ -42549,7 +42643,7 @@ xSp
 qje
 bGt
 igf
-jBC
+wzO
 bAA
 gvN
 jBC
@@ -43491,7 +43585,7 @@ hGf
 iWZ
 ivK
 rMu
-try
+eFF
 pst
 sGW
 vIZ
@@ -46036,7 +46130,7 @@ dyQ
 dyQ
 utB
 xSg
-bOx
+jAA
 rlO
 wQI
 gsh
@@ -46995,7 +47089,7 @@ bIl
 bIl
 bIl
 bIl
-guQ
+efI
 sZj
 bIl
 mJO
@@ -47758,7 +47852,7 @@ ebY
 gDB
 uJJ
 gly
-gly
+guU
 gly
 okS
 xLo
@@ -51847,7 +51941,7 @@ lwO
 uPS
 ndE
 kBG
-rdw
+wLN
 cwy
 eCc
 kTn
@@ -59228,7 +59322,7 @@ gWq
 mdF
 tYf
 rOO
-mTu
+vSq
 mTu
 gQo
 cki
