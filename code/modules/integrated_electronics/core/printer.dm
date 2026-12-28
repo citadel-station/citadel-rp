@@ -112,7 +112,7 @@
 	if(istype(O,/obj/item/card/data))
 		var/obj/item/card/data/C = O
 		if(C.function != "schematic")
-			to_chat(user, SPAN_WARNING("\The disk isn't formatted correctly."))
+			to_chat(user, SPAN_WARNING("\The [C] isn't formatted correctly."))
 			return TRUE
 
 		var/validation = SScircuit.validate_electronic_assembly(C.data)
