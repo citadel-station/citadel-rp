@@ -33,7 +33,8 @@
 	var/spawn_dir
 
 /obj/item/flashlight/Initialize(mapload)
-	init_cell_slot_easy_tool(cell_type, cell_accept)
+	if(power_use)
+		init_cell_slot_easy_tool(cell_type, cell_accept)
 	set_flashlight()
 	. = ..()
 
