@@ -129,58 +129,64 @@
 	id = "clarinet"
 	soundpath = 'sound/voice/barks/clarinet.ogg'
 
+/datum/bark/dragon
+	name = "Draconic"
+	id = "dragon"
+	soundpath = 'sound/voice/barks/lizard.ogg'
+
+/datum/bark/raver
+	name = "Synthesizer"
+	id = "raver"
+	soundpath = 'sound/voice/barks/raver.ogg'
+	minspeed = 4
+
+/datum/bark/speech_1
+	name = "Speech 1"
+	id = "speech_1"
+	soundpath = 'sound/voice/barks/speak_1.ogg'
+	allow_random = TRUE
+
+/datum/bark/speech_2
+	name = "Speech 2"
+	id = "speech_2"
+	soundpath = 'sound/voice/barks/speak_2.ogg'
+	allow_random = TRUE
+
+/datum/bark/speech_3
+	name = "Speech 3"
+	id = "speech_3"
+	soundpath = 'sound/voice/barks/speak_3.ogg'
+	allow_random = TRUE
+
+/datum/bark/speech_4
+	name = "Speech 4"
+	id = "speech_4"
+	soundpath = 'sound/voice/barks/speak_4.ogg'
+	allow_random = TRUE
+
 /datum/bark/female
 	name = "Female 1"
 	id = "female_1"
 	soundpath = 'sound/voice/barks/female_1.ogg'
 	minpitch = 0.8
 
-datum/bark/dragon
-	name = "Draconic"
-	id = "dragon"
-	soundpath = 'sound/voice/barks/lizard.ogg'
-
-datum/bark/raver
-	name = "Synthesizer"
-	id = "raver"
-	soundpath = 'sound/voice/barks/raver.ogg'
-	minspeed = 4
-
-datum/bark/speech_1
-	name = "Speech 1"
-	id = "speech_1"
-	soundpath = 'sound/voice/barks/speak_1.ogg'
-
-datum/bark/speech_2
-	name = "Speech 2"
-	id = "speech_2"
-	soundpath = 'sound/voice/barks/speak_2.ogg'
-
-datum/bark/speech_3
-	name = "Speech 3"
-	id = "speech_3"
-	soundpath = 'sound/voice/barks/speak_3.ogg'
-
-datum/bark/speech_4
-	name = "Speech 4"
-	id = "speech_4"
-	soundpath = 'sound/voice/barks/speak_4.ogg'
-
-datum/bark/peep
-	name = "Avian"
-	id = "peep"
-	soundpath = 'sound/voice/barks/peep.ogg'
-
-datum/bark/female_2
+/datum/bark/female_2
 	name = "Female 2"
-	id = "female_3"
+	id = "female_2"
 	soundpath = 'sound/voice/barks/kelsey.ogg'
-	maxspeed = 4
+	maxspeed = 4 // This is a VERY short soundbite
 
-datum/bark/female_3
+/datum/bark/female_3
 	name = "Female 3"
 	id = "female_3"
 	soundpath = 'sound/voice/barks/sienna.ogg'
+	minspeed = 3
+
+/datum/bark/peep
+	name = "Avian"
+	id = "peep"
+	soundpath = 'sound/voice/barks/peep.ogg'
+	minspeed = 4
 
 // Genetics-only/admin-only sounds. These either clash hard with the audio design of the above sounds, or have some other form of audio design issue, but aren't *too* awful as a sometimes thing.
 // Rule of fun very much applies to this section. Audio design is extremely important for the above section, but down here? No gods, no masters, pure anarchy.
