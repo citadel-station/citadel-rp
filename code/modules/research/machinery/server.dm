@@ -283,3 +283,9 @@
 	id_with_upload_string = "1"
 	id_with_download_string = "1"
 	server_id = 1
+
+/obj/machinery/r_n_d/server/outpost
+	name = "Outpost R&D Server"
+	id_with_upload_string = "1;3"
+	id_with_download_string = "1;3"
+	server_id = 3
