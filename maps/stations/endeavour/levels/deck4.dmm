@@ -839,6 +839,12 @@
 /obj/machinery/atmospherics/component/unary/vent_scrubber/on,
 /turf/simulated/floor/wood,
 /area/crew_quarters/heads/chief)
+"aIo" = (
+/obj/effect/shuttle_landmark/automatic{
+	name = "For Scoophead Class Vessels"
+	},
+/turf/space,
+/area/space)
 "aIr" = (
 /obj/machinery/light{
 	dir = 1
@@ -25971,6 +25977,12 @@
 	},
 /turf/simulated/floor/bluegrid,
 /area/ai)
+"xIt" = (
+/obj/effect/shuttle_landmark/automatic{
+	name = "For Beruang Class Vessels"
+	},
+/turf/space,
+/area/space)
 "xJp" = (
 /obj/structure/cable/cyan{
 	icon_state = "1-2"
@@ -34604,7 +34616,7 @@ jNg
 jNg
 jNg
 jNg
-jNg
+saA
 saA
 saA
 saA
@@ -34798,10 +34810,10 @@ jNg
 jNg
 jNg
 jNg
-jNg
-jNg
 cYc
 xLN
+jhP
+jhP
 iYY
 jhP
 mDz
@@ -34992,10 +35004,10 @@ jNg
 jNg
 jNg
 jNg
-jNg
-jNg
 cYc
 wom
+jhP
+jhP
 jhP
 jhP
 fyZ
@@ -35186,9 +35198,9 @@ jNg
 jNg
 jNg
 jNg
-jNg
-jNg
 dYd
+jhP
+jhP
 jhP
 jhP
 jhP
@@ -35380,9 +35392,9 @@ jNg
 jNg
 jNg
 jNg
-jNg
-jNg
 dYd
+jhP
+jhP
 jhP
 flc
 hxJ
@@ -35572,11 +35584,11 @@ jNg
 jNg
 jNg
 jNg
-jNg
-jNg
-jNg
+aIo
 jNg
 dYd
+jhP
+jhP
 jhP
 jhP
 kWc
@@ -35749,7 +35761,7 @@ jNg
 jNg
 jNg
 jNg
-jNg
+xIt
 jNg
 jNg
 jNg
@@ -35768,9 +35780,9 @@ jNg
 jNg
 jNg
 jNg
-jNg
-jNg
 dYd
+jhP
+jhP
 jhP
 jhP
 kWc
@@ -35962,9 +35974,9 @@ jNg
 jNg
 jNg
 jNg
-jNg
-jNg
 dYd
+jhP
+jhP
 jhP
 jhP
 kWc
@@ -36156,9 +36168,9 @@ jNg
 jNg
 jNg
 jNg
-jNg
-jNg
 dYd
+jhP
+jhP
 jhP
 jhP
 kWc
@@ -36350,10 +36362,10 @@ jNg
 jNg
 jNg
 jNg
-jNg
-rME
 cYc
 rpU
+jhP
+jhP
 jhP
 kWc
 jhP
@@ -36544,9 +36556,9 @@ jNg
 jNg
 jNg
 jNg
-jNg
-jNg
 dYd
+jhP
+jhP
 jhP
 jhP
 tAQ
@@ -36736,11 +36748,11 @@ jNg
 jNg
 jNg
 jNg
-jNg
-jNg
 bKa
 jNg
 dYd
+jhP
+jhP
 jhP
 jhP
 kWc
@@ -36932,9 +36944,9 @@ jNg
 jNg
 jNg
 jNg
-jNg
-jNg
 dYd
+jhP
+jhP
 jhP
 jhP
 kWc
@@ -37126,9 +37138,9 @@ jNg
 jNg
 jNg
 jNg
-jNg
-jNg
 dYd
+jhP
+jhP
 jhP
 jhP
 kWc
@@ -37320,9 +37332,9 @@ jNg
 jNg
 jNg
 jNg
-jNg
-jNg
 dYd
+jhP
+jhP
 jhP
 sIE
 kWc
@@ -37514,9 +37526,9 @@ jNg
 jNg
 jNg
 jNg
-jNg
-jNg
 dYd
+jhP
+jhP
 jhP
 xZC
 gdC
@@ -37708,9 +37720,9 @@ jNg
 jNg
 jNg
 jNg
-jNg
-jNg
 dYd
+jhP
+jhP
 jhP
 eDe
 jhP
@@ -37902,10 +37914,10 @@ jNg
 jNg
 jNg
 jNg
-jNg
-rME
 cYc
 wom
+jhP
+jhP
 jhP
 jhP
 qbg
