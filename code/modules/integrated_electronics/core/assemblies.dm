@@ -470,16 +470,23 @@
 		return TRUE
 
 	else if(istype(I, /obj/item/integrated_electronics/analyzer))
+		var/obj/item/integrated_electronics/analyzer/A = I
 		if(!opened)
 			to_chat(usr, SPAN_WARNING("You need to open the [src] to analyze the contents!"))
 			return
-		var/save = SScircuit.save_electronic_assembly(src)
-		var/saved = "[src.name] analyzed! On circuit printers with cloning enabled, you may use the code below to clone the circuit:<br><br><code>[save]</code>"
-		if(save)
-			to_chat(usr, SPAN_WARNING("You scan [src]."))
-			user << browse(HTML_SKELETON(saved), "window=circuit_scan;size=500x600;border=1;can_resize=1;can_close=1;can_minimize=1")
+		if(A.card)
+			A.card.function = "schematic"
+			A.card.data = SScircuit.save_electronic_assembly(src)
+			to_chat(usr, SPAN_WARNING("You scan [src], saving the schematic to [A.card]."))
+			A.card.name = "data disk- '[src] schematic'"
 		else
-			to_chat(usr, SPAN_WARNING("[src] is not complete enough to be encoded!"))
+			var/save = SScircuit.save_electronic_assembly(src)
+			var/saved = "[src.name] analyzed! On circuit printers with cloning enabled, you may use the code below to clone the circuit:<br><br><code>[save]</code>"
+			if(save)
+				to_chat(usr, SPAN_WARNING("You scan [src]."))
+				user << browse(HTML_SKELETON(saved), "window=circuit_scan;size=500x600;border=1;can_resize=1;can_close=1;can_minimize=1")
+			else
+				to_chat(usr, SPAN_WARNING("[src] is not complete enough to be encoded!"))
 		return TRUE
 	else for(var/obj/item/integrated_circuit/S in assembly_components)
 		if(S.attackby_react(I,user,user.a_intent))
@@ -542,10 +549,6 @@
 		net_power += gained
 		return gained
 	return 0
-
-/obj/item/electronic_assembly/object_cell_slot_removed()
-	for(var/obj/item/integrated_circuit/IC in assembly_components)
-		IC.power_fail()
 
 /obj/item/electronic_assembly/on_loc_moved(oldloc)
 	. = ..()

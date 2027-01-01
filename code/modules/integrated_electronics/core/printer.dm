@@ -109,6 +109,32 @@
 		dirty_items = TRUE
 		return TRUE
 
+	if(istype(O,/obj/item/card/data))
+		var/obj/item/card/data/C = O
+		if(C.function != "schematic")
+			to_chat(user, SPAN_WARNING("\The [C] isn't formatted correctly."))
+			return TRUE
+
+		var/validation = SScircuit.validate_electronic_assembly(C.data)
+		if(istext(validation))
+			to_chat(usr, SPAN_WARNING("Error: [validation]"))
+			return
+		else if(islist(validation))
+			program = validation
+			to_chat(usr, SPAN_NOTICE("This is a valid program for [program["assembly"]["type"]]."))
+			if(program["requires_upgrades"])
+				if(upgraded)
+					to_chat(usr, SPAN_NOTICE("It uses advanced component designs."))
+				else
+					to_chat(usr, SPAN_WARNING("It uses unknown component designs.  Printer upgrade is required to proceed."))
+			if(program["unsupported_circuit"])
+				to_chat(usr, SPAN_WARNING("This program uses components not supported by the specified assembly.  Please change the assembly type in the save file to a supported one."))
+			to_chat(usr, SPAN_NOTICE("Used space: [program["used_space"]]/[program["max_space"]]."))
+			to_chat(usr, SPAN_NOTICE("Complexity: [program["complexity"]]/[program["max_complexity"]]."))
+			to_chat(usr, SPAN_NOTICE("Metal cost: [program["metal_cost"]]."))
+
+		return TRUE
+
 	if(istype(O,/obj/item/disk/integrated_circuit/upgrade/clone))
 		if(fast_clone)
 			to_chat(user, SPAN_WARNING("\The [src] already has this upgrade."))
