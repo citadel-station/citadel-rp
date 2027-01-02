@@ -102,9 +102,9 @@
 	soundpath = 'sound/voice/barks/blub.ogg'
 	maxpitch = 1
 
-/datum/bark/beep
+/datum/bark/synth_beep
 	name = "Synthetic (Beep)"
-	id = "beep"
+	id = "synth_beep"
 	soundpath = 'sound/voice/barks/bottalk_1.ogg'
 
 /datum/bark/radio
